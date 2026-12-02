@@ -1,0 +1,335 @@
+{
+  "category_scores": {
+    "kitchen": 94,
+    "bathroom": 40,
+    "car": 69,
+    "office": 76,
+    "lighting": 86,
+    "pets": 79,
+    "sports": 26,
+    "crafts": 100,
+    "travel": 47,
+    "phone": 69,
+    "beauty": 61,
+    "home decor": 65,
+    "eco": 61,
+    "garden": 83,
+    "storage": 65,
+    "bedding": 26,
+    "seasonal": 65,
+    "cleaning": 44,
+    "kitchen_gadgets": 7,
+    "baby": 26
+  },
+  "category_evidence": {
+    "kitchen": [
+      "baking",
+      "gadget",
+      "spice",
+      "mug",
+      "organiser",
+      "kitchen"
+    ],
+    "bathroom": [
+      "toilet",
+      "shower",
+      "towel",
+      "bath",
+      "bathroom"
+    ],
+    "car": [
+      "motor",
+      "automotive",
+      "organiser",
+      "car"
+    ],
+    "office": [
+      "stationery",
+      "notebook",
+      "desk",
+      "pen",
+      "organiser"
+    ],
+    "lighting": [
+      "led",
+      "night light",
+      "light",
+      "strip",
+      "lamp"
+    ],
+    "pets": [
+      "dog",
+      "pet",
+      "toy",
+      "bed",
+      "cat"
+    ],
+    "sports": [
+      "fitness",
+      "sport"
+    ],
+    "crafts": [
+      "craft",
+      "art",
+      "stickers",
+      "brush",
+      "paint"
+    ],
+    "travel": [
+      "travel",
+      "luggage",
+      "toiletry"
+    ],
+    "phone": [
+      "phone",
+      "stand",
+      "cable",
+      "charger",
+      "case",
+      "holder"
+    ],
+    "beauty": [
+      "skincare",
+      "makeup",
+      "hair",
+      "organiser",
+      "brush"
+    ],
+    "home decor": [
+      "decor",
+      "clock",
+      "candle"
+    ],
+    "eco": [
+      "organic",
+      "eco",
+      "sustainable",
+      "reusable"
+    ],
+    "garden": [
+      "plant",
+      "flower",
+      "patio",
+      "garden",
+      "grill",
+      "outdoor"
+    ],
+    "storage": [
+      "container",
+      "storage",
+      "organiser",
+      "drawer",
+      "basket",
+      "box"
+    ],
+    "bedding": [
+      "cushion",
+      "blanket",
+      "pillow"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift"
+    ],
+    "cleaning": [
+      "cleaner",
+      "vacuum",
+      "cleaning",
+      "brush"
+    ],
+    "kitchen_gadgets": [
+      "kitchen gadget"
+    ],
+    "baby": [
+      "baby",
+      "kids",
+      "child"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 4,
+      "bathroom": 1,
+      "car": 3,
+      "office": 2,
+      "lighting": 3,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 2,
+      "travel": 2,
+      "phone": 5,
+      "beauty": 2,
+      "home decor": 3,
+      "eco": 3,
+      "garden": 1,
+      "storage": 2,
+      "bedding": 1,
+      "seasonal": 1
+    },
+    "ozbargain": {
+      "cleaning": 2,
+      "car": 1,
+      "office": 2,
+      "crafts": 6,
+      "seasonal": 2,
+      "kitchen": 3,
+      "storage": 1,
+      "pets": 4,
+      "phone": 2,
+      "home decor": 1,
+      "garden": 1,
+      "beauty": 1,
+      "kitchen_gadgets": 1,
+      "eco": 1
+    },
+    "temu": {
+      "kitchen": 5,
+      "car": 2,
+      "office": 3,
+      "storage": 7,
+      "lighting": 7,
+      "pets": 4,
+      "crafts": 5,
+      "phone": 3,
+      "beauty": 4,
+      "home decor": 3,
+      "eco": 3,
+      "garden": 1,
+      "cleaning": 3,
+      "sports": 1,
+      "bedding": 1,
+      "travel": 2,
+      "baby": 1
+    },
+    "etsy": {
+      "garden": 1,
+      "crafts": 5,
+      "home decor": 2,
+      "eco": 1,
+      "seasonal": 2,
+      "kitchen": 1,
+      "bathroom": 2,
+      "car": 1,
+      "office": 1,
+      "pets": 1,
+      "bedding": 1,
+      "travel": 1,
+      "baby": 1
+    },
+    "youtube": {
+      "kitchen": 3,
+      "car": 1,
+      "office": 2,
+      "crafts": 3,
+      "travel": 1,
+      "beauty": 1,
+      "storage": 1,
+      "pets": 2,
+      "garden": 1,
+      "seasonal": 1
+    },
+    "google_trends": {
+      "bathroom": 2,
+      "cleaning": 1,
+      "car": 2,
+      "lighting": 5,
+      "pets": 2,
+      "sports": 1,
+      "crafts": 3,
+      "beauty": 1,
+      "home decor": 1,
+      "office": 2,
+      "phone": 3,
+      "baby": 1,
+      "eco": 1,
+      "seasonal": 1,
+      "kitchen": 1,
+      "garden": 5
+    },
+    "reddit": {
+      "kitchen": 3,
+      "bathroom": 2,
+      "cleaning": 1,
+      "car": 2,
+      "office": 3,
+      "travel": 1,
+      "kitchen_gadgets": 1,
+      "seasonal": 2,
+      "pets": 1,
+      "lighting": 1,
+      "phone": 1
+    },
+    "market_intel": {
+      "kitchen": 2,
+      "cleaning": 1,
+      "car": 3,
+      "office": 2,
+      "storage": 3,
+      "lighting": 4,
+      "pets": 2,
+      "crafts": 4,
+      "beauty": 4,
+      "seasonal": 2,
+      "garden": 5,
+      "home decor": 1,
+      "eco": 4,
+      "phone": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 8,
+    "bathroom": 4,
+    "car": 8,
+    "office": 8,
+    "lighting": 5,
+    "pets": 8,
+    "sports": 3,
+    "crafts": 7,
+    "travel": 5,
+    "phone": 6,
+    "beauty": 6,
+    "home decor": 6,
+    "eco": 6,
+    "garden": 7,
+    "storage": 5,
+    "bedding": 3,
+    "seasonal": 7,
+    "cleaning": 5,
+    "baby": 3
+  },
+  "demand_keywords": [
+    "amazon haul",
+    "amazon unveils new marketplace to",
+    "amazon users grow to",
+    "and coming in at",
+    "australian e",
+    "berry and",
+    "best deals from all around",
+    "big brands",
+    "big brands, small prices",
+    "commerce and",
+    "common savings from",
+    "cool stuff gadgets",
+    "echo dot",
+    "everything coming to",
+    "everything under",
+    "everything you need to know",
+    "from home essentials to fashion",
+    "get back into a routine",
+    "inflatable outdoor movie screens",
+    "inflatable sun lounger",
+    "it's on sale australia,",
+    "life gadgets sold on",
+    "magnetic eyelashes",
+    "magnetic phone charger",
+    "new summer womens thick sole",
+    "non stick oven mat liners",
+    "our new issue is out",
+    "posture corrector",
+    "quality of life purchases",
+    "shop ultra"
+  ],
+  "season": "summer",
+  "total_queries": 24,
+  "total_results_chars": 72168
+}
