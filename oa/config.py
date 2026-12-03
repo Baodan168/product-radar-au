@@ -60,14 +60,6 @@ MODULES = [
                 'desc': '24h跨境电商情报聚合（澳洲站优先）',
                 'cross_origin': True,
             },
-            {
-                'key': 'analysis',
-                'label': '补货跟进',
-                'icon': '📦',
-                'url': 'analysis/',
-                'probe': 'analysis/index.html',
-                'desc': '运营数据与补货分析',
-            },
         ],
     },
     {
