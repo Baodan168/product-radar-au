@@ -119,16 +119,16 @@ def get_upcoming_events(days_ahead=90):
 MONTHLY_SEASONAL_KEYWORDS = {
         1: [  # 盛夏 + 开学季
             "back to school stationery", "lunch box organiser", "school bag accessories",
-            "beach accessories", "portable neck fan", "pool maintenance",
+            "beach accessories", "cricket fan gear", "pool maintenance",
             "summer picnic", "outdoor tableware"],
         2: [  # 盛夏尾 + 情人节
             "valentine gift ideas", "beach accessories", "pool cleaning tools",
             "outdoor water play", "summer picnic", "pet cooling mat",
-            "portable fan", "bbq tableware"],
+            "beach games", "bbq tableware"],
         3: [  # 入秋 + 复活节准备
             "easter decoration", "easter basket", "autumn garden tools",
-            "party supplies", "home decor", "kitchen gadgets",
-            "garden pruning tools", "pool cover"],
+            "party supplies", "mardi gras party supplies", "st patricks day party",
+            "paypal frenzy deals", "iwd gift ideas"],
         4: [  # 秋季 + ANZAC Day
             "autumn decor", "garden accessories", "easter decoration",
             "anzac day commemorative", "warm home textiles", "cleaning supplies",
@@ -155,16 +155,16 @@ MONTHLY_SEASONAL_KEYWORDS = {
             "bbq cleaner brush", "pool maintenance kit"],
         10: [  # 春季 + 万圣节
             "spring garden", "outdoor living", "halloween decoration",
-            "bbq accessories", "picnic items", "pet cooling mat",
-            "pool cleaning tools", "garden tools"],
+            "bbq accessories", "picnic items", "diwali lanterns decor",
+            "prime big deal days", "garden tools"],
         11: [  # 春尾 + Click Frenzy + 圣诞准备
             "christmas gifts", "stocking fillers", "summer outdoor toys",
             "black friday deals", "beach accessories", "click frenzy deals",
-            "pool accessories", "portable neck fan"],
+            "pool accessories", "race day party supplies"],
         12: [  # 盛夏 + 圣诞
             "christmas gifts", "stocking fillers", "beach accessories",
             "bbq tools", "post-christmas storage organiser", "pool maintenance",
-            "portable neck fan", "outdoor tableware"],
+            "cricket party supplies", "outdoor tableware"],
     }
 
 

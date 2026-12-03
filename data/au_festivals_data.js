@@ -1257,7 +1257,7 @@ const FESTIVALS = [
   },
   {
     "id": "moomba-labour-vic-2027",
-    "name": "蒙巴节/维州劳动节",
+    "name": "蒙巴节/维州劳动节+妇女节",
     "nameEn": "",
     "icon": "🎪",
     "date": "2027-03-08",
@@ -1274,7 +1274,7 @@ const FESTIVALS = [
         "riskNote": "",
         "keywords": [
           "carnival party favours",
-          "festival props kids"
+          "moomba festival props"
         ],
         "sourcing": "1688: 嘉年华道具"
       },
@@ -1289,6 +1289,30 @@ const FESTIVALS = [
           "wagon organiser bag"
         ],
         "sourcing": "1688: 推车轮具配件"
+      },
+      {
+        "sku": "妇女节贺卡礼盒套装",
+        "category": "gift",
+        "margin": "约56-65%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "womens day gift card set",
+          "greeting cards boxed"
+        ],
+        "sourcing": "1688: 贺卡礼盒"
+      },
+      {
+        "sku": "编织友谊手链",
+        "category": "accessories",
+        "margin": "约58-67%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "woven bracelet women",
+          "friendship bracelet gift"
+        ],
+        "sourcing": "1688: 编织手链"
       }
     ]
   },
@@ -2157,6 +2181,356 @@ const FESTIVALS = [
           "straw handbag"
         ],
         "sourcing": "1688: 编织手提包"
+      }
+    ]
+  },
+  {
+    "id": "bbl-season-2026-27",
+    "name": "BBL板球赛季(12月开幕-1月底决赛)",
+    "nameEn": "Big Bash League BBL16",
+    "icon": "🏏",
+    "date": "2026-12-12",
+    "month": 12,
+    "importance": "A",
+    "category": "festival",
+    "themeColor": "#3b82f6",
+    "products": [
+      {
+        "sku": "充气助威棒一对装",
+        "category": "gift",
+        "margin": "约55-64%",
+        "matchScore": 4,
+        "riskNote": "开幕日物流窗口已过，按现货/快发规划；观赛需求延续至1/26决赛",
+        "keywords": [
+          "cricket cheer sticks",
+          "inflatable bang bang sticks",
+          "bbl fan gear"
+        ],
+        "sourcing": "1688: 充气助威棒"
+      },
+      {
+        "sku": "助威手摇旗(杆装)",
+        "category": "decor",
+        "margin": "约56-65%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "cricket hand flag",
+          "aussie fan flag pole",
+          "sports hand waver"
+        ],
+        "sourcing": "1688: 手摇旗"
+      },
+      {
+        "sku": "冰罐保冷套(印花款)",
+        "category": "gift",
+        "margin": "约58-67%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "can cooler sleeve",
+          "insulated can holder party",
+          "stubby holder"
+        ],
+        "sourcing": "1688: 冰罐保冷套"
+      }
+    ]
+  },
+  {
+    "id": "paypal-frenzy-mar-2027",
+    "name": "Click Frenzy 3月场(PayPal Frenzy)",
+    "nameEn": "Click Frenzy PayPal Frenzy March",
+    "icon": "⚡",
+    "date": "2027-03-02",
+    "month": 3,
+    "importance": "B",
+    "category": "festival",
+    "themeColor": "#7c3aed",
+    "products": [
+      {
+        "sku": "折叠脏衣篮",
+        "category": "home",
+        "margin": "约52-61%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "collapsible laundry basket",
+          "foldable laundry hamper"
+        ],
+        "sourcing": "1688: 折叠脏衣篮"
+      },
+      {
+        "sku": "门后挂袋收纳",
+        "category": "home",
+        "margin": "约54-63%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "over door storage pockets",
+          "hanging organiser pockets"
+        ],
+        "sourcing": "1688: 门后挂袋"
+      },
+      {
+        "sku": "分格小物收纳盒",
+        "category": "home",
+        "margin": "约55-64%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "small parts organiser box",
+          "compartment storage box"
+        ],
+        "sourcing": "1688: 分格收纳盒"
+      }
+    ]
+  },
+  {
+    "id": "mardi-gras-2027",
+    "name": "悉尼狂欢节Mardi Gras",
+    "nameEn": "Sydney Mardi Gras Parade",
+    "icon": "🎭",
+    "date": "2027-03-06",
+    "month": 3,
+    "importance": "B",
+    "category": "festival",
+    "themeColor": "#ec4899",
+    "products": [
+      {
+        "sku": "彩虹派对串旗挂饰",
+        "category": "decor",
+        "margin": "约55-64%",
+        "matchScore": 5,
+        "riskNote": "海运截止2026-12-19，需尽快下单",
+        "keywords": [
+          "rainbow bunting banner",
+          "mardi gras decorations",
+          "pride party decor"
+        ],
+        "sourcing": "1688: 彩虹串旗"
+      },
+      {
+        "sku": "派对拍照道具套装",
+        "category": "gift",
+        "margin": "约56-65%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "party photo booth props",
+          "mardi gras photo props"
+        ],
+        "sourcing": "1688: 派对拍照道具"
+      },
+      {
+        "sku": "彩纸礼花筒",
+        "category": "decor",
+        "margin": "约58-67%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "confetti poppers party",
+          "party poppers bulk"
+        ],
+        "sourcing": "1688: 礼花筒"
+      }
+    ]
+  },
+  {
+    "id": "st-patricks-day-2027",
+    "name": "圣帕特里克节",
+    "nameEn": "St Patrick's Day",
+    "icon": "🍀",
+    "date": "2027-03-17",
+    "month": 3,
+    "importance": "B",
+    "category": "festival",
+    "themeColor": "#16a34a",
+    "products": [
+      {
+        "sku": "绿色派对串旗",
+        "category": "decor",
+        "margin": "约55-64%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "st patricks day bunting",
+          "shamrock garland",
+          "green party banner"
+        ],
+        "sourcing": "1688: 绿色串旗"
+      },
+      {
+        "sku": "四叶草胸针发饰",
+        "category": "accessories",
+        "margin": "约58-67%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "shamrock brooch",
+          "clover hair clip",
+          "st patricks day accessories"
+        ],
+        "sourcing": "1688: 四叶草胸针"
+      },
+      {
+        "sku": "绿色派对纸餐具组",
+        "category": "home",
+        "margin": "约53-62%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "st patricks day party supplies",
+          "green paper plates party"
+        ],
+        "sourcing": "1688: 绿色派对纸盘"
+      }
+    ]
+  },
+  {
+    "id": "easter-show-2027",
+    "name": "悉尼皇家复活节展",
+    "nameEn": "Sydney Royal Easter Show",
+    "icon": "🎡",
+    "date": "2027-03-19",
+    "month": 3,
+    "importance": "B",
+    "category": "festival",
+    "themeColor": "#3b82f6",
+    "products": [
+      {
+        "sku": "充气派对头饰",
+        "category": "gift",
+        "margin": "约56-65%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "inflatable party headband",
+          "animal ear headband party"
+        ],
+        "sourcing": "1688: 充气头饰"
+      },
+      {
+        "sku": "帆布手提袋(素色)",
+        "category": "apparel",
+        "margin": "约52-61%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "canvas tote bag plain",
+          "cotton tote show bag"
+        ],
+        "sourcing": "1688: 帆布袋"
+      },
+      {
+        "sku": "展会纪念徽章套装",
+        "category": "gift",
+        "margin": "约58-67%",
+        "matchScore": 3,
+        "riskNote": "",
+        "keywords": [
+          "enamel pin badges",
+          "cute pin badges backpack"
+        ],
+        "sourcing": "1688: 徽章套装"
+      }
+    ]
+  },
+  {
+    "id": "prime-big-deal-days-2027",
+    "name": "Prime Big Deal Days(10月场)",
+    "nameEn": "Amazon Prime Big Deal Days",
+    "icon": "📦",
+    "date": "2027-09-29",
+    "month": 9,
+    "importance": "A",
+    "category": "festival",
+    "themeColor": "#f59e0b",
+    "products": [
+      {
+        "sku": "可叠放收纳盒",
+        "category": "home",
+        "margin": "约52-61%",
+        "matchScore": 4,
+        "riskNote": "日期按2026年9/29-10/5惯例预估，待官宣后校准",
+        "keywords": [
+          "stackable storage boxes",
+          "stackable bins organising"
+        ],
+        "sourcing": "1688: 叠放收纳盒"
+      },
+      {
+        "sku": "自封快递袋套装",
+        "category": "office",
+        "margin": "约56-65%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "poly mailer bags",
+          "mailing bags self seal"
+        ],
+        "sourcing": "1688: 快递袋"
+      },
+      {
+        "sku": "硅胶食品密封夹",
+        "category": "home",
+        "margin": "约58-67%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "silicone bag clips",
+          "food clips sealing set"
+        ],
+        "sourcing": "1688: 硅胶封口夹"
+      }
+    ]
+  },
+  {
+    "id": "diwali-2027",
+    "name": "排灯节Diwali",
+    "nameEn": "Diwali Festival of Lights",
+    "icon": "🪔",
+    "date": "2027-10-29",
+    "month": 10,
+    "importance": "B",
+    "category": "festival",
+    "themeColor": "#f59e0b",
+    "products": [
+      {
+        "sku": "纸灯笼挂饰",
+        "category": "decor",
+        "margin": "约55-64%",
+        "matchScore": 5,
+        "riskNote": "关键词避开lamp/light/lighting禁词",
+        "keywords": [
+          "diwali lanterns",
+          "paper lantern decor",
+          "diwali decoration"
+        ],
+        "sourcing": "1688: 纸灯笼"
+      },
+      {
+        "sku": "彩米画模板套装",
+        "category": "craft",
+        "margin": "约57-66%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "rangoli stencil kit",
+          "rangoli templates"
+        ],
+        "sourcing": "1688: 彩米画模板"
+      },
+      {
+        "sku": "陶土小油灯装饰",
+        "category": "decor",
+        "margin": "约54-63%",
+        "matchScore": 4,
+        "riskNote": "",
+        "keywords": [
+          "clay diya decoration",
+          "diya holders diwali"
+        ],
+        "sourcing": "1688: 陶土油灯"
       }
     ]
   }
