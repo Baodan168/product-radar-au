@@ -168,9 +168,10 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     # Separate dates for radar and discovery
     # 2026-11-11 同步UK修复:月桶键(YYYY-MM)在断供场景会成为排序最大键,
     # 劫持 curDate 默认视图为整月汇总(uk站11-11事故)。只保留标准日键。
-    _day_re = re.compile(r'^\d{4}-\d{2}-\d{2}$')
-    radar_dates = sorted((k for k in radar_all.keys() if _day_re.match(k)), reverse=True)
-    discovery_dates = sorted((k for k in discovery_all.keys() if _day_re.match(k)), reverse=True)
+    # 12-03:日期列表纳入月桶键(月度汇总入口,DE实修同步);curDate默认仍锁日键(11-11防护)
+    _day_re = re.compile(r'^\d{4}-\d{2}-\d{2}$'); _month_re = re.compile(r'^\d{4}-\d{2}$')
+    radar_dates = sorted((k for k in radar_all.keys() if _day_re.match(k) or _month_re.match(k)), reverse=True)
+    discovery_dates = sorted((k for k in discovery_all.keys() if _day_re.match(k) or _month_re.match(k)), reverse=True)
     # Keep all_dates for backward compatibility
     all_dates = sorted(set(radar_dates + discovery_dates), reverse=True)
 
