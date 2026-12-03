@@ -311,6 +311,8 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     # 护栏按 insights/products 记录总数比较（见 safe_write._record_count）：
     # 月度合并压键数不压记录数，默认 0.5 即可放行，无需放宽比例。
     write_data_js(BASE / 'output' / 'data' / 'disc-all.js', 'DISC_ALL', discovery_js)
+    # 2026-12-03 瘦身：搜索索引(最大单块,UK 1.2MB)外置懒加载,不再进 PLATFORM_DATA 内联块
+    write_data_js(BASE / 'output' / 'data' / 'search-index.js', '__SEARCH_DATA__', search_index)
     ok, note = write_data_js(BASE / 'output' / 'data' / 'festivals.js', 'FESTIVALS', festivals_payload)
     if not ok:
         _load_errors.append(note)
@@ -351,7 +353,6 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
         'PROD_STATUS': prod_status,
         'SEASON_EVENTS': season_events,
         'METRICS': metrics,
-        'SEARCH_INDEX': search_index,
         'KANBAN_COLS': KANBAN_COLUMNS,
         'INJECT_CFG': kanban_inject,
         'LOAD_ERRORS': _load_errors,
