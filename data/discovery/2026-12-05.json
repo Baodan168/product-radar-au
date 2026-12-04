@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T07:10:00+08:00",
+  "scan_date": "2026-12-05",
+  "scan_time": "07:10 CST",
+  "summary": "周六自由方向，锁定澳洲盛夏（12-2月）数据信号最强的4个不同主品类：充气旅行颈枕（AU旅行枕榜低价空档）、儿童沙滩玩具套装（Sandboxes & Beach Toys榜活跃+低价带缺位）、沙滩除沙刷（新品榜低竞争先发窗口）、驱蚊手环（可穿戴驱蚊榜低价带空档）。经14天历史去重，无同主品类重复。全部通过产品红线（非电子、无液体膏体、≤200g、包装≤30×21×6cm）。本批为新发现方向，均未在近14天推荐过。",
+  "insights": [
+    {
+      "keyword": "inflatable travel neck pillow",
+      "keyword_cn": "充气旅行颈枕",
+      "amazon_keyword": "inflatable travel neck pillow airplane",
+      "search_1688": "充气U型枕 按压式 旅行护颈枕 便携",
+      "demand_signals": [
+        "Amazon AU「Travel Pillows」类目畅销榜活跃：低价充气款LifeChic A$19.52仅68评、DAWNTREES 2-pack A$45.99仅62评，与记忆棉款Cabeau A$44.97/10,347评形成明显分层，低价带竞争稀薄（来源：Amazon.com.au Travel Pillows Best Sellers）",
+        "A$12.99-16.99价格带仅1-2个有效listing（WEERSHUN A$16.99/865评、充气款A$12.99/192评），正是config.json价格带内，空档明确（来源：同上）",
+        "1688源头报价¥2.5-7，多数48小时发货、一件代发，供应链成熟、采购成本极低（来源：1688充气u型枕批发页）",
+        "澳洲12-2月盛夏+圣诞新年出行高峰，长途自驾、航班、露营场景集中爆发，颈枕属高频出行刚需（来源：南半球季节校准+消费习惯）"
+      ],
+      "trend_score": 78,
+      "trend_direction": "rising",
+      "reason": "圣诞新年出行季启动，旅行枕需求进入全年最旺窗口；AU站低价充气款供给稀薄，大牌只占A$25以上高价带，A$12.99-16.99存在明确卡位机会，且1688成本仅¥2.5-7，硬成本利润率可超40%。",
+      "action": "定价A$12.99（2-pack或单只轻量款，控制重量≤200g）；1688采购关键词：充气U型枕 按压式 旅行护颈枕，选PVC植绒或牛奶丝轻量款，折叠后包装≤30×21×6cm",
+      "competition": "低-中。低价带仅2个有效listing（评论68-865），品牌集中度低；高价带被Cabeau/trtl/SARISUN占据，不正面竞争。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 80,
+        "profit": 85,
+        "final": 81,
+        "recommendation": "是",
+        "profit_window": "2026年12月底-2027年1月（圣诞新年出行+暑期）"
+      }
+    },
+    {
+      "keyword": "kids beach toys sand set",
+      "keyword_cn": "儿童沙滩玩具套装",
+      "amazon_keyword": "kids beach toys sand set with bag",
+      "search_1688": "儿童沙滩玩具套装 铲子 模具 网袋",
+      "demand_signals": [
+        "Amazon AU「Sandboxes & Beach Toys」畅销榜活跃，多件套装是主力形态：Sotodik 19pcs A$28.99/191评、14pcs套装A$30.99/42评、Fegalop 31pcs A$28.99/15评（来源：Amazon.com.au Best Sellers）",
+        "Hot New Releases「Sand & Beach Toys」中多件套装、网眼玩具袋持续上新，新品供给活跃，夏季玩具赛道热度延续（来源：Amazon.com.au Hot New Releases）",
+        "现有套装集中在A$25-60，A$8.99-16.99价格带套装形态缺位，低价带存在空白（来源：同上榜单）",
+        "1688儿童沙滩玩具套装源头价¥1.45-11.5，夏季为玩具产业带出货旺季，货源充足（来源：1688沙滩玩具批发页）"
+      ],
+      "trend_score": 76,
+      "trend_direction": "rising",
+      "reason": "澳洲盛夏刚至（12-2月），海滩场景是圣诞假期家庭出行的核心场景，沙滩玩具是季节性刚需；榜单验证套装形态需求成立，但低价带无人卡位，我们以A$14.99切入可承接价格敏感家庭。",
+      "action": "定价A$14.99（选14pcs以内轻量模具套装，含铲子/模具/网袋，控制总重≤200g、包装≤30×21×6cm，避开大件套装超重风险）；1688采购关键词：儿童沙滩玩具套装 铲子 模具，选轻量小件款",
+      "competition": "中。套装形态卖家多、同质化风险存在（Sotodik等191-42评），但低价带缺位，差异化靠轻量套装+价格卡位；需在图片上突出「轻量便携+网袋收纳」差异点。",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 75,
+        "profit": 82,
+        "final": 76,
+        "recommendation": "是",
+        "profit_window": "2026年12月中-2027年1月（盛夏海滩季）"
+      }
+    },
+    {
+      "keyword": "beach sand remover brush",
+      "keyword_cn": "沙滩除沙刷",
+      "amazon_keyword": "beach sand remover brush mitt",
+      "search_1688": "沙滩刷 去沙刷 清洁刷 便携",
+      "demand_signals": [
+        "Hot New Releases「Sand & Beach Toys」中Beach Sand Remover（A$8.69）、TOYANDONA 2pcs软沙刷（A$15.09）刚上架，评论数仅个位数，属低竞争先发窗口（来源：Amazon.com.au Hot New Releases Sand & Beach Toys）",
+        "该方向无头部品牌占位，畅销榜尚未被大卖家垄断，先发者有1-2个月窗口期（来源：同上，榜单交叉验证）",
+        "澳洲盛夏海滩季（12-2月）+圣诞假期海滩出游高峰，从沙滩离开时「去沙」是家庭与露营人群的刚性痛点，复购与口碑传播场景明确（来源：南半球季节校准+消费习惯）",
+        "1688沙滩清洁刷具源头价¥1.38-5.8，轻小件物流友好，采购成本极低（来源：1688玩具/清洁刷批发页）"
+      ],
+      "trend_score": 72,
+      "trend_direction": "rising",
+      "reason": "新品榜刚出现该品类且评论极少，说明需求开始被平台流量验证但供给尚未跟上；澳洲海滩季刚开始，痛点型轻小件在A$8.99定价下利润率仍可超30%，适合卡位测试。",
+      "action": "定价A$8.99（单只除沙刷或2只装，重量≤100g、包装≤30×21×6cm）；1688采购关键词：沙滩刷 去沙刷，选软毛长柄或手套式，注意刷毛质量（差评多集中在掉毛）",
+      "competition": "低。新品为主、评论个位数-几十，无头部品牌；主要风险是需求规模待验证，建议首批小批量测款。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 82,
+        "profit": 78,
+        "final": 75,
+        "recommendation": "是",
+        "profit_window": "2026年12月底-2027年1月（假期海滩高峰）"
+      }
+    },
+    {
+      "keyword": "mosquito repellent bracelet pack",
+      "keyword_cn": "驱蚊手环（多只装）",
+      "amazon_keyword": "mosquito repellent bracelets outdoor pack",
+      "search_1688": "驱蚊手环 驱蚊贴 精油 批发",
+      "demand_signals": [
+        "Amazon AU「Wearable Insect & Pest Repellents」类目榜存在：SCIENCEGEEK 12-pack PU皮革手环A$12.99仅21评（4.4分）、12 Pack PU款22评，低价带竞争极度稀薄（来源：Amazon.com.au Best Sellers）",
+        "Hot New Releases「Insect & Pest Repellents」中驱蚊手环12-pack在列、驱蚊贴新品（Komiyaa 27-pack A$9.99、Gooduanduan 144pcs A$12.99）持续入场，同赛道需求与供给双双活跃（来源：Amazon.com.au Hot New Releases）",
+        "头部Cliganic 10-pack A$29.12/35,282评占据高价带，A$8.99-16.99为明确空白区间（来源：同上榜单）",
+        "澳洲12-2月夏季蚊虫/沙蝇旺季，露营、钓鱼、烧烤、海滩场景刚需；与12/2已推的防蚊头网形成互补——头网覆盖钓鱼/园艺头部场景，手环覆盖全人群日常佩戴（来源：季节校准+榜单数据）"
+      ],
+      "trend_score": 74,
+      "trend_direction": "rising",
+      "reason": "夏季蚊虫旺季启动，可穿戴驱蚊是低客单高频消耗品，复购逻辑成立；AU站低价带手环供给几乎空白，大牌高价带不构成直接竞争，12只装在A$12.99定价下利润率约43%。",
+      "action": "定价A$12.99（12-pack PU皮革或编织款，单只轻量、整套约50-80g、包装≤30×21×6cm）；1688采购关键词：驱蚊手环 精油 编织款，注意选无DEET、精油配方稳定的货源，规避功效差评",
+      "competition": "中-低。低价带仅21-22评的新品；主要风险是功效口碑两极（有用户反馈防护效果有限），需在主图与详情诚实标注使用场景，首批小批量验证。",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 78,
+        "profit": 80,
+        "final": 76,
+        "recommendation": "是",
+        "profit_window": "2026年12月-2027年1月（夏季蚊虫旺季）"
+      }
+    }
+  ],
+  "trend_forecast": "① 12/29-01/04窗口：圣诞新年假期叠加澳洲盛夏，海滩露营、自驾出游、跨城航班进入全年峰值，沙滩玩具套装、充气旅行颈枕、驱蚊手环为主力，除沙刷承接假期海滩清洁刚需；此为12月最强档，最晚空运下单死线12/08（按12/29倒推3周，空运10-15天+备货入仓）。② 01/05-01/11窗口：暑期中段，露营钓鱼烧烤场景持续，驱蚊手环（户外全人群佩戴）、充气颈枕（返程与周末游）需求延续，沙滩玩具借假期尾单继续出货；最晚空运下单死线12/15。③ 01/12-01/18窗口：暑期尾声+澳洲日（1/26）前预热启动，户外聚会与家庭海滩日增多，除沙刷、沙滩玩具在夏季清货前仍有最后一波补量，充气颈枕切入澳洲日自驾出行场景；最晚空运下单死线12/22。④ 01/19-01/26窗口：澳洲日长周末+1月底Back to School前的最后户外窗口，除沙刷（假期海滩）、充气颈枕（返校通勤/旅行）承接残余需求；此后夏季品类逐步过峰，1月底起不再追加沙滩与驱蚊品类备货，最晚空运下单死线12/29。"
+}
