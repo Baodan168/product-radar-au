@@ -77,7 +77,7 @@ def _pick(p: dict) -> dict:
 
 
 # 价格符号跟站点走（config.json currency，不再硬编码；2026-12-05 同步DE站）
-_CURRENCY_SYMBOL = {'EUR': '€', 'GBP': '£', 'USD': '$', 'AUD': 'A$'}
+_CURRENCY_SYMBOL = {'EUR': '€', 'GBP': '£', 'USD': '$', 'AUD': 'A$'}  # site-check: allow 货币映射表本身含全币种
 
 
 def _currency_symbol() -> str:
