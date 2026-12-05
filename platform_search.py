@@ -23,6 +23,8 @@ def build_search_index():
         for f in sorted(disc_dir.glob("*.json")):
             try:
                 data = json.loads(f.read_text(encoding="utf-8"))
+                if not isinstance(data, dict):
+                    continue
                 for ins in data.get("insights", []):
                     entries.append({
                         "type": "discovery",
@@ -48,6 +50,8 @@ def build_search_index():
                 continue
             try:
                 data = json.loads(f.read_text(encoding="utf-8"))
+                if not isinstance(data, dict):
+                    continue
                 scan_date = data.get("scan_date", "")
                 if scan_date in seen_dates:
                     continue

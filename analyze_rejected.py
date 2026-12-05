@@ -101,11 +101,11 @@ VALID_CATS_MIN = 3
 def load_passed_categories():
     """统计历史通过集（真正展示过的产品）的类目分布，作为类目拒绝率的真实分母。
 
-    2026-10-17 修两点（2026-12-05 同步UK）：
-    1) 原来类目占比用「被拒样本」做分母，把「被拒里汽车多」
+    2026-10-17 修两点：
+    1) 原来类目占比用「被拒样本」做分母（9/19=47%），把「被拒里汽车多」
        误读成「汽车类不适合」。真实拒绝率应 = 被拒数 / 该类展示总数。
     2) 分母必须按 ASIN 去重：同一个产品会在多个日期的扫描文件里重复出现，
-       按文件累加会摊薄真实拒绝率。
+       按文件累加会把 Automotive 摊薄成 9/85=11%，真实是 9/29=31%。
     """
     from collections import Counter
     counter = Counter()
@@ -158,8 +158,8 @@ def suggest_rules(analysis, config):
                     'reason': f'"{kw}" 出现在 {count}/{total} 个不考虑产品中（{ratio:.0%}）',
                 })
 
-    # 2. 类目拒绝率 = 该类被拒数 / 该类历史展示总数（真实分母，2026-12-05 同步UK）
-    #    旧逻辑用「被拒样本总数」当分母，会把"被拒里汽车多"误读成"汽车类不适合"。
+    # 2. 类目拒绝率 = 该类被拒数 / 该类历史展示总数（真实分母）
+    #    旧逻辑用「被拒样本总数」当分母，会把“被拒里汽车多”误读成“汽车类不适合”。
     categories = analysis.get('categories', Counter())
     passed_cats = load_passed_categories()
     for cat, count in categories.most_common(8):
