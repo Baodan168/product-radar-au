@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T07:10:00+08:00",
+  "scan_date": "2026-12-07",
+  "scan_time": "07:10",
+  "summary": "本轮发现3条选品机会，覆盖厨房工具、户外露营/BBQ、文具办公3个不同主品类（周一轮换方向厨房+户外，第三方向以文具替补，文具主品类距上次推荐11-16已超14天）。关键词量化验证：cherry pitter/silicone grill gloves/tearable adhesive tape等5词在AU站ABA全部NO_DATA（小站覆盖薄，属预期），3条候选demand_signals均有≥3条其他来源真实信号支撑故保留，按规则降权并注明「未过数据验证」。红线筛查：Kmart加热冰淇淋勺因USB充电被否；Outdoor Cooking榜#1滚动烧烤篮因304不锈钢超200g红线被否。价格带A$9.99-14.99，均按Lee硬成本口径（佣金+FBA A$4.2+采购）核算利润率≥20%。历史去重：近14天无同主品类重复。",
+  "insights": [
+    {
+      "keyword": "cherry pitter",
+      "keyword_cn": "樱桃去核器",
+      "amazon_keyword": "cherry pitter kitchen utensil",
+      "search_1688": "樱桃去核器 去核器 批发",
+      "demand_signals": [
+        "Amazon AU Kitchen畅销榜在榜：OXO Cherry & Olive Pitter 2,100+ review、OXO Quick-Release Multi-Cherry Pitter 2,488 review，品类需求被验证（来源：Amazon AU Kitchen Best Sellers 2026-12-07）",
+        "平价位竞争薄弱：Avanti合金去核器仅29 review、A$17.99，A$8.99-16.99价格带无强品牌占位，存在平价替代空白（来源：Amazon AU产品页 B077FSSF5G）",
+        "1688跨境货源成熟且走量：樱桃去核器批发价¥10.8起、累计已售1.1万+件（来源：cu800批发数据 2026-12）",
+        "时令窗口启动：南半球车厘子季12月-2月，当前12月初恰是去核工具需求抬升起点（来源：config.json夏季时令日历+季节反转口径）"
+      ],
+      "trend_score": 82,
+      "trend_score_basis": "榜单在榜+平价空白+时令启动+货源走量四重支撑，但ABA未收录降权，综合82",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：澳洲车厘子季12月启动，去核工具需求随水果上市即时启动；榜单验证品类有真实销量，但OXO占据A$41-48高价段，平价段无品牌，正是品牌平替切入窗口；1688货源¥10.8可支撑A$12.99定价下37%硬成本利润率。",
+      "action": "定价A$12.99（OXO平价替代位），1688采购关键词「樱桃去核器」，目标采购价≤¥12；首单小批量测款，12月内空运补货赶车厘子季。",
+      "competition": "诚实标注：头部OXO两ASIN合计约4,600 review、品牌集中度高，但价格带A$41-48远离我方定价；平价位Avanti仅29 review、无其他强对手，竞争强度中等偏低。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 78,
+        "profit": 85,
+        "final": 82,
+        "recommendation": "推荐-测款优先",
+        "profit_window": "2026-12至2027-02（车厘子季）"
+      }
+    },
+    {
+      "keyword": "silicone grill gloves",
+      "keyword_cn": "硅胶耐高温烧烤手套",
+      "amazon_keyword": "silicone heat resistant grill gloves",
+      "search_1688": "硅胶烧烤手套 耐高温 手套 批发",
+      "demand_signals": [
+        "Amazon AU Outdoor Cooking畅销榜在榜：INKBIRD 1472°F/800℃耐高温硅胶手套 514 review、A$29.99（来源：Amazon AU Outdoor Cooking Best Sellers 2026-12-07）",
+        "澳洲12-2月为BBQ旺季，config.json夏季热卖方向明确包含bbq，户外烹饪配件进入需求高峰（来源：config.json seasonal_categories.summer_hot）",
+        "黑五周期户外烧烤促销热度高：BCF黑五主推烧烤露营装备、九号网黑五导购将户外烧烤列为重点品类（来源：BCF/九号网 2026-11报道）"
+      ],
+      "trend_score": 74,
+      "trend_score_basis": "旺季+榜单在榜+促销热度三重支撑，品类非新奇特属稳定刚需，ABA未收录降权，综合74",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：澳洲进入12-2月BBQ旺季，耐高温手套是户外翻烤的刚需安全配件，INKBIRD以A$29.99高价在榜证明支付意愿存在，A$14.99平价位有明显价差空间；夏季高温场景持续整个12-2月，窗口长。",
+      "action": "定价A$14.99，1688采购关键词「硅胶烧烤手套 耐高温」；⚠️重量红线提醒：手套成对常达250g+，采购时必须要求单只克重≤100g或按单只装售卖，确保≤200g红线。",
+      "competition": "诚实标注：INKBIRD 514 review在榜为最强对手，但价格A$29.99远高于我方；品牌分散、无垄断型玩家，平价段竞争中等。",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 70,
+        "profit": 82,
+        "final": 75,
+        "recommendation": "推荐-测款",
+        "profit_window": "2026-12至2027-02（BBQ季）"
+      }
+    },
+    {
+      "keyword": "tearable adhesive tape",
+      "keyword_cn": "撕拉胶带（手撕即断免剪刀）",
+      "amazon_keyword": "tearable adhesive tape gift wrap",
+      "search_1688": "手撕胶带 易撕胶带 批发",
+      "demand_signals": [
+        "Kmart $2.50/2卷撕拉胶带线下线上爆红，BHG专题报道，TikTok多账号反复传播（来源：Better Homes & Gardens AU 2026-11-04）",
+        "购买意图明确且高频：「Christmas hack」「game changer」评论密集，用户主动找货（来源：BHG报道内TikTok用户评论，多条）",
+        "圣诞包装季12月为需求高峰，免剪刀设计切中节日包装痛点，时点契合（来源：澳洲节日日历+Kmart报道时点11月初传播、12月达峰）"
+      ],
+      "trend_score": 70,
+      "trend_score_basis": "本土社媒爆红+节日季时点双重信号，但客单价低、Amazon端需求未被ABA验证，降权后70",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：Kmart撕拉胶带爆红证明本土对免剪刀胶带的真实需求，Amazon AU端尚未形成对应专营listing，属于「本土已验证、Amazon空白」的经典切入形态；12月圣诞包装季是需求最高峰，错过需等明年。",
+      "action": "定价A$9.99（3卷装组合，避开Kmart $2.50的低价锚点），1688采购关键词「手撕胶带/易撕胶带」；首单小批量试，重点看圣诞季动销。",
+      "competition": "诚实标注：Amazon AU暂未见明显专营listing，竞争暂弱；但Kmart $2.50极低价构成心理锚点，需靠组合装与便利性支撑A$9.99定价，价格敏感度高。",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 72,
+        "profit": 70,
+        "final": 70,
+        "recommendation": "谨慎推荐-小批量试",
+        "profit_window": "2026-12（圣诞包装季）"
+      }
+    }
+  ],
+  "trend_forecast": "① 2027年1月上旬（1/4-1/11）：新年叠加暑期中段，澳洲家庭户外聚餐与BBQ活动延续，驱动户外BBQ配件方向——耐高温烧烤手套、烧烤工具配件在1月初仍有稳定动销窗口，最晚空运下单死线12/14（按窗口开始日1/4倒推3周，空运10-15天+备货上架）。② 2027年1月中旬（1/12-1/18）：新年过后厨房食品处理需求回补，车厘子季持续至2月，驱动厨房食品处理工具方向——樱桃去核器、水果处理小工具在1月中旬迎来第二波动销，最晚空运下单死线12/22。③ 2027年1月下旬（1/19-1/25）：澳洲返校季1月底启动，驱动文具办公方向——笔类、胶带、学习收纳用品随返校采购潮放量，撕拉胶带等包装文具延续圣诞余温，最晚空运下单死线12/29。④ 2027年1月底至2月初（1/26-2/1）：车厘子季尾段叠加夏末BBQ收官，驱动食品处理+户外收官组合方向——去核器等厨房工具抓季末补货，BBQ配件抓夏末清仓前最后一轮购买，最晚空运下单死线1/2。注意：以上窗口全部按空运10-15天时效倒推（Lee 2026-10-16口径），超死线下单将赶不上窗口，宁缺毋滥不硬凑。"
+}
