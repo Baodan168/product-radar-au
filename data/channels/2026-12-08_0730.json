@@ -1,0 +1,1096 @@
+{
+  "scan_date": "2026-12-08",
+  "scan_time": "07:30",
+  "scan_ts": "2026-12-08_0730",
+  "stats": {
+    "total_scanned": 219,
+    "passed_filter": 1,
+    "rejected": 218,
+    "channels": {
+      "youtube_review": 1,
+      "etsy_trending": 1,
+      "bsr": 1,
+      "ozbargain": 1,
+      "temu_trending": 1,
+      "multi_source": 1,
+      "tiktok_verified": 1
+    },
+    "detail_reject": {
+      "尺寸超标": 1
+    },
+    "theme_trimmed": [],
+    "trend_categories": {
+      "garden": 100,
+      "pets": 100,
+      "phone": 100,
+      "office": 90,
+      "sports": 88,
+      "kitchen": 87
+    },
+    "supply_demand": {
+      "kitchen": {
+        "ratio": 18.1,
+        "demand": 87,
+        "supply": 120,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "phone": {
+        "ratio": 15.2,
+        "demand": 100,
+        "supply": 732,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "home decor": {
+        "ratio": 10.3,
+        "demand": 81,
+        "supply": 2680,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "garden": {
+        "ratio": 9.1,
+        "demand": 100,
+        "supply": 61874,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "bathroom": {
+        "ratio": 7.5,
+        "demand": 68,
+        "supply": 8615,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "kitchen_gadgets": {
+        "ratio": 6.3,
+        "demand": 30,
+        "supply": 120,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "bedding": {
+        "ratio": 5.6,
+        "demand": 60,
+        "supply": 44838,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "cleaning": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      }
+    },
+    "divergences": {
+      "kitchen": {
+        "current_heat": 96,
+        "previous_heat": 100,
+        "heat_change_pct": -4.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "car": {
+        "current_heat": 82,
+        "previous_heat": 58,
+        "heat_change_pct": 41.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "pets": {
+        "current_heat": 72,
+        "previous_heat": 80,
+        "heat_change_pct": -10.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "crafts": {
+        "current_heat": 100,
+        "previous_heat": 100,
+        "heat_change_pct": 0.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "travel": {
+        "current_heat": 82,
+        "previous_heat": 58,
+        "heat_change_pct": 41.4,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "phone": {
+        "current_heat": 48,
+        "previous_heat": 54,
+        "heat_change_pct": -11.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "eco": {
+        "current_heat": 100,
+        "previous_heat": 98,
+        "heat_change_pct": 2.0,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "garden": {
+        "current_heat": 91,
+        "previous_heat": 76,
+        "heat_change_pct": 19.7,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "office": {
+        "current_heat": 77,
+        "previous_heat": 76,
+        "heat_change_pct": 1.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "seasonal": {
+        "current_heat": 91,
+        "previous_heat": 72,
+        "heat_change_pct": 26.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "bathroom": {
+        "current_heat": 58,
+        "previous_heat": 54,
+        "heat_change_pct": 7.4,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "lighting": {
+        "current_heat": 67,
+        "previous_heat": 63,
+        "heat_change_pct": 6.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "baby": {
+        "current_heat": 48,
+        "previous_heat": 41,
+        "heat_change_pct": 17.1,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "kitchen_gadgets": {
+        "current_heat": 10,
+        "previous_heat": 28,
+        "heat_change_pct": -64.3,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "cleaning": {
+        "current_heat": 34,
+        "previous_heat": 54,
+        "heat_change_pct": -37.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "storage": {
+        "current_heat": 39,
+        "previous_heat": 45,
+        "heat_change_pct": -13.3,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "sports": {
+        "current_heat": 44,
+        "previous_heat": 45,
+        "heat_change_pct": -2.2,
+        "direction": "stable",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "beauty": {
+        "current_heat": 34,
+        "previous_heat": 50,
+        "heat_change_pct": -32.0,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "home decor": {
+        "current_heat": 82,
+        "previous_heat": 63,
+        "heat_change_pct": 30.2,
+        "direction": "rising",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "bedding": {
+        "current_heat": 5,
+        "previous_heat": 9,
+        "heat_change_pct": -44.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      }
+    },
+    "gap_opportunities": 17
+  },
+  "products": [
+    {
+      "asin": "B0FC2NGWNX",
+      "name": "Pokemon Official Double Duvet Cover Set, Retro Design | Blue Reversible Pikachu Squirtle Charmander 2 Sided Bedding Cove",
+      "price": 11.24,
+      "reviews": 115,
+      "rating": 4.4,
+      "rank": 3,
+      "category": "Bedding",
+      "channel": "bsr",
+      "channel_name": "Amazon畅销榜",
+      "review_info": "115 reviews, 4.4★",
+      "amazon_url": "https://www.amazon.com.au/dp/B0FC2NGWNX",
+      "image_url": "https://m.media-amazon.com/images/I/9148G0SLHOL._AC_UL320_.jpg",
+      "sources": [
+        "Ozbargain折扣",
+        "Temu热销",
+        "TikTok趋势",
+        "YouTube种草",
+        "Etsy趋势"
+      ],
+      "profit_margin": 0.361,
+      "net_profit": 4.05,
+      "cost_breakdown": {
+        "commission": 1.69,
+        "fba": 4.2,
+        "sourcing": 1.3,
+        "total_cost": 7.19
+      },
+      "off_season": false,
+      "verify_status": "verified",
+      "sd_score": 20,
+      "sd_label": "🌊 深蓝海",
+      "sd_info": {
+        "ratio": 5.6,
+        "demand": 60,
+        "supply": 44838,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "div_score": -10,
+      "div_label": "📉 品类降温(-44%)",
+      "div_info": {
+        "current_heat": 5,
+        "previous_heat": 9,
+        "heat_change_pct": -44.4,
+        "direction": "falling",
+        "dates": [
+          "2026-12-07_0730",
+          "2026-12-07_1740"
+        ]
+      },
+      "signal_level": "strong",
+      "signal_label": "🔴 强信号",
+      "external_sources": [
+        "TikTok",
+        "Ozbargain",
+        "Temu",
+        "Etsy",
+        "YouTube"
+      ],
+      "internal_sources": [
+        "畅销榜"
+      ],
+      "score": 156,
+      "score_breakdown": {
+        "🎵 TikTok": 20,
+        "🔥 Ozbargain": 12,
+        "🛒 Temu": 8,
+        "🎨 Etsy": 6,
+        "▶️ YouTube": 10,
+        "🔴 强信号": 20,
+        "🔥 多源热门(pets)": 23,
+        "🟡 中等竞争": 5,
+        "💰 超高利润": 12,
+        "🌊 深蓝海": 20,
+        "📉 品类降温(-44%)": -10
+      },
+      "stars": 5,
+      "is_new": false,
+      "first_seen": "2026-12-05",
+      "is_multi": true,
+      "is_event": false,
+      "channel_tags": [
+        "youtube_review",
+        "etsy_trending",
+        "bsr",
+        "ozbargain",
+        "temu_trending",
+        "multi_source",
+        "tiktok_verified"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "keyword": "office",
+      "category": "office",
+      "heat": 90,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pen",
+        "mouse",
+        "notebook",
+        "laptop",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "pen holder",
+        "pen set",
+        "fountain pen",
+        "mouse",
+        "notebook",
+        "laptop stand",
+        "laptop sleeve",
+        "laptop cooler"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 90,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=pen+holder",
+      "url_google": "https://trends.google.com/trends/explore?q=pen+holder&geo=AU"
+    },
+    {
+      "keyword": "pets",
+      "category": "pets",
+      "heat": 100,
+      "score": 75,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "pet",
+        "cat",
+        "grooming",
+        "collar",
+        "bed"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "pet grooming",
+        "pet bed",
+        "pet feeder",
+        "cat toy",
+        "cat bed",
+        "cat collar",
+        "cat scratcher",
+        "pet grooming brush"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 100,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=pet+grooming",
+      "url_google": "https://trends.google.com/trends/explore?q=pet+grooming&geo=AU"
+    },
+    {
+      "keyword": "sports",
+      "category": "sports",
+      "heat": 88,
+      "score": 74,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "sport",
+        "exercise",
+        "resistance",
+        "fitness",
+        "gym"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "sport",
+        "exercise",
+        "resistance",
+        "resistance band",
+        "fitness tracker",
+        "foam roller",
+        "gym bag",
+        "gym gloves"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 88,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=sport",
+      "url_google": "https://trends.google.com/trends/explore?q=sport&geo=AU"
+    },
+    {
+      "keyword": "lighting",
+      "category": "lighting",
+      "heat": 84,
+      "score": 73,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "strip",
+        "night light",
+        "solar light",
+        "fairy",
+        "led"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "LED strip",
+        "LED strip light",
+        "RGB strip",
+        "night light",
+        "solar light",
+        "fairy lights",
+        "fairy light curtain",
+        "LED bulb"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 84,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=LED+strip",
+      "url_google": "https://trends.google.com/trends/explore?q=LED+strip&geo=AU"
+    },
+    {
+      "keyword": "crafts",
+      "category": "crafts",
+      "heat": 82,
+      "score": 72,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "craft",
+        "stickers",
+        "brush",
+        "sewing",
+        "art"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "craft knife",
+        "craft supplies",
+        "DIY craft kit",
+        "stickers",
+        "brush",
+        "sewing",
+        "art supplies",
+        "paint set"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 82,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=craft+knife",
+      "url_google": "https://trends.google.com/trends/explore?q=craft+knife&geo=AU"
+    },
+    {
+      "keyword": "beauty",
+      "category": "beauty",
+      "heat": 82,
+      "score": 72,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "nail",
+        "brush",
+        "organiser",
+        "hair",
+        "mirror"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "nail art kit",
+        "nail tools",
+        "nail stickers",
+        "brush",
+        "organiser",
+        "hair clip",
+        "hair accessories",
+        "hair band"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 82,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=nail+art+kit",
+      "url_google": "https://trends.google.com/trends/explore?q=nail+art+kit&geo=AU"
+    },
+    {
+      "keyword": "seasonal",
+      "category": "seasonal",
+      "heat": 81,
+      "score": 72,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "gift",
+        "birthday",
+        "valentine",
+        "halloween",
+        "christmas"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "gift ideas",
+        "gift set",
+        "gift box",
+        "birthday gift",
+        "birthday decoration",
+        "birthday card",
+        "valentine gift",
+        "valentine card"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 81,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=gift+ideas",
+      "url_google": "https://trends.google.com/trends/explore?q=gift+ideas&geo=AU"
+    },
+    {
+      "keyword": "cleaning",
+      "category": "cleaning",
+      "heat": 72,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "mop",
+        "brush",
+        "cleaning",
+        "sponge",
+        "vacuum"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "brush",
+        "cleaning",
+        "sponge",
+        "vacuum",
+        "cleaner"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 72,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=brush",
+      "url_google": "https://trends.google.com/trends/explore?q=brush&geo=AU"
+    },
+    {
+      "keyword": "eco",
+      "category": "eco",
+      "heat": 74,
+      "score": 69,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "eco",
+        "sustainable",
+        "reusable",
+        "organic",
+        "bamboo"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "eco products",
+        "reusable bag",
+        "bamboo products",
+        "sustainable products",
+        "eco friendly",
+        "reusable food wrap",
+        "reusable straws",
+        "reusable bags"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 74,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=eco+products",
+      "url_google": "https://trends.google.com/trends/explore?q=eco+products&geo=AU"
+    },
+    {
+      "keyword": "storage",
+      "category": "storage",
+      "heat": 71,
+      "score": 68,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "basket",
+        "container",
+        "drawer",
+        "box",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "basket",
+        "container",
+        "drawer",
+        "organiser",
+        "floating shelf",
+        "wall shelf",
+        "corner shelf",
+        "food storage"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 71,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=basket",
+      "url_google": "https://trends.google.com/trends/explore?q=basket&geo=AU"
+    },
+    {
+      "keyword": "travel",
+      "category": "travel",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "travel",
+        "luggage",
+        "toiletry",
+        "passport",
+        "packing"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "travel",
+        "luggage",
+        "toiletry",
+        "passport",
+        "packing"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=travel",
+      "url_google": "https://trends.google.com/trends/explore?q=travel&geo=AU"
+    },
+    {
+      "keyword": "baby",
+      "category": "baby",
+      "heat": 65,
+      "score": 66,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "baby",
+        "nursery",
+        "child",
+        "kids",
+        "toddler"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "baby",
+        "nursery",
+        "child",
+        "kids",
+        "toddler"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 65,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=baby",
+      "url_google": "https://trends.google.com/trends/explore?q=baby&geo=AU"
+    },
+    {
+      "keyword": "car",
+      "category": "car",
+      "heat": 56,
+      "score": 63,
+      "gap_level": "strong",
+      "amazon_count": 0,
+      "amazon_reviews": 0,
+      "evidence": [
+        "automotive",
+        "dashboard",
+        "motor",
+        "phone holder",
+        "organiser"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "automotive",
+        "dashboard",
+        "motorcycle accessories",
+        "motorcycle cover",
+        "phone holder",
+        "organiser",
+        "vehicle",
+        "car accessories"
+      ],
+      "sd_info": {
+        "ratio": 0,
+        "demand": 56,
+        "supply": 0,
+        "label": "⚪ 数据不足",
+        "level": "no_data"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=automotive",
+      "url_google": "https://trends.google.com/trends/explore?q=automotive&geo=AU"
+    },
+    {
+      "keyword": "phone",
+      "category": "phone",
+      "heat": 100,
+      "score": 55,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 732,
+      "evidence": [
+        "earbuds",
+        "ring light",
+        "charger",
+        "holder",
+        "case"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "earbuds case",
+        "wireless earbuds",
+        "ring light",
+        "phone charger",
+        "wireless charger",
+        "car charger",
+        "holder",
+        "case"
+      ],
+      "sd_info": {
+        "ratio": 15.2,
+        "demand": 100,
+        "supply": 732,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=earbuds+case",
+      "url_google": "https://trends.google.com/trends/explore?q=earbuds+case&geo=AU"
+    },
+    {
+      "keyword": "home decor",
+      "category": "home decor",
+      "heat": 81,
+      "score": 52,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 2680,
+      "evidence": [
+        "decor",
+        "candle",
+        "clock",
+        "vase",
+        "frame"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "home decor",
+        "room decor",
+        "table decor",
+        "candle holder",
+        "scented candle",
+        "candle set",
+        "wall clock",
+        "desk clock"
+      ],
+      "sd_info": {
+        "ratio": 10.3,
+        "demand": 81,
+        "supply": 2680,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=home+decor",
+      "url_google": "https://trends.google.com/trends/explore?q=home+decor&geo=AU"
+    },
+    {
+      "keyword": "bathroom",
+      "category": "bathroom",
+      "heat": 68,
+      "score": 47,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 8615,
+      "evidence": [
+        "toilet",
+        "soap",
+        "bathroom",
+        "towel",
+        "shower"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 8,
+      "suggestions": [
+        "toilet",
+        "soap dispenser",
+        "soap dish",
+        "soap holder",
+        "bathroom",
+        "towel rail",
+        "towel rack",
+        "towel hook"
+      ],
+      "sd_info": {
+        "ratio": 7.5,
+        "demand": 68,
+        "supply": 8615,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=toilet",
+      "url_google": "https://trends.google.com/trends/explore?q=toilet&geo=AU"
+    },
+    {
+      "keyword": "bedding",
+      "category": "bedding",
+      "heat": 60,
+      "score": 45,
+      "gap_level": "weak",
+      "amazon_count": 5,
+      "amazon_reviews": 44838,
+      "evidence": [
+        "throw",
+        "sheet",
+        "bedding",
+        "blanket",
+        "pillow"
+      ],
+      "is_cross_validated": true,
+      "cross_sources": 7,
+      "suggestions": [
+        "throw",
+        "sheet",
+        "bedding",
+        "blanket",
+        "pillow",
+        "cushion"
+      ],
+      "sd_info": {
+        "ratio": 5.6,
+        "demand": 60,
+        "supply": 44838,
+        "label": "🌊 深蓝海",
+        "level": "deep_blue"
+      },
+      "source": "category_analysis",
+      "url_amazon": "https://www.amazon.com.au/s?k=throw",
+      "url_google": "https://trends.google.com/trends/explore?q=throw&geo=AU"
+    }
+  ],
+  "trend_summary": {
+    "top_categories": [
+      [
+        "garden",
+        100
+      ],
+      [
+        "pets",
+        100
+      ],
+      [
+        "phone",
+        100
+      ],
+      [
+        "office",
+        90
+      ],
+      [
+        "sports",
+        88
+      ],
+      [
+        "kitchen",
+        87
+      ]
+    ],
+    "cross_validated": [
+      "kitchen",
+      "garden",
+      "bathroom",
+      "cleaning",
+      "car",
+      "office",
+      "storage",
+      "lighting",
+      "pets",
+      "sports",
+      "crafts",
+      "bedding",
+      "travel",
+      "phone",
+      "beauty",
+      "home decor",
+      "baby",
+      "kitchen_gadgets",
+      "eco",
+      "seasonal"
+    ],
+    "demand_keywords": [
+      "#samarbete",
+      "#tiktokmademebuyit",
+      "${this.params.keyword}",
+      "${this.sensitivekeyword}",
+      "access innovative selling tools",
+      "accessories and gadgets",
+      "according to",
+      "according to the report",
+      "acne treatments",
+      "add furniture to create zones"
+    ],
+    "season": "summer",
+    "sources_scanned": [
+      "tiktok",
+      "ozbargain",
+      "temu",
+      "etsy",
+      "youtube",
+      "google_trends",
+      "reddit",
+      "market_intel"
+    ]
+  }
+}
