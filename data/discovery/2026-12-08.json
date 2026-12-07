@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T07:10:00+08:00",
+  "scan_date": "2026-12-08",
+  "scan_time": "07:10",
+  "summary": "本轮发现3条选品机会，覆盖宠物用品（猫抓板）、宠物用品（狗降温冰冻玩具）、户外水上（泳池潜水球）3个不同主品类（周二轮换方向宠物+文具办公；文具方向候选「wrapping paper cutter」命中11-24已推记录，按14天去重红线作废，改用户外水上方向替补，总数3条、品类3个不变）。关键词量化验证：double sided cat scratcher board / dog cooling chew toy frozen / underwater pool dive balls set 三词在AU站ABA全部NO_DATA（小站覆盖薄属预期），3条候选demand_signals均有≥3条其他来源真实信号支撑故保留，按规则降权并注明「未过数据验证」。红线筛查：降温垫A$47-57且超重仅作需求验证不入选；水枪类含电子/大件不入选。价格带A$12.99-15.99，均按Lee硬成本口径（佣金+FBA A$4.2+1688采购价，不计广告/退货/GST）核算利润率36.8%-42.7%，均≥20%。历史去重：近14天无同主品类重复，3条全部为新品方向（is_new=True 3条，is_new=False 0条）。",
+  "insights": [
+    {
+      "keyword": "cat scratcher board",
+      "keyword_cn": "瓦楞纸双面猫抓板",
+      "amazon_keyword": "double sided corrugated cat scratcher board",
+      "search_1688": "瓦楞纸猫抓板 猫抓板 跨境 批发",
+      "demand_signals": [
+        "Amazon AU宠物用品Hot New Releases在榜：Cat Scratching Board双面瓦楞纸款 A$8.49、4.4星18评——品类已进AU新榜但供给极稀薄，新供给窗口打开（来源：amazon.com.au Pet Supplies Hot New Releases 2026-12-08）",
+        "7NEWS 2026-12-02夏季宠物清单主推猫抓板：Lexi & Me Beach Box Cat Scratch Board被列为「夏天养猫必备」，媒体背书+A$20以下价格带验证（来源：7NEWS 2026-12-02）",
+        "澳洲本土电商交叉验证真实需求：Pet Circle（澳洲#1宠物电商）在售大量猫抓板，Pawise A$7.29/Zodiac A$9.99-39.49/Scream系列等，品类在线下+本土渠道成熟（来源：Pet Circle cat toys页 2026-12-08）",
+        "1688供应链成熟且走量：瓦楞纸猫抓板¥1.60-8.90，头部商家单款成交2.9万+笔，义乌源头工厂专供跨境亚马逊，货源充足（来源：1688/义乌购 2026-12-08）"
+      ],
+      "trend_score": 78,
+      "trend_score_basis": "Amazon AU新榜+本土媒体+本土电商+供应链四重支撑，ABA未收录降权，综合78",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：澳洲12月正式入夏，猫咪活动量上升+换季磨爪需求走强；7NEWS与Petstock同周集中推猫抓板=真实本土需求而非平台内流量假信号；Amazon AU站内新榜仅1款在位且仅18评、无品牌集中度，A$12.99差异化位完全空白；瓦楞纸猫抓板100-180g、包装远小于30×21×6cm红线，是宠物类里罕见的完美适配空运轻小件的品类，现在备货正好吃整个夏季+全年室内常青需求。",
+      "action": "定价A$12.99（双面加厚款，附猫薄荷球赠品做差异化，避开A$8.49低价锚点）；1688采购关键词「瓦楞纸猫抓板 跨境」，目标采购价≤¥6；选加厚不掉屑工艺（差评规避重点），首单小批量测款。",
+      "competition": "诚实标注：Amazon AU站内该细分在位仅1款（18评、无品牌集中度），竞争强度低；本土渠道有Pawise/Zodiac等品牌（Pet Circle在售）但Amazon AU站内无强势玩家，站内供给窗口清晰。风险：Kmart/线下低价锚点存在，靠加厚工艺+赠品差异化支撑定价。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 85,
+        "profit": 82,
+        "final": 78,
+        "recommendation": "推荐-测款优先",
+        "profit_window": "2026-12至2027-03（夏季+全年室内常青）"
+      }
+    },
+    {
+      "keyword": "dog cooling chew toy frozen",
+      "keyword_cn": "狗降温冰冻啃咬玩具",
+      "amazon_keyword": "dog cooling chew toy frozen water",
+      "search_1688": "狗降温玩具 冰冻玩具 注水 TPR 批发",
+      "demand_signals": [
+        "Amazon AU宠物用品Hot New Releases降温品类集中爆发：INVENHO降温垫A$56.99（193评）、Prisay降温垫A$57.99（200评）、KIKNIN/PETZOOKA等多款上榜——降温是当前AU宠物新榜最集中的方向，需求上行实锤（来源：amazon.com.au Pet Supplies Hot New Releases 2026-12-08）",
+        "7NEWS 2026-12-02「under $20」夏季宠物降温清单：Lexi & Me Squid Cooling Dog Toy（可注水冰冻）被列为狗子夏日必备，明确A$20以下价格带（来源：7NEWS 2026-12-02）",
+        "Petstock夏季指南+The Urban List联合推广：冰冻/注水玩具被定位为澳洲夏季遛狗解暑刚需，本土渠道主力背书（来源：Petstock blog + theurbanlist.com 2026）",
+        "1688货源现货：TPR冰冻骨头玩具¥4.5、注水冰冻磨牙棒/冰球均有现货批发，供应链无门槛（来源：1688 2026-12-08）"
+      ],
+      "trend_score": 76,
+      "trend_score_basis": "媒体+本土渠道+Amazon AU新榜三重支撑，但细分词ABA无收录、降温大类价格锚点偏高，降权后76",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：澳洲12月入夏，7NEWS（12-02）、Petstock、The Urban List同周集中推宠物降温品，Amazon AU新榜降温品类集中上榜，三源共振=真趋势；但站内降温大类头部是A$47-57的降温垫（超价格带+超重红线），A$8.99-16.99的冰冻啃咬玩具细分完全空白；冰冻玩具是夏季高频消耗品，具备复购逻辑，12-2月夏季主峰才刚启动，现在入场正是爬坡起点。",
+      "action": "定价A$12.99；1688采购关键词「狗降温玩具 冰冻 TPR」，目标采购价≤¥6；选食品级无毒TPR+可注水冰冻款，严禁带电池/电机款（非电子红线）；首单小批量测款，listing主打summer/frozen chew场景词。",
+      "competition": "诚实标注：Amazon AU站内冰冻啃咬玩具细分供给稀薄，竞争强度低；降温大类头部为A$47-57降温垫，属不同细分、价格带远高于我方，不构成正面竞争；本土最强对手是Petstock自有品牌Lexi & Me（线下渠道），站内窗口存在但需靠夏季场景词截流。",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 80,
+        "profit": 84,
+        "final": 77,
+        "recommendation": "推荐-测款",
+        "profit_window": "2026-12至2027-02（夏季高峰）"
+      }
+    },
+    {
+      "keyword": "underwater pool dive balls set",
+      "keyword_cn": "泳池潜水球套装（水下寻宝球）",
+      "amazon_keyword": "underwater pool dive balls game set",
+      "search_1688": "泳池潜水球 水下球 潜水玩具 跨境 批发",
+      "demand_signals": [
+        "Amazon AU Swimming Pool & Outdoor Water Toys畅销榜在位：Wahu Dive Balls 4只装 A$15.88、4.7星38评——澳洲本土运动品牌在榜验证品类需求，且评价数极低=供给未饱和（来源：amazon.com.au Swimming Pool & Outdoor Water Toys BSR 2026-12-08）",
+        "Kmart AU交叉验证真实需求：Kmart澳洲站有Pool Toys品类页在售潜水玩具（diving toys/kickboards/pool noodles）——Amazon有热度且Kmart同售=真实本土需求，排除平台内假信号（来源：kmart.com.au Pool Toys品类页 2026-12-08）",
+        "季节窗口启动：澳洲12-2月盛夏泳池季，12月中旬学校假期开始+圣诞海滩场景，水上玩具进入全年峰值（来源：南半球季节模型+学校假期日历）",
+        "1688货源现货：泳池寻宝潜水水球¥1.88/只（30只起订）、彩色水下潜水球¥15/10个，义乌/汕头工厂48小时发货（来源：1688 2026-12-08）"
+      ],
+      "trend_score": 74,
+      "trend_score_basis": "BSR在榜+Kmart本土验证+季节启动三重支撑，品类为季节性非常青，ABA未收录降权，综合74",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：澳洲12月入夏、泳池季刚启动，Wahu（澳洲本土品牌）潜水球在BSR在位证明需求真实，Kmart同售完成本土交叉验证；同榜水枪多为电子款或大件（超红线），轻小潜水球是价格带内少有的合规细分；12月中旬学校假期后需求陡增，现在空运下单正好卡在需求爬坡起点，窗口持续整个12-2月。",
+      "action": "定价A$15.99（4只装+收纳网袋，与Wahu A$15.88同带以组合差异化取胜）；1688采购关键词「泳池潜水球 水下球」，目标采购价≤¥4/只；首单小批量测款，主图打pool diving game场景。",
+      "competition": "诚实标注：Wahu在位（38评、4.7星）为最强对手，但品牌集中度低、评价数少、定价与我方重合，差异化靠4只装+收纳网袋+配色；同榜水枪/充气大件不构成同细分竞争。",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 75,
+        "profit": 80,
+        "final": 74,
+        "recommendation": "推荐-测款",
+        "profit_window": "2026-12至2027-02（泳池季）"
+      }
+    }
+  ],
+  "trend_forecast": "① 2026/12/29-2027/01/04（第4周）：Boxing Day（12/26）清仓潮后夏季场景延续+新年假期家庭泳池/海滩活动，驱动泳池潜水球与狗降温玩具方向——学校假期持续，水上和宠物降温需求维持高位，最晚空运下单死线12/08（按窗口开始日12/29倒推3周），本轮发现的三条候选若今日下单可赶上整个夏季窗口。② 2027/01/05-01/11（第5周）：1月家庭自驾/露营/泳池高峰+盛夏中段，驱动宠物降温+户外水上方向——狗冰冻玩具、猫抓板（夏季磨爪+室内常青）与潜水球在1月第二周仍有稳定动销，最晚空运下单死线12/15。③ 2027/01/12-01/18（第6周）：夏末前最后一波户外高峰+返校季（1月底开课）预热，驱动宠物降温收尾+文具办公方向——宠物降温品抓季末补货，笔袋/桌面收纳/胶带等学习用品随返校采购开始爬坡，最晚空运下单死线12/22。④ 2027/01/19-01/25（第7周）：澳洲返校季正式启动，驱动文具办公/学习收纳方向——学习收纳、胶带类进入年度采购峰值，同时猫抓板等常青宠物品维持动销，最晚空运下单死线12/29。⑤ 2027/01/26-02/01（第8周）：Australia Day（1/26）长周末+夏末BBQ/泳池收官，驱动户外水上与宠物方向季末补货——潜水球、狗降温玩具抓夏季最后窗口，猫抓板转入全年室内常青需求，最晚空运下单死线01/05。以上时效统一按空运10-15天+备货入仓上架倒推（Lee 2026-10-16口径），过死线下单将赶不上对应窗口，宁缺毋滥不硬凑。"
+}
