@@ -133,6 +133,62 @@ def load_all_discovery():
     return result
 
 
+
+
+def load_snapshot_trends():
+    """加载榜单快照趋势板块数据（2026-12-08）。
+
+    来源：data/bestseller_snapshots/trend_digest.json（新上榜+连续上榜）
+    主图/排名从最新快照 JSON 按 (类目,ASIN) 映射，快照页抓取时已顺带提取。
+    """
+    snap_dir = BASE / 'data' / 'bestseller_snapshots'
+    digest_file = snap_dir / 'trend_digest.json'
+    if not snap_dir.is_dir() or not digest_file.exists():
+        return {}
+    try:
+        digest = json.loads(digest_file.read_text(encoding='utf-8'))
+    except Exception:
+        return {}
+    img_map, rank_map = {}, {}
+    for f in sorted(snap_dir.glob('202*-*-*.json'), reverse=True):
+        if f.name == 'trend_digest.json':
+            continue
+        try:
+            latest = json.loads(f.read_text(encoding='utf-8'))
+            if latest.get('date'):
+                for cat, items in latest.get('categories', {}).items():
+                    for it in items:
+                        img_map[(cat, it.get('asin'))] = it.get('image_url', '')
+                        rank_map[(cat, it.get('asin'))] = it.get('rank', 0)
+                break
+        except Exception:
+            continue
+
+    def _mk_entries(entries):
+        out = []
+        for cat, items in (entries or {}).items():
+            for it in items:
+                out.append({
+                    'cat': cat,
+                    'rank': rank_map.get((cat, it.get('asin')), it.get('rank', 0)),
+                    'asin': it.get('asin', ''),
+                    'title': it.get('title', ''),
+                    'image_url': img_map.get((cat, it.get('asin')), ''),
+                })
+        return out
+
+    return {
+        'date': digest.get('date', ''),
+        'prev_date': digest.get('prev_date', ''),
+        'stats': digest.get('stats', {}),
+        'note': digest.get('note', ''),
+        'new_entries': _mk_entries(digest.get('new_entries')),
+        'streak_entries': [{**it,
+                            'image_url': img_map.get((it.get('cat'), it.get('asin')), ''),
+                            'rank': rank_map.get((it.get('cat'), it.get('asin')), 0)}
+                           for it in digest.get('streak_top', [])],
+    }
+
 def _extract_forecast_text(forecast):
     """统一 trend_forecast 输出为字符串。
 
@@ -314,6 +370,9 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     # 护栏按 insights/products 记录总数比较（见 safe_write._record_count）：
     # 月度合并压键数不压记录数，默认 0.5 即可放行，无需放宽比例。
     write_data_js(BASE / 'output' / 'data' / 'disc-all.js', 'DISC_ALL', discovery_js)
+    # 榜单快照趋势板块数据（2026-12-08）：独立外置 JS，走护栏
+    snapshot_all = load_snapshot_trends()
+    write_data_js(BASE / 'output' / 'data' / 'snapshot-all.js', 'SNAP_ALL', snapshot_all)
     # 2026-12-03 瘦身：搜索索引(最大单块,UK 1.2MB)外置懒加载,不再进 PLATFORM_DATA 内联块
     write_data_js(BASE / 'output' / 'data' / 'search-index.js', '__SEARCH_DATA__', search_index)
     (BASE / 'output' / 'data' / 'festival-tab.html').write_text(festival_html, encoding='utf-8'); ok, note = write_data_js(BASE / 'output' / 'data' / 'festivals.js', 'FESTIVALS', festivals_payload)  # 12-03瘦身:节日HTML外置首开注入
