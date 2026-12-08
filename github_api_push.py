@@ -1,7 +1,7 @@
 """通过GitHub API推送文件到仓库（绕过git push超时问题）
 用法: python3 github_api_push.py "commit message"
 """
-import json, os, sys, base64, time, hashlib
+import json, os, re, sys, base64, time, hashlib
 import urllib.request
 import urllib.error
 import http.client
