@@ -349,7 +349,7 @@ function renderSnapshot() {
     const img = p.image_url
       ? `<div class="pc-img"><img src="${safeUrl(p.image_url)}" alt="${esc(p.title)}" loading="lazy"/></div>`
       : '<div class="pc-img"><div class="ph">📦</div></div>';
-    const url = p.asin ? `https://www.${amazon.com.au}/dp/${p.asin}` : '#';
+    const url = p.asin ? `https://www.amazon.com.au/dp/${p.asin}` : '#';
     return `<div class="pc">
       ${badge}
       <div class="card-hd"><span class="src-badge">📊 快照</span><span class="rank-badge">#${p.rank || '-'}</span><span class="cat-badge">${esc(p.cat || '')}</span></div>
