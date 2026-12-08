@@ -273,28 +273,40 @@ CLOUDFLARE_WORKER_URL = "https://amazon-uk-proxy.liyuhong66.workers.dev/"
 # 规则：连续 3 次失败 → 本批次跳过该层；任何一次成功即复位。
 _CURL_CFFI_CONSEC_FAIL = 0
 _CLOAK_CONSEC_FAIL = 0
+_RAW_CURL_CONSEC_FAIL = 0  # 裸curl层熔断（2026-12-08）：该层对AU基本全拦，每页白烧1次被拦请求
 _SLOW_LAYER_THRESHOLD = 3
+_RAW_CURL_THRESHOLD = 2
 _cloak_skip_warned = False  # 熔断跳过只告警一次，避免日志刷屏
+_raw_curl_skip_warned = False
 
 def _curl_fetch(url):
     """Fetch a page with curl. Falls back to curl_cffi → CloakBrowser → BrowserAct."""
-    global _CURL_CFFI_CONSEC_FAIL, _CLOAK_CONSEC_FAIL, _cloak_skip_warned
+    global _CURL_CFFI_CONSEC_FAIL, _CLOAK_CONSEC_FAIL, _cloak_skip_warned, _RAW_CURL_CONSEC_FAIL, _raw_curl_skip_warned
 
-    # Try direct request first (fast, but usually blocked)
-    try:
-        result = subprocess.run(
-            ["curl", "-s", "-L", "--compressed",
-             "--connect-timeout", "10", "--max-time", "30",
-             "-H", f"User-Agent: {USER_AGENT}",
-             "-H", "Accept-Language: en-GB,en;q=0.9",
-             "-b", AUD_COOKIES,
-             url],
-            capture_output=True, text=True, timeout=45
-        )
-        if _is_valid_response(result.stdout):
-            return result.stdout
-    except Exception as e:
-        pass
+    # Try direct request first (fast, but usually blocked)——带熔断（2026-12-08）：
+    # 该层对 AU 几乎全被拦，每页每次尝试白烧 1 次被拦请求；连续 2 次失败后本批跳过，
+    # 直接打 curl_cffi→Cloak，省掉注定失败的请求（与慢层熔断同规则；任何成功即复位）
+    if _RAW_CURL_CONSEC_FAIL < _RAW_CURL_THRESHOLD:
+        try:
+            result = subprocess.run(
+                ["curl", "-s", "-L", "--compressed",
+                 "--connect-timeout", "10", "--max-time", "30",
+                 "-H", f"User-Agent: {USER_AGENT}",
+                 "-H", "Accept-Language: en-GB,en;q=0.9",
+                 "-b", AUD_COOKIES,
+                 url],
+                capture_output=True, text=True, timeout=45
+            )
+            if _is_valid_response(result.stdout):
+                _RAW_CURL_CONSEC_FAIL = 0
+                return result.stdout
+            _RAW_CURL_CONSEC_FAIL += 1
+        except Exception:
+            _RAW_CURL_CONSEC_FAIL += 1
+    if _RAW_CURL_CONSEC_FAIL >= _RAW_CURL_THRESHOLD and not _raw_curl_skip_warned:
+        print(f"  ⚠️ 裸curl层连续{_RAW_CURL_CONSEC_FAIL}次被拦，本批跳过（省被拦请求）", file=sys.stderr)
+        _raw_curl_skip_warned = True
+
 
     # Try curl_cffi with TLS fingerprint impersonation (带熔断)
     if _CURL_CFFI_CONSEC_FAIL < _SLOW_LAYER_THRESHOLD:
