@@ -1,149 +1,226 @@
 {
- "date": "2026-12-09",
- "prev_date": "2026-12-08",
- "new_entries": {},
+ "date": "2026-12-10",
+ "prev_date": "2026-12-09",
+ "new_entries": {
+  "Kitchen": [
+   {
+    "asin": "B0CS2T91RS",
+    "title": "Huski Wine Tumbler 2.0 | NEW | Award-Winning Design with Detachable Stem | Premium Stainless Steel Wine Glass with Lid | Trip"
+   },
+   {
+    "asin": "B0966C3Y5M",
+    "title": "Huski Beer Cooler 2.0 | NEW | Premium Can and Bottle Stubby Holder | Triple Insulated Marine Grade Stainless Steel | Detachab"
+   },
+   {
+    "asin": "B0953MCXJC",
+    "title": "DOQAUS Digital Meat Thermometer, Instant Read Food Thermometer Auto On/Off | with Backlight LCD Screen, Foldable Long Probe,"
+   },
+   {
+    "asin": "B008YETL18",
+    "title": "De'Longhi EcoDecalk Natural Descaler for Coffee Machines, 500ML | Extends Coffee Machine's Life, Low Environment Impact, Suit"
+   },
+   {
+    "asin": "B0DJXPTRW6",
+    "title": "Dark Green Glass Oil Spray Container, Food Grade Leakproof Oil Sprayer Mister, Dual-Use Olive Oil Dispenser for Kitchen, Air"
+   },
+   {
+    "asin": "B0DF4FQHYT",
+    "title": "Owala SmoothSip Slider Thermal Coffee Tumbler - 355ml (12oz) Crochet Queen | Reusable, Leak Proof, BPA Free | Double Walled S"
+   },
+   {
+    "asin": "B0DTTHJT78",
+    "title": "Stanley Cafe to Go Travel Mug 8 oz | Leakproof Two-Part Drink Through Lid | Tumbler Cup for Coffee, Tea and Drinks | Insulate"
+   },
+   {
+    "asin": "B07Y51PCW7",
+    "title": "TempPro TempSwift 1 Sec Instant Read Meat Thermometer Digital | Kitchen Food Cooking Thermometer with Calibration and Backlig"
+   },
+   {
+    "asin": "B0FK1CDVHB",
+    "title": "Owala FreeSip Sway Insulated Water Bottle - 887ml (30oz) Beach House | Reusable, Leak Proof, BPA Free | Double Walled Stainle"
+   },
+   {
+    "asin": "B0BJV68C17",
+    "title": "Whiskey Smoker Kit with Torch - 6 Flavors Wood Chips, 2 Glasses, 2 Ice Ball Molds - Cocktail Smoker Infuser Kit, Old Fashione"
+   },
+   {
+    "asin": "B0F6YKCK7T",
+    "title": "Gifts for Women Glass Coffee Mugs Unique Birthday Gifts for Women Her Ladies Espresso Tea Cups Personalised Friendship Weddin"
+   },
+   {
+    "asin": "B07L5D3QQ8",
+    "title": "OXO Good Grips Julienne Prep Peeler, Orange | Stainless Steel Blade, Non-Slip Grip, Food Prep, Shredder"
+   },
+   {
+    "asin": "B0FT3G72LZ",
+    "title": "New England Stories Handheld Rechargeable Milk Frother Wand | Rich Foam in Seconds, 2-in-1 Dual Spring Whisk, Travel Cover In"
+   },
+   {
+    "asin": "B0F9NC7T4Q",
+    "title": "Sparrow Insulated Water Bottle 500ml/700ml/1L Stainless Steel Drink Bottle | Water Bottle Leakproof, BPA Free Flask, SwivelSi"
+   },
+   {
+    "asin": "B00BMTWS9E",
+    "title": "Victorinox 6-Piece Wavy Edge Steak and Tomato Knife, Round Tip, Black, 6.7833.6"
+   }
+  ],
+  "Garden": [
+   {
+    "asin": "B0HNS42HD1",
+    "title": "2 Pack Rolling Grill Basket, 304 Stainless Steel BBQ Grilling Baskets | With Removable Wood Handle, Rotating Cylinder Mesh Ca"
+   },
+   {
+    "asin": "B07JMXL6K5",
+    "title": "EEEKit 6-Pack Hygrometer Thermometer Digital LCD Monitor Indoor Outdoor Humidity Meter Gauge for Humidifiers Dehumidifiers Gr"
+   },
+   {
+    "asin": "B0DMN7BB3G",
+    "title": "HIKENTURE Foldable Wagon Trolley, Collapsible Cart with All-Terrain Wheels | 4.1 kg Lightweight Portable Utility cart, All Te"
+   }
+  ]
+ },
  "streak_top": [
   {
    "asin": "B077BNDYLK",
    "title": "Mortein Powergard Cockroach Baits (12 Baits)",
    "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B07WCR5Y4B",
-   "title": "TempPro TempAir Digital Hygrometer Indoor Thermometer Humidity Meter | Room Thermometer with Temperature and Humidity Monitor",
-   "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
    "asin": "B0GH63T9D7",
    "title": "2 Pack Rolling Grill Baskets (Large & Small), 304 Stainless Steel Grilling Net with Removable Wooden Handle, BBQ Accessories",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
-   "asin": "B01H1R0K68",
-   "title": "TempPro TP50 Digital Hygrometer Indoor Thermometer with Max/Min Records | Room Thermometer and Humidity Monitor with Large LC",
+   "asin": "B07WCR5Y4B",
+   "title": "TempPro TempAir Digital Hygrometer Indoor Thermometer Humidity Meter | Room Thermometer with Temperature and Humidity Monitor",
    "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B0BN392ZH3",
-   "title": "BinKill Wheelie Bin Protector 10.5g – Kills Flies & Maggots Instantly",
-   "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
    "asin": "B0GFWGD5Q7",
    "title": "Leebein Electric Grill Brush for Outdoor, 2026 Upgraded BBQ Grill Cleaner with 3 Heads, 3-Speed & Angle Adjust Cordless Rotar",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
+  },
+  {
+   "asin": "B0BN392ZH3",
+   "title": "BinKill Wheelie Bin Protector 10.5g – Kills Flies & Maggots Instantly",
+   "cat": "Garden",
+   "streak": 4
   },
   {
    "asin": "B077RS8Y2T",
    "title": "Raid Max Cockroach Baits, 12 Pack | Pest Control",
    "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B0D3PZK4GH",
-   "title": "Smily Face Planter Pot Cute Resin Flower Head Planters for Indoor Outdoor Plants Unique Sit Rocking Chair Succulent Pots Gift",
-   "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B0B28X4155",
-   "title": "TMACTIME Electric Fly Swatter,4000V Electric Bug Killer with USB Charging | 3 Layer Mesh Outdoor Indoor Fly Swatter Electric",
-   "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B0BPXF4YJ1",
-   "title": "HATUSOKU Digital Thermometer and Hygrometer with Comfort Face Display, Hygrometer, Stand, Magnet, Hanging, Simple, Infectious",
-   "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
    "asin": "B0C73NHGW1",
    "title": "Gourmet Easy Stainless Steel Smash Burger Press with Heat Resistant Handle | Heat-Resistant Handle for a Secure Grip, 2lbs We",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
-   "asin": "B00MYIS7YW",
-   "title": "Terro Liquid Ant Killer Baits(6 Bait Stations Net Contents 2.2fl.oz/0.36fl.oz)",
+   "asin": "B0D3PZK4GH",
+   "title": "Smily Face Planter Pot Cute Resin Flower Head Planters for Indoor Outdoor Plants Unique Sit Rocking Chair Succulent Pots Gift",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
+  },
+  {
+   "asin": "B01H1R0K68",
+   "title": "TempPro TP50 Digital Hygrometer Indoor Thermometer with Max/Min Records | Room Thermometer and Humidity Monitor with Large LC",
+   "cat": "Garden",
+   "streak": 4
   },
   {
    "asin": "B07LB46GY4",
    "title": "Genuine Fisher & Paykel Water Filter Cartridge #847200 | Replacement Part, IAPMO Certified Filters to Remove Contaminants, Ch",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
-   "asin": "B09SLX6GQS",
-   "title": "Super Ninja Fruit Fly Traps for Indoors, 4 Traps | Fruit Fly Killer for Home & Kitchen, Child & Pet Friendly, Upto 3 Weeks of",
+   "asin": "B0BPXF4YJ1",
+   "title": "HATUSOKU Digital Thermometer and Hygrometer with Comfort Face Display, Hygrometer, Stand, Magnet, Hanging, Simple, Infectious",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
-   "asin": "B0FB91K5Y4",
-   "title": "XinFuture 1 Outlet Sprinkler Timer, Water Timer,Programmable Garden Hose Timer with Rain Delay,Auto/Manual Irrigation System",
+   "asin": "B00MYIS7YW",
+   "title": "Terro Liquid Ant Killer Baits(6 Bait Stations Net Contents 2.2fl.oz/0.36fl.oz)",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
    "asin": "B0G3H3LKYB",
    "title": "BBQ Blanket for Resting Meat, 21in Meat Resting Blanket for BBQ Accessories, 5-Layer Insulation& Wide Mouth Smoker Grilling M",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
+  },
+  {
+   "asin": "B09SLX6GQS",
+   "title": "Super Ninja Fruit Fly Traps for Indoors, 4 Traps | Fruit Fly Killer for Home & Kitchen, Child & Pet Friendly, Upto 3 Weeks of",
+   "cat": "Garden",
+   "streak": 4
   },
   {
    "asin": "B00002N66H",
    "title": "Fiskars Gardening Tools: Bypass Pruning Shears, Sharp Precision-ground Steel Blade, 5/8” Plant Clippers (91095935J)",
    "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B0GD7MFTZ5",
-   "title": "Yasest 2-Piece Rolling Grill Basket – 304 Stainless Steel, Removable Wooden Handle +BBQ Cleaning Brush, BBQ Accessories Tools",
-   "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B0D9YBGRNW",
-   "title": "6-Pack Solar Christmas Garden Stake Lights, 120 LED Artificial Prelit Christmas Tree Outside Waterproof, Solar Powered Small",
-   "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B0DR94WG6Z",
-   "title": "Brunnings Premium Potting Mix 25 Litre",
-   "cat": "Garden",
-   "streak": 3
-  },
-  {
-   "asin": "B07FD3DSXJ",
-   "title": "ECOWITT WS2910 Wi-Fi Weather Station Color Display With Wireless Outdoor Solar Powered 7-in-1 Sensor (Thermo-Hygrometer/Rain",
-   "cat": "Garden",
-   "streak": 3
+   "streak": 4
   },
   {
    "asin": "B0811D2H93",
    "title": "Hills Garden Trigger Sprayer, 500ml Capacity Multicolor",
    "cat": "Garden",
-   "streak": 3
+   "streak": 4
+  },
+  {
+   "asin": "B0FB91K5Y4",
+   "title": "XinFuture 1 Outlet Sprinkler Timer, Water Timer,Programmable Garden Hose Timer with Rain Delay,Auto/Manual Irrigation System",
+   "cat": "Garden",
+   "streak": 4
+  },
+  {
+   "asin": "B0DR94WG6Z",
+   "title": "Brunnings Premium Potting Mix 25 Litre",
+   "cat": "Garden",
+   "streak": 4
   },
   {
    "asin": "B07VTPJXH9",
    "title": "TempPro TempScan Infrared Thermometer Gun Laser Thermometer for Cooking | Temperature Gun with Adjustable Emissivity and Max",
    "cat": "Garden",
+   "streak": 4
+  },
+  {
+   "asin": "B0B28X4155",
+   "title": "TMACTIME Electric Fly Swatter,4000V Electric Bug Killer with USB Charging | 3 Layer Mesh Outdoor Indoor Fly Swatter Electric",
+   "cat": "Garden",
+   "streak": 4
+  },
+  {
+   "asin": "B0D9YBGRNW",
+   "title": "6-Pack Solar Christmas Garden Stake Lights, 120 LED Artificial Prelit Christmas Tree Outside Waterproof, Solar Powered Small",
+   "cat": "Garden",
+   "streak": 4
+  },
+  {
+   "asin": "B07FD3DSXJ",
+   "title": "ECOWITT WS2910 Wi-Fi Weather Station Color Display With Wireless Outdoor Solar Powered 7-in-1 Sensor (Thermo-Hygrometer/Rain",
+   "cat": "Garden",
+   "streak": 4
+  },
+  {
+   "asin": "B0HS7MVN2R",
+   "title": "Chamgeco 2PCS Rolling Grilling Baskets,304 Stainless Steel BBQ Grill Basket | 360° Mesh Cage with Removable Wooden Handle,for",
+   "cat": "Garden",
    "streak": 3
   },
   {
-   "asin": "B0GVQS3TRT",
-   "title": "Aumerage Oscillating Water Sprinkler for Lawn and Garden, 19 Precision Nozzles, Large Area Coverage up to 30 m², Adjustable S",
+   "asin": "B0BDLR4S48",
+   "title": "Gourmet Easy Cast Iron Smash Burger Press with Heat Resistant Handle | Heat-Resistant Handle, Secure Grip, 2 lbs Weight, Burg",
    "cat": "Garden",
    "streak": 3
   },
@@ -151,37 +228,19 @@
    "asin": "B08DJ5HF1G",
    "title": "Govee Digital Thermometer Hygrometer H5075 Bluetooth Humidity Meter Black | 164ft Remote App Control, Notification Alerts, 2",
    "cat": "Garden",
-   "streak": 2
-  },
-  {
-   "asin": "B0BDLR4S48",
-   "title": "Gourmet Easy Cast Iron Smash Burger Press with Heat Resistant Handle | Heat-Resistant Handle, Secure Grip, 2 lbs Weight, Burg",
-   "cat": "Garden",
-   "streak": 2
-  },
-  {
-   "asin": "B0HS7MVN2R",
-   "title": "Chamgeco 2PCS Rolling Grilling Baskets,304 Stainless Steel BBQ Grill Basket | 360° Mesh Cage with Removable Wooden Handle,for",
-   "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B00RD0KTZQ",
    "title": "Spear & Jackson 5 Litre Pump Action Pressure Sprayer",
    "cat": "Garden",
-   "streak": 2
-  },
-  {
-   "asin": "B0007WFG2I",
-   "title": "NISAKU NJP650 The Original Hori Hori Namibagata Japanese Stainless Steel Weeding Knife, 7.25-Inch Blade",
-   "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B08CHD2496",
    "title": "TNTOR Grill Brush for Outdoor BBQ - Stainless Steel Bristles & Scraper Deep Clean Charcoal Grill Grease - Stronger Heavy Duty",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
   }
  ],
  "new_entries_nr": {},
