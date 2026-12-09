@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T07:10:00+08:00",
+  "scan_date": "2026-12-10",
+  "scan_time": "07:10",
+  "summary": "本轮发现3条选品机会，覆盖家居收纳、运动健身、汽车配件3个不同主品类（周四轮换方向家居收纳+运动健身，汽车配件为自由方向替补，三个主品类距上次推荐均已超14天）。关键词量化验证：3个候选词在AU站ABA全部NO_DATA（小站覆盖薄，属预期），3条候选demand_signals均有≥3条其他来源真实信号（Amazon AU专属子榜+Kmart/1688交叉验证）支撑故保留，按规则降权并注明「未过数据验证」。红线筛查：多件装收纳盒与按摩球套装因超200g重量红线否决，改为单只/轻量款形态；滚动烤篮等榜单重货维持否决。价格带A$11.99-14.99，均按Lee硬成本口径（佣金+FBA A$4.2+采购）核算利润率≥20%。历史去重：近14天无同主品类重复。",
+  "insights": [
+    {
+      "keyword": "foldable fabric drawer storage organizer",
+      "keyword_cn": "折叠布艺抽屉收纳盒",
+      "amazon_keyword": "foldable fabric drawer storage organizer",
+      "search_1688": "折叠布艺收纳盒 抽屉式 批发",
+      "demand_signals": [
+        "Amazon AU Home类目Open Storage Bins畅销子榜在榜：Amazon Basics 6件布艺抽屉收纳盒 A$15.92、25,522 review列榜单头部（来源：Amazon AU Best Sellers Home 2026-12-10）",
+        "品类体量验证：Amazon AU Storage Baskets & Bins子榜Lifewit 69,479 review、Amazon Basics 118,128 review，折叠布艺收纳为该类目绝对主力形态（来源：Amazon AU Best Sellers Home 2026-12-10）",
+        "平价段供给空白：市场被6-12件多件装A$25-45占据，Vtopmart 12只装A$45.69/1,705评，单只/2只装平价段无强品牌占位（来源：Amazon AU产品页 B0D4TDM9JM 2026-12-10）",
+        "1688货源成熟走量：折叠布艺抽屉收纳盒 ¥2.66-9.9，无纺布/牛津布款48小时发货，义乌/台州跨境货源充足（来源：1688批发页面 2026-12-10）"
+      ],
+      "trend_score": 78,
+      "trend_score_basis": "Amazon AU双子榜头部验证品类体量+平价段空白+1688货源走量三重支撑，ABA未收录降权，综合78",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：Amazon AU布艺折叠收纳在Open Storage Bins与Storage Baskets & Bins两个子榜头部霸榜，验证品类体量庞大；但供给集中在6-12件多件装A$25-45，单只/2只装平价段无强品牌，存在品牌平替切入缝；1月新年为澳洲家庭整理换新高峰，需求窗口正在启动；1688轻量款采购成本不足A$1，硬成本利润率超40%，赶在整理季前入场。",
+      "action": "定价A$11.99（2只装轻量组合），1688采购关键词「折叠布艺收纳盒 抽屉式」，目标采购价≤¥10/2只；⚠️重量红线提醒：必须选无硬塑料板轻量款（牛津布/无纺布），实测折叠后≤200g，包装≤30×21×6cm；首单小批量测款，12月内空运补货赶新年整理季。",
+      "competition": "诚实标注：头部Amazon Basics/Lifewit/Vtopmart以多件装A$15-45占据主导，品牌集中度中等；但单只/2只装平价段（A$11.99）无强对手，竞争强度中等偏低。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 72,
+        "profit": 88,
+        "final": 78,
+        "recommendation": "推荐-测款",
+        "profit_window": "2026-12至2027-02（新年整理季）"
+      }
+    },
+    {
+      "keyword": "deep tissue peanut massage ball",
+      "keyword_cn": "花生形深层按摩球（筋膜球）",
+      "amazon_keyword": "deep tissue peanut massage ball",
+      "search_1688": "花生按摩球 筋膜球 批发",
+      "demand_signals": [
+        "Amazon AU有专属Manual Massage Balls畅销子榜：WOVTE按摩球 A$13.99、5,460 review列#1；5BILLION花生球 A$22.13、4,652 review（来源：Amazon AU Health畅销榜 2026-12-10）",
+        "价格带命中：榜单主力价格A$13.99-19.95，正中我方A$8.99-16.99甜蜜区，付费意愿已被验证（来源：Amazon AU Manual Massage Balls榜单 2026-12-10）",
+        "1688货源低价走量：筋膜花生球 ¥9.9已售1k+件、软木花生球 ¥1.5-7.5、刺猬按摩球 ¥3.3已售100+件（来源：1688批发页面 2026-12-10）",
+        "时点驱动：澳洲12-2月暑期健身活跃+新年健身计划启动，运动恢复类小件需求抬升，config.json夏季热卖方向支撑（来源：config.json季节性日历+消费习惯校准）"
+      ],
+      "trend_score": 80,
+      "trend_score_basis": "专属子榜在榜+价格带完美命中+货源极低价三重支撑，ABA未收录降权，综合80",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：澳洲12-2月暑期健身活跃叠加新年健身目标启动，运动恢复小件需求抬升；Amazon AU存在专属按摩球子榜证明品类有稳定销量且无巨头垄断，WOVTE以A$13.99验证平价支付意愿；1688采购价不足A$2，硬成本利润率超40%，轻小件完美适配FBA小标准件，现在入场正赶暑期峰值。",
+      "action": "定价A$13.99（对标WOVTE平价位），1688采购关键词「花生按摩球 筋膜球」，目标采购价≤¥10/单只；⚠️重量红线提醒：选实心橡胶/软木单只款，实测≤200g，避免2只装套装超重；首单小批量测款，12月内空运补货。",
+      "competition": "诚实标注：WOVTE 5,460 review、A$13.99为最强对手，但品类品牌分散无垄断，价格带与我方重合；其余对手多为A$19.95+高价段，平价段竞争中等。",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 75,
+        "profit": 85,
+        "final": 80,
+        "recommendation": "推荐-测款",
+        "profit_window": "2026-12至2027-02（暑期健身+恢复）"
+      }
+    },
+    {
+      "keyword": "foldable car windshield sun shade",
+      "keyword_cn": "折叠汽车前挡遮阳挡",
+      "amazon_keyword": "foldable car windshield sun shade",
+      "search_1688": "汽车前挡遮阳挡 折叠 批发",
+      "demand_signals": [
+        "Amazon AU有专属Front Window Car Sunshades畅销子榜：EzyShade 22,222 review、Kinder Fluff 17,989 review（A$24.90）、Lamicall 3,121 review（来源：Amazon AU Automotive畅销榜 2026-12-10）",
+        "Kmart交叉验证真实本土需求：Front Accordion Sunshade $4.50（41评4.8星）、3 Way Sunshade $8在售，线下商超同品类热销（来源：kmart.com.au 2026-12-10）",
+        "时点驱动：澳洲12-2月盛夏，config.json夏季热卖方向明确含sun shade，汽车防晒需求处于全年峰值（来源：config.json seasonal_categories.summer_hot+南半球季节反转口径）",
+        "1688货源极低价走量：前挡遮阳挡 ¥1.15-9.5，涂银/钛银折叠款48小时发货，天台县英桥汽车用品厂¥4.90成交2,884笔（来源：1688批发页面 2026-12-10）"
+      ],
+      "trend_score": 85,
+      "trend_score_basis": "专属子榜+Kmart线下双源验证+盛夏峰值时点+货源极低价四重支撑，ABA未收录降权，综合85",
+      "trend_direction": "rising",
+      "reason": "为什么是现在：澳洲盛夏12-2月是汽车防晒需求全年峰值，Amazon AU专属子榜与Kmart线下双源验证真实需求；榜单头部价格A$19.99-24.99，平价段A$14.99存在明显价格缝；1688货源¥1-5极低价，硬成本利润率超50%，但旺季窗口仅剩4-8周，现在入场是最后备货节点，错过等明年。",
+      "action": "定价A$14.99（平价段价格缝），1688采购关键词「汽车前挡遮阳挡 折叠」，目标采购价≤¥9；⚠️重量红线提醒：选240T涂银轻量折叠款，实测≤200g，避免伞骨款/加厚款超重；旺季窗口紧，首批建议12/17前下单空运（倒推4-8周窗口死线）。",
+      "competition": "诚实标注：头部EzyShade 2.2万/Kinder Fluff 1.8万review品牌集中度高，但价格均A$19.99+远离我方定价；平价段A$14.99仅Aomiker 246评等弱对手，竞争中等。",
+      "signal_scores": {
+        "trend": 85,
+        "gap": 80,
+        "profit": 90,
+        "final": 85,
+        "recommendation": "推荐-测款优先",
+        "profit_window": "2026-12至2027-02（澳洲盛夏峰值）"
+      }
+    }
+  ],
+  "trend_forecast": "① 2027年1月上旬（1/7-1/13）：澳洲新年假期结束叠加盛夏高温持续，汽车防晒降温需求维持峰值，驱动汽车遮阳挡方向——折叠前挡遮阳挡在1月上旬仍有稳定动销，最晚空运下单死线12/17（按窗口开始日1/7倒推3周，空运10-15天+入仓上架）。② 2027年1月中旬（1/14-1/20）：暑期中段户外健身与居家整理双线放量，驱动运动恢复+家居收纳方向——花生按摩球等运动恢复小件随暑期健身活跃度走强，折叠布艺收纳盒承接新年后整理换新需求，最晚空运下单死线12/24。③ 2027年1月下旬（1/21-1/27）：夏末前最后一轮高温与收纳整理计划叠加，驱动收纳+运动恢复组合方向——布艺收纳盒抓夏末家居整理，按摩球抓健身恢复复购，最晚空运下单死线12/31。④ 2027年1月底至2月初（1/26-2/8）：Back to School 1月底启动叠加夏末，驱动学习场景收纳方向——抽屉收纳盒适配书桌/宿舍整理场景，承接返校采购潮，最晚空运下单死线1/5。注意：以上窗口全部按空运10-15天时效倒推（Lee 2026-10-16口径），超死线下单将赶不上窗口，宁缺毋滥不硬凑。"
+}
