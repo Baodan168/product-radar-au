@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Office",
+ "categoryId": "4852445051:4915580051",
+ "nodeName": "Stationery & Office Products:Office Supplies",
+ "fetched_at": "2026-12-09T12:16:08",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

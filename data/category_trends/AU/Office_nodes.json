@@ -1,0 +1,497 @@
+{
+ "site": "AU",
+ "category": "Office",
+ "query": "stationery office",
+ "fetched_at": "2026-12-09T11:31:12",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "4852445051:4915580051",
+  "name": "Stationery & Office Products:Office Supplies",
+  "nodePath": [
+   "Stationery & Office Products:Office Supplies"
+  ],
+  "productCount": 572
+ },
+ "nodes": [
+  {
+   "categoryId": "4852445051",
+   "name": "Stationery & Office Products",
+   "nodePath": [
+    "Stationery & Office Products"
+   ],
+   "productCount": 1892
+  },
+  {
+   "categoryId": "4852445051:4915580051",
+   "name": "Stationery & Office Products:Office Supplies",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies"
+   ],
+   "productCount": 572
+  },
+  {
+   "categoryId": "4852445051:4915581051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies"
+   ],
+   "productCount": 403
+  },
+  {
+   "categoryId": "4852445051:4915576051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies"
+   ],
+   "productCount": 396
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials"
+   ],
+   "productCount": 327
+  },
+  {
+   "categoryId": "4852445051:4915579051",
+   "name": "Stationery & Office Products:Office Paper Products",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products"
+   ],
+   "productCount": 297
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051:4915671051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping"
+   ],
+   "productCount": 293
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915647051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills"
+   ],
+   "productCount": 216
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915633051",
+   "name": "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps"
+   ],
+   "productCount": 156
+  },
+  {
+   "categoryId": "4852445051:4915575051",
+   "name": "Stationery & Office Products:Calendars, Planners & Personal Organisers",
+   "nodePath": [
+    "Stationery & Office Products:Calendars, Planners & Personal Organisers"
+   ],
+   "productCount": 125
+  },
+  {
+   "categoryId": "4852445051:4915579051:4915623051",
+   "name": "Stationery & Office Products:Office Paper Products:Cards & Card Stock",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products:Cards & Card Stock"
+   ],
+   "productCount": 124
+  },
+  {
+   "categoryId": "4852445051:4915579051:4915624051",
+   "name": "Stationery & Office Products:Office Paper Products:Notebooks, Writing Pads & Diaries",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products:Notebooks, Writing Pads & Diaries"
+   ],
+   "productCount": 124
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915633051:4915785051",
+   "name": "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers"
+   ],
+   "productCount": 123
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051:4915671051:4915857051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Bags",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Bags"
+   ],
+   "productCount": 118
+  },
+  {
+   "categoryId": "4852445051:4915579051:4915623051:4915867051",
+   "name": "Stationery & Office Products:Office Paper Products:Cards & Card Stock:Greeting Cards",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products:Cards & Card Stock:Greeting Cards"
+   ],
+   "productCount": 108
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915644051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Markers & Highlighters",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Markers & Highlighters"
+   ],
+   "productCount": 95
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915647051:4915847051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills:Gel Ink Rollerball Pens",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills:Gel Ink Rollerball Pens"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915633051:4915785051:4915897051",
+   "name": "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers:All-Purpose Labels",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers:All-Purpose Labels"
+   ],
+   "productCount": 81
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915632051",
+   "name": "Stationery & Office Products:Office Supplies:Identification Badges & Accessories",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Identification Badges & Accessories"
+   ],
+   "productCount": 74
+  },
+  {
+   "categoryId": "4852445051:4915578051",
+   "name": "Stationery & Office Products:Office Electronics",
+   "nodePath": [
+    "Stationery & Office Products:Office Electronics"
+   ],
+   "productCount": 71
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915632051:4915779051",
+   "name": "Stationery & Office Products:Office Supplies:Identification Badges & Accessories:Badge Holders",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Identification Badges & Accessories:Badge Holders"
+   ],
+   "productCount": 58
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915629051",
+   "name": "Stationery & Office Products:Office Supplies:Desk Accessories & Storage Products",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Desk Accessories & Storage Products"
+   ],
+   "productCount": 55
+  },
+  {
+   "categoryId": "4852445051:4915579051:10508896051",
+   "name": "Stationery & Office Products:Office Paper Products:Paper",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products:Paper"
+   ],
+   "productCount": 49
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915630051",
+   "name": "Stationery & Office Products:Office Supplies:Filing Products",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Filing Products"
+   ],
+   "productCount": 49
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915641051",
+   "name": "Stationery & Office Products:Office Supplies:Tape, Adhesives & Fasteners",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Tape, Adhesives & Fasteners"
+   ],
+   "productCount": 46
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915647051:4915849051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills:Pen Refills",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills:Pen Refills"
+   ],
+   "productCount": 44
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915646051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pencils",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pencils"
+   ],
+   "productCount": 43
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915638051",
+   "name": "Stationery & Office Products:Office Supplies:Paper Trimmers & Cutting Mats",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Paper Trimmers & Cutting Mats"
+   ],
+   "productCount": 41
+  },
+  {
+   "categoryId": "4852445051:4915575051:4915595051",
+   "name": "Stationery & Office Products:Calendars, Planners & Personal Organisers:Wall Calendars",
+   "nodePath": [
+    "Stationery & Office Products:Calendars, Planners & Personal Organisers:Wall Calendars"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915644051:4915838051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Markers & Highlighters:Permanent Markers & Marker Pens",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Markers & Highlighters:Permanent Markers & Marker Pens"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915639051",
+   "name": "Stationery & Office Products:Office Supplies:Presentation Supplies",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Presentation Supplies"
+   ],
+   "productCount": 39
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915629051:4915748051",
+   "name": "Stationery & Office Products:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "4852445051:4915576051:14632143051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Mail Bags",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Mail Bags"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "4852445051:4915579051:4915624051:4915714051",
+   "name": "Stationery & Office Products:Office Paper Products:Notebooks, Writing Pads & Diaries:Wirebound Notebooks",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products:Notebooks, Writing Pads & Diaries:Wirebound Notebooks"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "4852445051:4915579051:10508896051:4915720051",
+   "name": "Stationery & Office Products:Office Paper Products:Paper:Copy & Printing Paper",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products:Paper:Copy & Printing Paper"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915627051",
+   "name": "Stationery & Office Products:Office Supplies:Binders & Binder Accessories",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Binders & Binder Accessories"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "4852445051:4915579051:4915624051:4915712051",
+   "name": "Stationery & Office Products:Office Paper Products:Notebooks, Writing Pads & Diaries:Self-Stick Notes",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products:Notebooks, Writing Pads & Diaries:Self-Stick Notes"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915636051",
+   "name": "Stationery & Office Products:Office Supplies:Money Handling Products",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Money Handling Products"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051:4915671051:4915858051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Boxes",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Boxes"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915644051:4915837051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Markers & Highlighters:Highlighters",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Markers & Highlighters:Highlighters"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915647051:4915852051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills:Retractable Ballpoint Pens",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills:Retractable Ballpoint Pens"
+   ],
+   "productCount": 32
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915646051:4915842051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pencils:Mechanical Pencils",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pencils:Mechanical Pencils"
+   ],
+   "productCount": 31
+  },
+  {
+   "categoryId": "4852445051:4915575051:4915589051",
+   "name": "Stationery & Office Products:Calendars, Planners & Personal Organisers:Appointment Books & Planners",
+   "nodePath": [
+    "Stationery & Office Products:Calendars, Planners & Personal Organisers:Appointment Books & Planners"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "4852445051:4915582051",
+   "name": "Stationery & Office Products:School & Educational Supplies",
+   "nodePath": [
+    "Stationery & Office Products:School & Educational Supplies"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915630051:4915766051",
+   "name": "Stationery & Office Products:Office Supplies:Filing Products:Folders",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Filing Products:Folders"
+   ],
+   "productCount": 26
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915643051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Erasers & Correction Supplies",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Erasers & Correction Supplies"
+   ],
+   "productCount": 25
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915647051:14632190051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills:Ballpoint Pens",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills:Ballpoint Pens"
+   ],
+   "productCount": 25
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915597051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Envelopes",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Envelopes"
+   ],
+   "productCount": 23
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915636051:14632157051",
+   "name": "Stationery & Office Products:Office Supplies:Money Handling Products:Security Lock Boxes",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Money Handling Products:Security Lock Boxes"
+   ],
+   "productCount": 23
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051:4915671051:14632222051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Wrap Tags",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Wrap Tags"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915640051",
+   "name": "Stationery & Office Products:Office Supplies:Staplers & Punches",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Staplers & Punches"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915629051:4915748051:4915883051",
+   "name": "Stationery & Office Products:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers:Pencil Cases",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Desk Accessories & Storage Products:Desk Supplies Organisers & Dispensers:Pencil Cases"
+   ],
+   "productCount": 19
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915633051:4915785051:4915901051",
+   "name": "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers:Label Tapes",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers:Label Tapes"
+   ],
+   "productCount": 19
+  },
+  {
+   "categoryId": "4852445051:4915579051:4915624051:10329074051",
+   "name": "Stationery & Office Products:Office Paper Products:Notebooks, Writing Pads & Diaries:Executive Notebooks",
+   "nodePath": [
+    "Stationery & Office Products:Office Paper Products:Notebooks, Writing Pads & Diaries:Executive Notebooks"
+   ],
+   "productCount": 17
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915643051:4915835051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Erasers & Correction Supplies:Erasers",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Erasers & Correction Supplies:Erasers"
+   ],
+   "productCount": 17
+  },
+  {
+   "categoryId": "4852445051:4915575051:4915596051",
+   "name": "Stationery & Office Products:Calendars, Planners & Personal Organisers:Wall Planners",
+   "nodePath": [
+    "Stationery & Office Products:Calendars, Planners & Personal Organisers:Wall Planners"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915597051:4915665051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Envelopes:Greeting Card & Invitation Envelopes",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Envelopes:Greeting Card & Invitation Envelopes"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051:4915670051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Bubble Wrap",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Bubble Wrap"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051:4915671051:14632221051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Wrap Ribbons",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Wrap Ribbons"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4852445051:4915575051:14632140051",
+   "name": "Stationery & Office Products:Calendars, Planners & Personal Organisers:Planning Pads",
+   "nodePath": [
+    "Stationery & Office Products:Calendars, Planners & Personal Organisers:Planning Pads"
+   ],
+   "productCount": 15
+  }
+ ]
+}

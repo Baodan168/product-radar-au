@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Pets",
+ "categoryId": "5514967051:5581860051",
+ "nodeName": "Pet Supplies:Dogs",
+ "fetched_at": "2026-12-09T12:19:50",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

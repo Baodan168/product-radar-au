@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "DIY",
+ "categoryId": "4852033051:5159226051",
+ "nodeName": "Home Improvement:Power & Hand Tools",
+ "fetched_at": "2026-12-09T12:13:25",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

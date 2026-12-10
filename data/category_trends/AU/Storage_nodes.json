@@ -1,0 +1,457 @@
+{
+ "site": "AU",
+ "category": "Storage",
+ "query": "storage organisation",
+ "fetched_at": "2026-12-09T11:31:22",
+ "total_nodes": 55,
+ "picked": {
+  "categoryId": "4852150051:5016612051",
+  "name": "Kitchen & Dining:Kitchen Storage & Organisation",
+  "nodePath": [
+   "Kitchen & Dining:Kitchen Storage & Organisation"
+  ],
+  "productCount": 1233
+ },
+ "nodes": [
+  {
+   "categoryId": "4852150051:5016612051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation"
+   ],
+   "productCount": 1233
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage"
+   ],
+   "productCount": 581
+  },
+  {
+   "categoryId": "4851975051:4975214051",
+   "name": "Home:Storage & Organisation",
+   "nodePath": [
+    "Home:Storage & Organisation"
+   ],
+   "productCount": 398
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers"
+   ],
+   "productCount": 314
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage"
+   ],
+   "productCount": 259
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016679051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Kitchen Storage Accessories",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Kitchen Storage Accessories"
+   ],
+   "productCount": 235
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051:5017419051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Container Sets",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Container Sets"
+   ],
+   "productCount": 175
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks"
+   ],
+   "productCount": 172
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:8519250051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers"
+   ],
+   "productCount": 155
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016681051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders"
+   ],
+   "productCount": 148
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016998051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Storage Jars & Canisters",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Storage Jars & Canisters"
+   ],
+   "productCount": 118
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051:5017420051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Containers"
+   ],
+   "productCount": 116
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016994051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers"
+   ],
+   "productCount": 102
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975277051",
+   "name": "Home:Storage & Organisation:Baskets & Bins",
+   "nodePath": [
+    "Home:Storage & Organisation:Baskets & Bins"
+   ],
+   "productCount": 92
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:8519250051:5017034051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Drink Flasks",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Drink Flasks"
+   ],
+   "productCount": 79
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:4975652051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers"
+   ],
+   "productCount": 69
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016681051:5017011051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Dish Drainers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Dish Drainers"
+   ],
+   "productCount": 59
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975277051:4975637051",
+   "name": "Home:Storage & Organisation:Baskets & Bins:Open Storage Bins",
+   "nodePath": [
+    "Home:Storage & Organisation:Baskets & Bins:Open Storage Bins"
+   ],
+   "productCount": 57
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016675051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016994051:5017416051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Lunch Boxes",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Lunch Boxes"
+   ],
+   "productCount": 38
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:8519250051:8519253051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Tumblers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Tumblers"
+   ],
+   "productCount": 38
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:4975652051:4975975051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Free Standing Shoe Racks",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Free Standing Shoe Racks"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016994051:5017415051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Lunch Bags",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Lunch Bags"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016682051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:8519250051:8519252051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Cups & Mugs",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Cups & Mugs"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016675051:5016984051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers:Salt & Pepper Mill Sets",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers:Salt & Pepper Mill Sets"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016681051:5017028051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:22105136051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Moving Bags",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Moving Bags"
+   ],
+   "productCount": 24
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016994051:5017411051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Bento Boxes",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers:Bento Boxes"
+   ],
+   "productCount": 24
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016682051:8499650051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Reusable Produce Bags",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Reusable Produce Bags"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975284051",
+   "name": "Home:Storage & Organisation:Home Storage Hooks",
+   "nodePath": [
+    "Home:Storage & Organisation:Home Storage Hooks"
+   ],
+   "productCount": 18
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:4975652051:4975973051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Boot & Shoe Boxes",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Boot & Shoe Boxes"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:10554319051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Dispensers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Dispensers"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:5017035051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Food Flasks",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Food Flasks"
+   ],
+   "productCount": 14
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051:14632638051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Coffee Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Coffee Containers"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016681051:5017028051:5017432051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers:Utensil Crocks",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers:Utensil Crocks"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016675051:5016983051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers:Pepper Mills",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers:Pepper Mills"
+   ],
+   "productCount": 11
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:4975652051:4975977051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Over the Door Shoe Organisers",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Over the Door Shoe Organisers"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975284051:4975669051",
+   "name": "Home:Storage & Organisation:Home Storage Hooks:Coat Hooks",
+   "nodePath": [
+    "Home:Storage & Organisation:Home Storage Hooks:Coat Hooks"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016681051:5017028051:5017433051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers:Utensil Racks",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers:Utensil Racks"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016681051:5017028051:7341204051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers:Utensil Hooks",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Utensil Holders & Organisers:Utensil Hooks"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016682051:5017032051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Shopping Trolleys",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Shopping Trolleys"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016682051:5017030051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Reusable Shopper Bags",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Shopping Bags & Baskets:Reusable Shopper Bags"
+   ],
+   "productCount": 5
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:8519250051:8519251051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Insulators",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Insulators"
+   ],
+   "productCount": 5
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:4975652051:10441085051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Shoe Slots",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Shoe Slots"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016675051:14584214051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers:Spice Cellars",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers:Spice Cellars"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051:5017417051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Cereal Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Cereal Containers"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:4975652051:4975976051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Hanging Shoe Racks",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Hanging Shoe Racks"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:4975652051:7341217051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Shoe Cabinets",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Shoe Organisers:Shoe Cabinets"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016675051:14632618051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers:Cooking Dredges",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers:Cooking Dredges"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:10329087051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Hot Beverage Carafes",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Hot Beverage Carafes"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016684051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Travel & To-Go Drinkware",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Travel & To-Go Drinkware"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851975051:4975214051:4975279051:7341215051",
+   "name": "Home:Storage & Organisation:Clothing & Wardrobe Storage:Hanging Pocket Organisers",
+   "nodePath": [
+    "Home:Storage & Organisation:Clothing & Wardrobe Storage:Hanging Pocket Organisers"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051:14632636051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Rice Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Rice Containers"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:21500026051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Replacement Parts",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Replacement Parts"
+   ],
+   "productCount": 1
+  }
+ ]
+}

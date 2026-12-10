@@ -1,0 +1,494 @@
+{
+ "site": "AU",
+ "category": "Home",
+ "query": "home accessories",
+ "fetched_at": "2026-12-09T11:32:07",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "4851975051:4975211051",
+  "name": "Home:Home Décor"
+ },
+ "nodes": [
+  {
+   "categoryId": "4851975051",
+   "name": "Home",
+   "nodePath": [
+    "Home"
+   ],
+   "productCount": 9226
+  },
+  {
+   "categoryId": "4851856051",
+   "name": "Clothing, Shoes & Accessories",
+   "nodePath": [
+    "Clothing, Shoes & Accessories"
+   ],
+   "productCount": 2600
+  },
+  {
+   "categoryId": "4852033051",
+   "name": "Home Improvement",
+   "nodePath": [
+    "Home Improvement"
+   ],
+   "productCount": 2589
+  },
+  {
+   "categoryId": "4851975051:7206924051",
+   "name": "Home:Arts & Crafts",
+   "nodePath": [
+    "Home:Arts & Crafts"
+   ],
+   "productCount": 2344
+  },
+  {
+   "categoryId": "4851683051:4913305051",
+   "name": "Computers:Accessories",
+   "nodePath": [
+    "Computers:Accessories"
+   ],
+   "productCount": 2111
+  },
+  {
+   "categoryId": "4851799051:4885080051:4885134051",
+   "name": "Electronics:Mobile Phones & Communication:Accessories",
+   "nodePath": [
+    "Electronics:Mobile Phones & Communication:Accessories"
+   ],
+   "productCount": 1612
+  },
+  {
+   "categoryId": "4851975051:4975211051",
+   "name": "Home:Home Décor",
+   "nodePath": [
+    "Home:Home Décor"
+   ],
+   "productCount": 1592
+  },
+  {
+   "categoryId": "4851975051:7547902051",
+   "name": "Home:Household Appliances",
+   "nodePath": [
+    "Home:Household Appliances"
+   ],
+   "productCount": 1236
+  },
+  {
+   "categoryId": "4851975051:7341396051",
+   "name": "Home:Household Cleaning Tools & Vacuums",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums"
+   ],
+   "productCount": 947
+  },
+  {
+   "categoryId": "4851567051:5150075051",
+   "name": "Beauty:Tools & Accessories",
+   "nodePath": [
+    "Beauty:Tools & Accessories"
+   ],
+   "productCount": 887
+  },
+  {
+   "categoryId": "4852033051:5159226051",
+   "name": "Home Improvement:Power & Hand Tools",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools"
+   ],
+   "productCount": 810
+  },
+  {
+   "categoryId": "4851975051:5016785051",
+   "name": "Home:Household Supplies",
+   "nodePath": [
+    "Home:Household Supplies"
+   ],
+   "productCount": 790
+  },
+  {
+   "categoryId": "4852033051:5159222051",
+   "name": "Home Improvement:Hardware",
+   "nodePath": [
+    "Home Improvement:Hardware"
+   ],
+   "productCount": 751
+  },
+  {
+   "categoryId": "4851856051:5130739051",
+   "name": "Clothing, Shoes & Accessories:Women",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Women"
+   ],
+   "productCount": 713
+  },
+  {
+   "categoryId": "4852617051:5030684051",
+   "name": "Toys & Games:Games & Accessories",
+   "nodePath": [
+    "Toys & Games:Games & Accessories"
+   ],
+   "productCount": 686
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051",
+   "name": "Computers:Accessories:Cables & Accessories",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories"
+   ],
+   "productCount": 645
+  },
+  {
+   "categoryId": "4852617051:5030693051:10469823051",
+   "name": "Toys & Games:Dress Up & Pretend Play:Dress-Up Accessories",
+   "nodePath": [
+    "Toys & Games:Dress Up & Pretend Play:Dress-Up Accessories"
+   ],
+   "productCount": 625
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances"
+   ],
+   "productCount": 615
+  },
+  {
+   "categoryId": "4851975051:4975210051",
+   "name": "Home:Furniture",
+   "nodePath": [
+    "Home:Furniture"
+   ],
+   "productCount": 599
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051:4913324051",
+   "name": "Computers:Accessories:Cables & Accessories:Cables",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories:Cables"
+   ],
+   "productCount": 584
+  },
+  {
+   "categoryId": "4851799051:7058119051",
+   "name": "Electronics:Headphones, Earbuds & Accessories",
+   "nodePath": [
+    "Electronics:Headphones, Earbuds & Accessories"
+   ],
+   "productCount": 583
+  },
+  {
+   "categoryId": "4851856051:5130733051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear"
+   ],
+   "productCount": 555
+  },
+  {
+   "categoryId": "4851799051:4885080051:4885134051:4885375051",
+   "name": "Electronics:Mobile Phones & Communication:Accessories:Chargers",
+   "nodePath": [
+    "Electronics:Mobile Phones & Communication:Accessories:Chargers"
+   ],
+   "productCount": 543
+  },
+  {
+   "categoryId": "4852617051:5030684051:8415396051",
+   "name": "Toys & Games:Games & Accessories:Tabletop Games",
+   "nodePath": [
+    "Toys & Games:Games & Accessories:Tabletop Games"
+   ],
+   "productCount": 533
+  },
+  {
+   "categoryId": "4851975051:4975211051:4975261051",
+   "name": "Home:Home Décor:Seasonal Décor",
+   "nodePath": [
+    "Home:Home Décor:Seasonal Décor"
+   ],
+   "productCount": 523
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories"
+   ],
+   "productCount": 497
+  },
+  {
+   "categoryId": "4851799051:4885079051",
+   "name": "Electronics:TVs, Home Cinema & Video",
+   "nodePath": [
+    "Electronics:TVs, Home Cinema & Video"
+   ],
+   "productCount": 493
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric"
+   ],
+   "productCount": 466
+  },
+  {
+   "categoryId": "4851856051:5130734051",
+   "name": "Clothing, Shoes & Accessories:Men",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Men"
+   ],
+   "productCount": 465
+  },
+  {
+   "categoryId": "4851453051:4957984051",
+   "name": "Automotive:Automotive Accessories",
+   "nodePath": [
+    "Automotive:Automotive Accessories"
+   ],
+   "productCount": 451
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051:5017323051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories"
+   ],
+   "productCount": 444
+  },
+  {
+   "categoryId": "4851975051:5016785051:5017306051",
+   "name": "Home:Household Supplies:Household Cleaners",
+   "nodePath": [
+    "Home:Household Supplies:Household Cleaners"
+   ],
+   "productCount": 439
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051:4913324051:4913440051",
+   "name": "Computers:Accessories:Cables & Accessories:Cables:USB Cables",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories:Cables:USB Cables"
+   ],
+   "productCount": 438
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools"
+   ],
+   "productCount": 437
+  },
+  {
+   "categoryId": "4851975051:4975267051",
+   "name": "Home:Bedding & Linen",
+   "nodePath": [
+    "Home:Bedding & Linen"
+   ],
+   "productCount": 429
+  },
+  {
+   "categoryId": "4851799051:4885079051:4885120051",
+   "name": "Electronics:TVs, Home Cinema & Video:Accessories",
+   "nodePath": [
+    "Electronics:TVs, Home Cinema & Video:Accessories"
+   ],
+   "productCount": 428
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories"
+   ],
+   "productCount": 405
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016610051",
+   "name": "Home:Household Appliances:Heating, Cooling & Air Quality",
+   "nodePath": [
+    "Home:Household Appliances:Heating, Cooling & Air Quality"
+   ],
+   "productCount": 402
+  },
+  {
+   "categoryId": "4851975051:4975214051",
+   "name": "Home:Storage & Organisation",
+   "nodePath": [
+    "Home:Storage & Organisation"
+   ],
+   "productCount": 398
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051",
+   "name": "Home:Arts & Crafts:Party Supplies",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies"
+   ],
+   "productCount": 397
+  },
+  {
+   "categoryId": "4852033051:5159226051:5159310051",
+   "name": "Home Improvement:Power & Hand Tools:Hand Tools",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools:Hand Tools"
+   ],
+   "productCount": 395
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051",
+   "name": "Computers:Accessories:Portable Computer Accessories",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories"
+   ],
+   "productCount": 383
+  },
+  {
+   "categoryId": "4851799051:4885075051:4885093051",
+   "name": "Electronics:Camera & Photo:Accessories",
+   "nodePath": [
+    "Electronics:Camera & Photo:Accessories"
+   ],
+   "productCount": 375
+  },
+  {
+   "categoryId": "4851567051:5150070051:5150113051",
+   "name": "Beauty:Hair Care:Hair Styling Accessories",
+   "nodePath": [
+    "Beauty:Hair Care:Hair Styling Accessories"
+   ],
+   "productCount": 372
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051:5017323051:5017661051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories:Replacement Parts",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories:Replacement Parts"
+   ],
+   "productCount": 368
+  },
+  {
+   "categoryId": "4851856051:5130736051",
+   "name": "Clothing, Shoes & Accessories:Shoe, Jewellery & Watch Accessories",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Shoe, Jewellery & Watch Accessories"
+   ],
+   "productCount": 363
+  },
+  {
+   "categoryId": "4851799051:4885080051:4885134051:4885374051",
+   "name": "Electronics:Mobile Phones & Communication:Accessories:Cases & Covers",
+   "nodePath": [
+    "Electronics:Mobile Phones & Communication:Accessories:Cases & Covers"
+   ],
+   "productCount": 353
+  },
+  {
+   "categoryId": "4851799051:7058119051:4885206051",
+   "name": "Electronics:Headphones, Earbuds & Accessories:Headphones & Earphones",
+   "nodePath": [
+    "Electronics:Headphones, Earbuds & Accessories:Headphones & Earphones"
+   ],
+   "productCount": 343
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories"
+   ],
+   "productCount": 340
+  },
+  {
+   "categoryId": "4851975051:5016785051:5017305051",
+   "name": "Home:Household Supplies:Cleaning Tools",
+   "nodePath": [
+    "Home:Household Supplies:Cleaning Tools"
+   ],
+   "productCount": 333
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269323051",
+   "name": "Home:Arts & Crafts:Drawing",
+   "nodePath": [
+    "Home:Arts & Crafts:Drawing"
+   ],
+   "productCount": 325
+  },
+  {
+   "categoryId": "4851975051:4975209051",
+   "name": "Home:Bath",
+   "nodePath": [
+    "Home:Bath"
+   ],
+   "productCount": 323
+  },
+  {
+   "categoryId": "4852033051:5159228051",
+   "name": "Home Improvement:Safety & Security",
+   "nodePath": [
+    "Home Improvement:Safety & Security"
+   ],
+   "productCount": 322
+  },
+  {
+   "categoryId": "4851799051:4885080051:4885134051:4885374051:7058134051",
+   "name": "Electronics:Mobile Phones & Communication:Accessories:Cases & Covers:Basic Cases",
+   "nodePath": [
+    "Electronics:Mobile Phones & Communication:Accessories:Cases & Covers:Basic Cases"
+   ],
+   "productCount": 310
+  },
+  {
+   "categoryId": "4851856051:5130739051:5130782051",
+   "name": "Clothing, Shoes & Accessories:Women:Clothing",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Women:Clothing"
+   ],
+   "productCount": 307
+  },
+  {
+   "categoryId": "4851975051:7297563051",
+   "name": "Home:Laundry, Steaming & Ironing",
+   "nodePath": [
+    "Home:Laundry, Steaming & Ironing"
+   ],
+   "productCount": 306
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913334051",
+   "name": "Computers:Accessories:Tablet Accessories",
+   "nodePath": [
+    "Computers:Accessories:Tablet Accessories"
+   ],
+   "productCount": 294
+  },
+  {
+   "categoryId": "4851799051:4885092051",
+   "name": "Electronics:Power Accessories",
+   "nodePath": [
+    "Electronics:Power Accessories"
+   ],
+   "productCount": 292
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913326051",
+   "name": "Computers:Accessories:Keyboards, Mice & Input Devices",
+   "nodePath": [
+    "Computers:Accessories:Keyboards, Mice & Input Devices"
+   ],
+   "productCount": 290
+  },
+  {
+   "categoryId": "4851683051:4913314051",
+   "name": "Computers:Printers, Ink & Accessories",
+   "nodePath": [
+    "Computers:Printers, Ink & Accessories"
+   ],
+   "productCount": 290
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

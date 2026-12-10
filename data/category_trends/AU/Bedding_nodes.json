@@ -1,0 +1,489 @@
+{
+ "site": "AU",
+ "category": "Bedding",
+ "query": "bedding",
+ "fetched_at": "2026-12-09T11:31:43",
+ "total_nodes": 59,
+ "picked": {
+  "categoryId": "4851975051:4975267051",
+  "name": "Home:Bedding & Linen",
+  "nodePath": [
+   "Home:Bedding & Linen"
+  ],
+  "productCount": 429
+ },
+ "nodes": [
+  {
+   "categoryId": "4851975051:4975267051",
+   "name": "Home:Bedding & Linen",
+   "nodePath": [
+    "Home:Bedding & Linen"
+   ],
+   "productCount": 429
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975560051",
+   "name": "Home:Bedding & Linen:Pillows",
+   "nodePath": [
+    "Home:Bedding & Linen:Pillows"
+   ],
+   "productCount": 153
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture"
+   ],
+   "productCount": 80
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975561051",
+   "name": "Home:Bedding & Linen:Sheets & Pillowcases",
+   "nodePath": [
+    "Home:Bedding & Linen:Sheets & Pillowcases"
+   ],
+   "productCount": 78
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975553051",
+   "name": "Home:Bedding & Linen:Blankets & Quilts",
+   "nodePath": [
+    "Home:Bedding & Linen:Blankets & Quilts"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051",
+   "name": "Baby:Nursery:Bedding",
+   "nodePath": [
+    "Baby:Nursery:Bedding"
+   ],
+   "productCount": 71
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975561051:4975950051",
+   "name": "Home:Bedding & Linen:Sheets & Pillowcases:Pillowcases",
+   "nodePath": [
+    "Home:Bedding & Linen:Sheets & Pillowcases:Pillowcases"
+   ],
+   "productCount": 47
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975560051:4975945051",
+   "name": "Home:Bedding & Linen:Pillows:Standard Pillows",
+   "nodePath": [
+    "Home:Bedding & Linen:Pillows:Standard Pillows"
+   ],
+   "productCount": 45
+  },
+  {
+   "categoryId": "4851975051:4975267051:7335898051",
+   "name": "Home:Bedding & Linen:Mattress Protectors & Encasements",
+   "nodePath": [
+    "Home:Bedding & Linen:Mattress Protectors & Encasements"
+   ],
+   "productCount": 38
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975560051:4975941051",
+   "name": "Home:Bedding & Linen:Pillows:Neck Pillows",
+   "nodePath": [
+    "Home:Bedding & Linen:Pillows:Neck Pillows"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975553051:4975928051",
+   "name": "Home:Bedding & Linen:Blankets & Quilts:Throws",
+   "nodePath": [
+    "Home:Bedding & Linen:Blankets & Quilts:Throws"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "4851975051:4975267051:7335898051:7335920051",
+   "name": "Home:Bedding & Linen:Mattress Protectors & Encasements:Mattress Protectors",
+   "nodePath": [
+    "Home:Bedding & Linen:Mattress Protectors & Encasements:Mattress Protectors"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081854051",
+   "name": "Baby:Nursery:Bedding:Blankets & Swaddles",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Blankets & Swaddles"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081853051",
+   "name": "Baby:Nursery:Bedding:Bedding Accessories",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Bedding Accessories"
+   ],
+   "productCount": 26
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975560051:4975940051",
+   "name": "Home:Bedding & Linen:Pillows:Maternity & Body Pillows",
+   "nodePath": [
+    "Home:Bedding & Linen:Pillows:Maternity & Body Pillows"
+   ],
+   "productCount": 25
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975560051:4975942051",
+   "name": "Home:Bedding & Linen:Pillows:Reading Pillows",
+   "nodePath": [
+    "Home:Bedding & Linen:Pillows:Reading Pillows"
+   ],
+   "productCount": 24
+  },
+  {
+   "categoryId": "4851975051:4975267051:7335897051",
+   "name": "Home:Bedding & Linen:Mattress Pads & Toppers",
+   "nodePath": [
+    "Home:Bedding & Linen:Mattress Pads & Toppers"
+   ],
+   "productCount": 23
+  },
+  {
+   "categoryId": "4851975051:4975267051:8418623051",
+   "name": "Home:Bedding & Linen:Quilt Covers & Sets",
+   "nodePath": [
+    "Home:Bedding & Linen:Quilt Covers & Sets"
+   ],
+   "productCount": 22
+  },
+  {
+   "categoryId": "4851975051:4975267051:8418623051:4975933051",
+   "name": "Home:Bedding & Linen:Quilt Covers & Sets:Duvet Cover Sets",
+   "nodePath": [
+    "Home:Bedding & Linen:Quilt Covers & Sets:Duvet Cover Sets"
+   ],
+   "productCount": 22
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975553051:7335916051",
+   "name": "Home:Bedding & Linen:Blankets & Quilts:Quilts & Sets",
+   "nodePath": [
+    "Home:Bedding & Linen:Blankets & Quilts:Quilts & Sets"
+   ],
+   "productCount": 21
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975553051:7335916051:4975927051",
+   "name": "Home:Bedding & Linen:Blankets & Quilts:Quilts & Sets:Quilts",
+   "nodePath": [
+    "Home:Bedding & Linen:Blankets & Quilts:Quilts & Sets:Quilts"
+   ],
+   "productCount": 21
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:5848100051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Play Towers & Trees",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Play Towers & Trees"
+   ],
+   "productCount": 21
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975273051",
+   "name": "Home:Bedding & Linen:Inflatable Beds, Pillows & Accessories",
+   "nodePath": [
+    "Home:Bedding & Linen:Inflatable Beds, Pillows & Accessories"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "4851975051:4975267051:7335897051:7335919051",
+   "name": "Home:Bedding & Linen:Mattress Pads & Toppers:Mattress Toppers",
+   "nodePath": [
+    "Home:Bedding & Linen:Mattress Pads & Toppers:Mattress Toppers"
+   ],
+   "productCount": 19
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:5848102051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Scratching Pads",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Scratching Pads"
+   ],
+   "productCount": 18
+  },
+  {
+   "categoryId": "4851917051:5148205051:5148251051:5148487051",
+   "name": "Health, Household & Personal Care:Medication & Remedies:Incontinence:Bedding & Furniture Protection",
+   "nodePath": [
+    "Health, Household & Personal Care:Medication & Remedies:Incontinence:Bedding & Furniture Protection"
+   ],
+   "productCount": 17
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975561051:4975951051",
+   "name": "Home:Bedding & Linen:Sheets & Pillowcases:Sheet & Pillowcase Sets",
+   "nodePath": [
+    "Home:Bedding & Linen:Sheets & Pillowcases:Sheet & Pillowcase Sets"
+   ],
+   "productCount": 17
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081853051:5082000051",
+   "name": "Baby:Nursery:Bedding:Bedding Accessories:Bed Rails",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Bedding Accessories:Bed Rails"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081854051:5082005051",
+   "name": "Baby:Nursery:Bedding:Blankets & Swaddles:Swaddles",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Blankets & Swaddles:Swaddles"
+   ],
+   "productCount": 13
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:5848103051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Scratching Posts",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Scratching Posts"
+   ],
+   "productCount": 13
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081855051",
+   "name": "Baby:Nursery:Bedding:Cot Bedding",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Cot Bedding"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081854051:10425129051",
+   "name": "Baby:Nursery:Bedding:Blankets & Swaddles:Wearable Blankets",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Blankets & Swaddles:Wearable Blankets"
+   ],
+   "productCount": 11
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081855051:5082011051",
+   "name": "Baby:Nursery:Bedding:Cot Bedding:Sheets",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Cot Bedding:Sheets"
+   ],
+   "productCount": 10
+  },
+  {
+   "categoryId": "4851917051:5148205051:5148251051:5148487051:10346922051",
+   "name": "Health, Household & Personal Care:Medication & Remedies:Incontinence:Bedding & Furniture Protection:Disposable Underpads",
+   "nodePath": [
+    "Health, Household & Personal Care:Medication & Remedies:Incontinence:Bedding & Furniture Protection:Disposable Underpads"
+   ],
+   "productCount": 9
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:5848105051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Scratcher Accessories & Parts",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Scratcher Accessories & Parts"
+   ],
+   "productCount": 9
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081853051:5082002051",
+   "name": "Baby:Nursery:Bedding:Bedding Accessories:Mosquito Protection",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Bedding Accessories:Mosquito Protection"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "4851917051:5148205051:5148251051:5148487051:10346923051",
+   "name": "Health, Household & Personal Care:Medication & Remedies:Incontinence:Bedding & Furniture Protection:Reusable Underpads",
+   "nodePath": [
+    "Health, Household & Personal Care:Medication & Remedies:Incontinence:Bedding & Furniture Protection:Reusable Underpads"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:5848250051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Beds",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Beds"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:5848024051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Window Perches",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Window Perches"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081854051:5082003051",
+   "name": "Baby:Nursery:Bedding:Blankets & Swaddles:Blankets",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Blankets & Swaddles:Blankets"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975553051:14899536051",
+   "name": "Home:Bedding & Linen:Blankets & Quilts:Gauze-Kets",
+   "nodePath": [
+    "Home:Bedding & Linen:Blankets & Quilts:Gauze-Kets"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975554051",
+   "name": "Home:Bedding & Linen:Comforters & Sets",
+   "nodePath": [
+    "Home:Bedding & Linen:Comforters & Sets"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081858051",
+   "name": "Baby:Nursery:Bedding:Mattresses",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Mattresses"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "4851975051:4975267051:7335898051:7335921051",
+   "name": "Home:Bedding & Linen:Mattress Protectors & Encasements:Mattress Encasements",
+   "nodePath": [
+    "Home:Bedding & Linen:Mattress Protectors & Encasements:Mattress Encasements"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:5848101051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Cat Caves & Houses",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Cat Caves & Houses"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "5514967051:5581863051:5581919051:5848242051",
+   "name": "Pet Supplies:Small Animals:Houses & Habitats:Bedding & Substrate",
+   "nodePath": [
+    "Pet Supplies:Small Animals:Houses & Habitats:Bedding & Substrate"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975551051",
+   "name": "Home:Bedding & Linen:Bed Skirts",
+   "nodePath": [
+    "Home:Bedding & Linen:Bed Skirts"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975554051:4975930051",
+   "name": "Home:Bedding & Linen:Comforters & Sets:Comforter Sets",
+   "nodePath": [
+    "Home:Bedding & Linen:Comforters & Sets:Comforter Sets"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975554051:4975931051",
+   "name": "Home:Bedding & Linen:Comforters & Sets:Comforters",
+   "nodePath": [
+    "Home:Bedding & Linen:Comforters & Sets:Comforters"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851975051:4975267051:7335897051:7335918051",
+   "name": "Home:Bedding & Linen:Mattress Pads & Toppers:Electric Mattress Pads",
+   "nodePath": [
+    "Home:Bedding & Linen:Mattress Pads & Toppers:Electric Mattress Pads"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851975051:4975267051:7335897051:7335917051",
+   "name": "Home:Bedding & Linen:Mattress Pads & Toppers:Mattress Pads",
+   "nodePath": [
+    "Home:Bedding & Linen:Mattress Pads & Toppers:Mattress Pads"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:5848026051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Hammocks",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Hammocks"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081853051:5082001051",
+   "name": "Baby:Nursery:Bedding:Bedding Accessories:Canopies",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Bedding Accessories:Canopies"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081858051:5082015051",
+   "name": "Baby:Nursery:Bedding:Mattresses:Cot Mattresses",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Mattresses:Cot Mattresses"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081744051:5081859051",
+   "name": "Baby:Nursery:Bedding:Pillow Cases",
+   "nodePath": [
+    "Baby:Nursery:Bedding:Pillow Cases"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975270051",
+   "name": "Home:Bedding & Linen:Children's Bedding",
+   "nodePath": [
+    "Home:Bedding & Linen:Children's Bedding"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4851975051:4975267051:4975270051:4975575051",
+   "name": "Home:Bedding & Linen:Children's Bedding:Sheets & Pillowcases",
+   "nodePath": [
+    "Home:Bedding & Linen:Children's Bedding:Sheets & Pillowcases"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:6983820051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Bedding",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Bedding"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051:6983820051:5848023051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture:Bedding:Bed Mats",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture:Bedding:Bed Mats"
+   ],
+   "productCount": 1
+  }
+ ]
+}

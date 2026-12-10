@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Party",
+ "categoryId": "4852617051:5030691051",
+ "nodeName": "Toys & Games:Party Supplies",
+ "fetched_at": "2026-12-09T12:24:22",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

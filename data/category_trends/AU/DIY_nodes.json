@@ -1,0 +1,494 @@
+{
+ "site": "AU",
+ "category": "DIY",
+ "query": "diy tools",
+ "fetched_at": "2026-12-09T11:30:25",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "4852033051:5159226051",
+  "name": "Home Improvement:Power & Hand Tools"
+ },
+ "nodes": [
+  {
+   "categoryId": "4852150051:5016613051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets"
+   ],
+   "productCount": 1255
+  },
+  {
+   "categoryId": "4851975051:7341396051",
+   "name": "Home:Household Cleaning Tools & Vacuums",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums"
+   ],
+   "productCount": 947
+  },
+  {
+   "categoryId": "4851567051:5150075051",
+   "name": "Beauty:Tools & Accessories",
+   "nodePath": [
+    "Beauty:Tools & Accessories"
+   ],
+   "productCount": 887
+  },
+  {
+   "categoryId": "4852033051:5159226051",
+   "name": "Home Improvement:Power & Hand Tools",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools"
+   ],
+   "productCount": 810
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories"
+   ],
+   "productCount": 497
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051:5017323051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories"
+   ],
+   "productCount": 444
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools"
+   ],
+   "productCount": 437
+  },
+  {
+   "categoryId": "4851567051:5150070051:5150119051",
+   "name": "Beauty:Hair Care:Styling Tools",
+   "nodePath": [
+    "Beauty:Hair Care:Styling Tools"
+   ],
+   "productCount": 422
+  },
+  {
+   "categoryId": "4852033051:5159226051:5159310051",
+   "name": "Home Improvement:Power & Hand Tools:Hand Tools",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools:Hand Tools"
+   ],
+   "productCount": 395
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051:5017323051:5017661051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories:Replacement Parts",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories:Replacement Parts"
+   ],
+   "productCount": 368
+  },
+  {
+   "categoryId": "4851975051:5016785051:5017305051",
+   "name": "Home:Household Supplies:Cleaning Tools",
+   "nodePath": [
+    "Home:Household Supplies:Cleaning Tools"
+   ],
+   "productCount": 333
+  },
+  {
+   "categoryId": "4852150051:5016607051:5016621051",
+   "name": "Kitchen & Dining:Bakeware:Baking Tools & Accessories",
+   "nodePath": [
+    "Kitchen & Dining:Bakeware:Baking Tools & Accessories"
+   ],
+   "productCount": 270
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016686051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Barware",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Barware"
+   ],
+   "productCount": 230
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051:5150460051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools:Eyes",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools:Eyes"
+   ],
+   "productCount": 212
+  },
+  {
+   "categoryId": "4851453051:4957994051",
+   "name": "Automotive:Tools & Equipment",
+   "nodePath": [
+    "Automotive:Tools & Equipment"
+   ],
+   "productCount": 188
+  },
+  {
+   "categoryId": "4852033051:5159226051:5159312051",
+   "name": "Home Improvement:Power & Hand Tools:Power Tool Accessories",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools:Power Tool Accessories"
+   ],
+   "productCount": 180
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051:5150460051:10398638051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools:Eyes:False Eyelashes & Adhesives",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools:Eyes:False Eyelashes & Adhesives"
+   ],
+   "productCount": 177
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150451051",
+   "name": "Beauty:Tools & Accessories:Refillable Containers",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Refillable Containers"
+   ],
+   "productCount": 175
+  },
+  {
+   "categoryId": "4851567051:5150072051:5150139051",
+   "name": "Beauty:Manicure & Pedicure:Tools & Accessories",
+   "nodePath": [
+    "Beauty:Manicure & Pedicure:Tools & Accessories"
+   ],
+   "productCount": 155
+  },
+  {
+   "categoryId": "4852033051:5159226051:5159313051",
+   "name": "Home Improvement:Power & Hand Tools:Power Tools",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools:Power Tools"
+   ],
+   "productCount": 149
+  },
+  {
+   "categoryId": "4851975051:7341396051:5017324051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Vacuums",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Vacuums"
+   ],
+   "productCount": 148
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150166051",
+   "name": "Beauty:Tools & Accessories:Skin Care Tools",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Skin Care Tools"
+   ],
+   "productCount": 144
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051:5150460051:10398638051:5150601051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools:Eyes:False Eyelashes & Adhesives:False Lashes",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools:Eyes:False Eyelashes & Adhesives:False Lashes"
+   ],
+   "productCount": 133
+  },
+  {
+   "categoryId": "5653743051:5265008051",
+   "name": "Garden:Mowers & Outdoor Power Tools",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools"
+   ],
+   "productCount": 122
+  },
+  {
+   "categoryId": "4851567051:5150070051:5150119051:5150339051",
+   "name": "Beauty:Hair Care:Styling Tools:Hairbrushes",
+   "nodePath": [
+    "Beauty:Hair Care:Styling Tools:Hairbrushes"
+   ],
+   "productCount": 117
+  },
+  {
+   "categoryId": "4851567051:5150072051:5150135051:5150390051",
+   "name": "Beauty:Manicure & Pedicure:Nail Design:Tools",
+   "nodePath": [
+    "Beauty:Manicure & Pedicure:Nail Design:Tools"
+   ],
+   "productCount": 101
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016708051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Kitchen Knives",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Kitchen Knives"
+   ],
+   "productCount": 101
+  },
+  {
+   "categoryId": "4851567051:5150070051:5150119051:10389704051",
+   "name": "Beauty:Hair Care:Styling Tools:Irons",
+   "nodePath": [
+    "Beauty:Hair Care:Styling Tools:Irons"
+   ],
+   "productCount": 99
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7206953051:7206983051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Notions:Tools",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Notions:Tools"
+   ],
+   "productCount": 99
+  },
+  {
+   "categoryId": "4851917051:5148210051:5148285051:5148686051",
+   "name": "Health, Household & Personal Care:Wellness:Massage & Relaxation:Manual Massage Tools",
+   "nodePath": [
+    "Health, Household & Personal Care:Wellness:Massage & Relaxation:Manual Massage Tools"
+   ],
+   "productCount": 98
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051:5150461051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools:Face",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools:Face"
+   ],
+   "productCount": 95
+  },
+  {
+   "categoryId": "4852150051:5016607051:5016621051:5016820051",
+   "name": "Kitchen & Dining:Bakeware:Baking Tools & Accessories:Decorating Tools",
+   "nodePath": [
+    "Kitchen & Dining:Bakeware:Baking Tools & Accessories:Decorating Tools"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "4851975051:7341396051:8420841051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Cloths",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Cloths"
+   ],
+   "productCount": 77
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016738051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Spatulas & Turners",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Spatulas & Turners"
+   ],
+   "productCount": 77
+  },
+  {
+   "categoryId": "4852033051:5159225051",
+   "name": "Home Improvement:Painting Supplies, Tools & Wall Treatments",
+   "nodePath": [
+    "Home Improvement:Painting Supplies, Tools & Wall Treatments"
+   ],
+   "productCount": 76
+  },
+  {
+   "categoryId": "4851975051:7206924051:10435224051",
+   "name": "Home:Arts & Crafts:Cutting Tools",
+   "nodePath": [
+    "Home:Arts & Crafts:Cutting Tools"
+   ],
+   "productCount": 75
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016710051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Kitchen Thermometers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Kitchen Thermometers"
+   ],
+   "productCount": 75
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150160051",
+   "name": "Beauty:Tools & Accessories:Bags & Cases",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Bags & Cases"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150451051:10390815051",
+   "name": "Beauty:Tools & Accessories:Refillable Containers:Spray Bottles",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Refillable Containers:Spray Bottles"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016686051:5017057051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Barware:Straws",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Barware:Straws"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "4852033051:5159226051:5159310051:5159703051",
+   "name": "Home Improvement:Power & Hand Tools:Hand Tools:Screwdrivers & Nut Drivers",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools:Hand Tools:Screwdrivers & Nut Drivers"
+   ],
+   "productCount": 72
+  },
+  {
+   "categoryId": "4852033051:5159226051:5159311051",
+   "name": "Home Improvement:Power & Hand Tools:Measuring & Layout Tools",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools:Measuring & Layout Tools"
+   ],
+   "productCount": 71
+  },
+  {
+   "categoryId": "5653743051:5707512051:5265010051",
+   "name": "Garden:Gardening:Hand Tools",
+   "nodePath": [
+    "Garden:Gardening:Hand Tools"
+   ],
+   "productCount": 67
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016693051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Chopping Boards",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Chopping Boards"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4852033051:5159226051:5159310051:5159703051:5161273051",
+   "name": "Home Improvement:Power & Hand Tools:Hand Tools:Screwdrivers & Nut Drivers:Screwdriver Sets",
+   "nodePath": [
+    "Home Improvement:Power & Hand Tools:Hand Tools:Screwdrivers & Nut Drivers:Screwdriver Sets"
+   ],
+   "productCount": 64
+  },
+  {
+   "categoryId": "4852617051:5030685051:5030803051",
+   "name": "Toys & Games:Hobbies:Hobby Building Tools, Hardware & Accessories",
+   "nodePath": [
+    "Toys & Games:Hobbies:Hobby Building Tools, Hardware & Accessories"
+   ],
+   "productCount": 64
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016738051:5017142051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Spatulas & Turners:Spatulas",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Spatulas & Turners:Spatulas"
+   ],
+   "productCount": 63
+  },
+  {
+   "categoryId": "4851567051:5150070051:5150110051",
+   "name": "Beauty:Hair Care:Hair Cutting Tools",
+   "nodePath": [
+    "Beauty:Hair Care:Hair Cutting Tools"
+   ],
+   "productCount": 61
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051:5150458051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools:Brushes",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools:Brushes"
+   ],
+   "productCount": 60
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016712051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Knife Sharpeners",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Knife Sharpeners"
+   ],
+   "productCount": 59
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051:5150462051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools:Mirrors",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools:Mirrors"
+   ],
+   "productCount": 58
+  },
+  {
+   "categoryId": "4851567051:5150070051:5150119051:5150337051",
+   "name": "Beauty:Hair Care:Styling Tools:Hair Dryers & Accessories",
+   "nodePath": [
+    "Beauty:Hair Care:Styling Tools:Hair Dryers & Accessories"
+   ],
+   "productCount": 57
+  },
+  {
+   "categoryId": "5653743051:5265008051:5737301051",
+   "name": "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories"
+   ],
+   "productCount": 57
+  },
+  {
+   "categoryId": "4851975051:7341396051:5017612051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Sponges",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Sponges"
+   ],
+   "productCount": 57
+  },
+  {
+   "categoryId": "4851567051:5150070051:5150119051:5150332051",
+   "name": "Beauty:Hair Care:Styling Tools:Combs",
+   "nodePath": [
+    "Beauty:Hair Care:Styling Tools:Combs"
+   ],
+   "productCount": 56
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051:5150458051:5150590051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools:Brushes:Brush Sets",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools:Brushes:Brush Sets"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "4851567051:5150075051:5150164051:5150462051:5150609051",
+   "name": "Beauty:Tools & Accessories:Makeup Brushes & Tools:Mirrors:Makeup Mirrors",
+   "nodePath": [
+    "Beauty:Tools & Accessories:Makeup Brushes & Tools:Mirrors:Makeup Mirrors"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "4852150051:5016613051:10387145051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Peeling, Grating & Slicing Tools",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Peeling, Grating & Slicing Tools"
+   ],
+   "productCount": 50
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051:5017710051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Mopping Parts & Accessories",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Mopping Parts & Accessories"
+   ],
+   "productCount": 49
+  },
+  {
+   "categoryId": "4851975051:7341396051:5017324051:5017669051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Vacuums:Robotic Vacuums",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Vacuums:Robotic Vacuums"
+   ],
+   "productCount": 49
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

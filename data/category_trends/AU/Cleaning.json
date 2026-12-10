@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Cleaning",
+ "categoryId": "4851917051:5379065051",
+ "nodeName": "Health, Household & Personal Care:Household & Cleaning",
+ "fetched_at": "2026-12-09T12:15:14",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

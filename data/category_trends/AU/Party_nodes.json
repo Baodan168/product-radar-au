@@ -1,0 +1,385 @@
+{
+ "site": "AU",
+ "category": "Party",
+ "query": "party supplies",
+ "fetched_at": "2026-12-09T11:32:53",
+ "total_nodes": 46,
+ "picked": {
+  "categoryId": "4852617051:5030691051",
+  "name": "Toys & Games:Party Supplies",
+  "nodePath": [
+   "Toys & Games:Party Supplies"
+  ],
+  "productCount": 221
+ },
+ "nodes": [
+  {
+   "categoryId": "4851975051:7206924051:10329280051",
+   "name": "Home:Arts & Crafts:Party Supplies",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies"
+   ],
+   "productCount": 397
+  },
+  {
+   "categoryId": "4852617051:5030691051",
+   "name": "Toys & Games:Party Supplies",
+   "nodePath": [
+    "Toys & Games:Party Supplies"
+   ],
+   "productCount": 221
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations"
+   ],
+   "productCount": 110
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554467051",
+   "name": "Home:Arts & Crafts:Party Supplies:Tableware",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Tableware"
+   ],
+   "productCount": 96
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030880051",
+   "name": "Toys & Games:Party Supplies:Decorations",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations"
+   ],
+   "productCount": 93
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030884051",
+   "name": "Toys & Games:Party Supplies:Party Favours",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Favours"
+   ],
+   "productCount": 92
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030884051:10351595051",
+   "name": "Toys & Games:Party Supplies:Party Favours:Multi-Item Party Favour Packs",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Favours:Multi-Item Party Favour Packs"
+   ],
+   "productCount": 80
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554467051:14899641051",
+   "name": "Home:Arts & Crafts:Party Supplies:Tableware:Cups",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Tableware:Cups"
+   ],
+   "productCount": 67
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554463051",
+   "name": "Home:Arts & Crafts:Party Supplies:Party Games & Activities",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Party Games & Activities"
+   ],
+   "productCount": 61
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030880051:5031210051",
+   "name": "Toys & Games:Party Supplies:Decorations:Cake Decorations",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Cake Decorations"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030880051:5031209051",
+   "name": "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030880051:5031210051:8515938051",
+   "name": "Toys & Games:Party Supplies:Decorations:Cake Decorations:Cake Toppers",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Cake Decorations:Cake Toppers"
+   ],
+   "productCount": 29
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051:10554471051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations:Banners",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations:Banners"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030880051:5031208051",
+   "name": "Toys & Games:Party Supplies:Decorations:Balloons",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Balloons"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030886051",
+   "name": "Toys & Games:Party Supplies:Party Hats, Masks & Accessories",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Hats, Masks & Accessories"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030880051:5031209051:5031386051",
+   "name": "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti:Banners",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Banners, Stickers & Confetti:Banners"
+   ],
+   "productCount": 23
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051:10554473051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations:Balloons",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations:Balloons"
+   ],
+   "productCount": 21
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554465051",
+   "name": "Home:Arts & Crafts:Party Supplies:Cake Decorating Supplies",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Cake Decorating Supplies"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554465051:10554475051",
+   "name": "Home:Arts & Crafts:Party Supplies:Cake Decorating Supplies:Birthday Candles",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Cake Decorating Supplies:Birthday Candles"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345354051",
+   "name": "Home:Arts & Crafts:Party Supplies:Party Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Party Packs"
+   ],
+   "productCount": 20
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554466051",
+   "name": "Home:Arts & Crafts:Party Supplies:Headwear",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Headwear"
+   ],
+   "productCount": 19
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554467051:10554477051",
+   "name": "Home:Arts & Crafts:Party Supplies:Tableware:Plates",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Tableware:Plates"
+   ],
+   "productCount": 18
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10329281051",
+   "name": "Home:Arts & Crafts:Party Supplies:Photobooth Props",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Photobooth Props"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030886051:5031211051",
+   "name": "Toys & Games:Party Supplies:Party Hats, Masks & Accessories:Eyewear",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Hats, Masks & Accessories:Eyewear"
+   ],
+   "productCount": 16
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051:10554474051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations:Centrepieces",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations:Centrepieces"
+   ],
+   "productCount": 12
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554464051",
+   "name": "Home:Arts & Crafts:Party Supplies:Place Card Holders",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Place Card Holders"
+   ],
+   "productCount": 11
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554467051:10554476051",
+   "name": "Home:Arts & Crafts:Party Supplies:Tableware:Napkins",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Tableware:Napkins"
+   ],
+   "productCount": 11
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030886051:5031212051",
+   "name": "Toys & Games:Party Supplies:Party Hats, Masks & Accessories:Hats",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Hats, Masks & Accessories:Hats"
+   ],
+   "productCount": 11
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351602051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Keyring Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Keyring Packs"
+   ],
+   "productCount": 9
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351604051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Multi-Item Party Favour Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Multi-Item Party Favour Packs"
+   ],
+   "productCount": 9
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051:10554472051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations:Table Covers",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations:Table Covers"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351601051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Boxes & Bags",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Boxes & Bags"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030880051:5031210051:8515937051",
+   "name": "Toys & Games:Party Supplies:Decorations:Cake Decorations:Cupcake Toppers",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations:Cake Decorations:Cupcake Toppers"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051:10345355051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations:Tissue Pom Poms",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations:Tissue Pom Poms"
+   ],
+   "productCount": 5
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351601051:10351607051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Tote Bag Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Tote Bag Packs"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351603051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Jewelry Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Jewelry Packs"
+   ],
+   "productCount": 4
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351603051:10351610051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Jewelry Packs:Bracelet Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Jewelry Packs:Bracelet Packs"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:14899565051",
+   "name": "Home:Arts & Crafts:Party Supplies:Card Boxes",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Card Boxes"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351601051:10351608051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Drawstring Bag Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Drawstring Bag Packs"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351601051:10351606051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Box Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Boxes & Bags:Box Packs"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051:10351603051:10351609051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours:Jewelry Packs:Ring Packs",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours:Jewelry Packs:Ring Packs"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554461051",
+   "name": "Home:Arts & Crafts:Party Supplies:Place Cards",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Place Cards"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030882051",
+   "name": "Toys & Games:Party Supplies:Noisemakers",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Noisemakers"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030887051",
+   "name": "Toys & Games:Party Supplies:Party Tableware",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Tableware"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030887051:5031214051",
+   "name": "Toys & Games:Party Supplies:Party Tableware:Napkins",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Tableware:Napkins"
+   ],
+   "productCount": 1
+  }
+ ]
+}

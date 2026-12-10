@@ -1,0 +1,497 @@
+{
+ "site": "AU",
+ "category": "Pets",
+ "query": "pet supplies",
+ "fetched_at": "2026-12-09T11:31:53",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "5514967051:5581860051",
+  "name": "Pet Supplies:Dogs",
+  "nodePath": [
+   "Pet Supplies:Dogs"
+  ],
+  "productCount": 1470
+ },
+ "nodes": [
+  {
+   "categoryId": "5514967051",
+   "name": "Pet Supplies",
+   "nodePath": [
+    "Pet Supplies"
+   ],
+   "productCount": 2652
+  },
+  {
+   "categoryId": "5514967051:5581860051",
+   "name": "Pet Supplies:Dogs",
+   "nodePath": [
+    "Pet Supplies:Dogs"
+   ],
+   "productCount": 1470
+  },
+  {
+   "categoryId": "5514967051:5581859051",
+   "name": "Pet Supplies:Cats",
+   "nodePath": [
+    "Pet Supplies:Cats"
+   ],
+   "productCount": 790
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581910051",
+   "name": "Pet Supplies:Dogs:Toys",
+   "nodePath": [
+    "Pet Supplies:Dogs:Toys"
+   ],
+   "productCount": 225
+  },
+  {
+   "categoryId": "5514967051:5581857051",
+   "name": "Pet Supplies:Fish & Aquatic Pets",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets"
+   ],
+   "productCount": 224
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581905051",
+   "name": "Pet Supplies:Dogs:Grooming",
+   "nodePath": [
+    "Pet Supplies:Dogs:Grooming"
+   ],
+   "productCount": 215
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581912051",
+   "name": "Pet Supplies:Dogs:Treats",
+   "nodePath": [
+    "Pet Supplies:Dogs:Treats"
+   ],
+   "productCount": 212
+  },
+  {
+   "categoryId": "5514967051:5581857051:6983811051",
+   "name": "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories"
+   ],
+   "productCount": 187
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581889051",
+   "name": "Pet Supplies:Cats:Food",
+   "nodePath": [
+    "Pet Supplies:Cats:Food"
+   ],
+   "productCount": 165
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581906051",
+   "name": "Pet Supplies:Dogs:Health Supplies",
+   "nodePath": [
+    "Pet Supplies:Dogs:Health Supplies"
+   ],
+   "productCount": 159
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581912051:5581990051",
+   "name": "Pet Supplies:Dogs:Treats:Cookies, Biscuits & Snacks",
+   "nodePath": [
+    "Pet Supplies:Dogs:Treats:Cookies, Biscuits & Snacks"
+   ],
+   "productCount": 153
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581908051",
+   "name": "Pet Supplies:Dogs:Litter & Housetraining",
+   "nodePath": [
+    "Pet Supplies:Dogs:Litter & Housetraining"
+   ],
+   "productCount": 126
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581892051",
+   "name": "Pet Supplies:Cats:Litter & Housetraining",
+   "nodePath": [
+    "Pet Supplies:Cats:Litter & Housetraining"
+   ],
+   "productCount": 123
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581895051",
+   "name": "Pet Supplies:Cats:Toys",
+   "nodePath": [
+    "Pet Supplies:Cats:Toys"
+   ],
+   "productCount": 109
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581902051",
+   "name": "Pet Supplies:Dogs:Feeding & Watering Supplies",
+   "nodePath": [
+    "Pet Supplies:Dogs:Feeding & Watering Supplies"
+   ],
+   "productCount": 107
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581889051:5848045051",
+   "name": "Pet Supplies:Cats:Food:Wet",
+   "nodePath": [
+    "Pet Supplies:Cats:Food:Wet"
+   ],
+   "productCount": 105
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581887051",
+   "name": "Pet Supplies:Cats:Feeding & Watering Supplies",
+   "nodePath": [
+    "Pet Supplies:Cats:Feeding & Watering Supplies"
+   ],
+   "productCount": 98
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581898051",
+   "name": "Pet Supplies:Dogs:Beds & Furniture",
+   "nodePath": [
+    "Pet Supplies:Dogs:Beds & Furniture"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture"
+   ],
+   "productCount": 80
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581904051",
+   "name": "Pet Supplies:Dogs:Food",
+   "nodePath": [
+    "Pet Supplies:Dogs:Food"
+   ],
+   "productCount": 76
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581910051:5581985051",
+   "name": "Pet Supplies:Dogs:Toys:Balls",
+   "nodePath": [
+    "Pet Supplies:Dogs:Toys:Balls"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "5514967051:5581863051",
+   "name": "Pet Supplies:Small Animals",
+   "nodePath": [
+    "Pet Supplies:Small Animals"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581887051:5581942051",
+   "name": "Pet Supplies:Cats:Feeding & Watering Supplies:Fountains",
+   "nodePath": [
+    "Pet Supplies:Cats:Feeding & Watering Supplies:Fountains"
+   ],
+   "productCount": 70
+  },
+  {
+   "categoryId": "5514967051:5581858051",
+   "name": "Pet Supplies:Birds",
+   "nodePath": [
+    "Pet Supplies:Birds"
+   ],
+   "productCount": 68
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581908051:5848184051",
+   "name": "Pet Supplies:Dogs:Litter & Housetraining:Pooper Scoopers & Bags",
+   "nodePath": [
+    "Pet Supplies:Dogs:Litter & Housetraining:Pooper Scoopers & Bags"
+   ],
+   "productCount": 67
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581889051:5848045051:6983852051",
+   "name": "Pet Supplies:Cats:Food:Wet:Canned",
+   "nodePath": [
+    "Pet Supplies:Cats:Food:Wet:Canned"
+   ],
+   "productCount": 66
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581895051:5848095051",
+   "name": "Pet Supplies:Cats:Toys:Interactive Toys",
+   "nodePath": [
+    "Pet Supplies:Cats:Toys:Interactive Toys"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581896051",
+   "name": "Pet Supplies:Cats:Treats",
+   "nodePath": [
+    "Pet Supplies:Cats:Treats"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581900051",
+   "name": "Pet Supplies:Dogs:Collars, Harnesses & Leads",
+   "nodePath": [
+    "Pet Supplies:Dogs:Collars, Harnesses & Leads"
+   ],
+   "productCount": 62
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581903051",
+   "name": "Pet Supplies:Dogs:Flea, Lice & Tick Control",
+   "nodePath": [
+    "Pet Supplies:Dogs:Flea, Lice & Tick Control"
+   ],
+   "productCount": 62
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581889051:5848046051",
+   "name": "Pet Supplies:Cats:Food:Dry",
+   "nodePath": [
+    "Pet Supplies:Cats:Food:Dry"
+   ],
+   "productCount": 60
+  },
+  {
+   "categoryId": "5514967051:5581857051:6983811051:5581873051",
+   "name": "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories:Pumps & Filters",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories:Pumps & Filters"
+   ],
+   "productCount": 59
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581899051",
+   "name": "Pet Supplies:Dogs:Carriers & Travel Products",
+   "nodePath": [
+    "Pet Supplies:Dogs:Carriers & Travel Products"
+   ],
+   "productCount": 58
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581906051:5581980051",
+   "name": "Pet Supplies:Dogs:Health Supplies:Dental Care",
+   "nodePath": [
+    "Pet Supplies:Dogs:Health Supplies:Dental Care"
+   ],
+   "productCount": 58
+  },
+  {
+   "categoryId": "5514967051:5581857051:6983811051:6983818051",
+   "name": "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories:Water Quality Testing & Treatment",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories:Water Quality Testing & Treatment"
+   ],
+   "productCount": 54
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581896051:5581954051",
+   "name": "Pet Supplies:Cats:Treats:Snacks",
+   "nodePath": [
+    "Pet Supplies:Cats:Treats:Snacks"
+   ],
+   "productCount": 53
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581910051:5581986051",
+   "name": "Pet Supplies:Dogs:Toys:Chew Toys",
+   "nodePath": [
+    "Pet Supplies:Dogs:Toys:Chew Toys"
+   ],
+   "productCount": 52
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581892051:5581948051",
+   "name": "Pet Supplies:Cats:Litter & Housetraining:Litter",
+   "nodePath": [
+    "Pet Supplies:Cats:Litter & Housetraining:Litter"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581908051:5848184051:5848313051",
+   "name": "Pet Supplies:Dogs:Litter & Housetraining:Pooper Scoopers & Bags:Bags",
+   "nodePath": [
+    "Pet Supplies:Dogs:Litter & Housetraining:Pooper Scoopers & Bags:Bags"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581899051:5264329051",
+   "name": "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories",
+   "nodePath": [
+    "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories"
+   ],
+   "productCount": 46
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581910051:5848192051",
+   "name": "Pet Supplies:Dogs:Toys:Interactive Toys",
+   "nodePath": [
+    "Pet Supplies:Dogs:Toys:Interactive Toys"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581911051",
+   "name": "Pet Supplies:Dogs:Training & Behaviour Aids",
+   "nodePath": [
+    "Pet Supplies:Dogs:Training & Behaviour Aids"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581898051:5581963051",
+   "name": "Pet Supplies:Dogs:Beds & Furniture:Beds",
+   "nodePath": [
+    "Pet Supplies:Dogs:Beds & Furniture:Beds"
+   ],
+   "productCount": 39
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581904051:5848140051",
+   "name": "Pet Supplies:Dogs:Food:Dry",
+   "nodePath": [
+    "Pet Supplies:Dogs:Food:Dry"
+   ],
+   "productCount": 38
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581896051:5581954051:5848273051",
+   "name": "Pet Supplies:Cats:Treats:Snacks:Crunchy Treats",
+   "nodePath": [
+    "Pet Supplies:Cats:Treats:Snacks:Crunchy Treats"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581890051",
+   "name": "Pet Supplies:Cats:Grooming",
+   "nodePath": [
+    "Pet Supplies:Cats:Grooming"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581908051:5848186051",
+   "name": "Pet Supplies:Dogs:Litter & Housetraining:Nappies & Potty Training Pads",
+   "nodePath": [
+    "Pet Supplies:Dogs:Litter & Housetraining:Nappies & Potty Training Pads"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581902051:5581971051",
+   "name": "Pet Supplies:Dogs:Feeding & Watering Supplies:Bowls & Dishes",
+   "nodePath": [
+    "Pet Supplies:Dogs:Feeding & Watering Supplies:Bowls & Dishes"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581904051:5848139051",
+   "name": "Pet Supplies:Dogs:Food:Wet",
+   "nodePath": [
+    "Pet Supplies:Dogs:Food:Wet"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "5514967051:5581858051:5581877051",
+   "name": "Pet Supplies:Birds:Food",
+   "nodePath": [
+    "Pet Supplies:Birds:Food"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581905051:5848149051",
+   "name": "Pet Supplies:Dogs:Grooming:Electric Clippers & Blades",
+   "nodePath": [
+    "Pet Supplies:Dogs:Grooming:Electric Clippers & Blades"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "5514967051:5581857051:6983811051:5581871051",
+   "name": "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories:Cleaners",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories:Cleaners"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "5514967051:5581857051:5581872051",
+   "name": "Pet Supplies:Fish & Aquatic Pets:Food & Treats",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets:Food & Treats"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "5514967051:5581857051:5581872051:5848008051",
+   "name": "Pet Supplies:Fish & Aquatic Pets:Food & Treats:Aquarium Fish",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets:Food & Treats:Aquarium Fish"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581897051",
+   "name": "Pet Supplies:Dogs:Clothing & Accessories",
+   "nodePath": [
+    "Pet Supplies:Dogs:Clothing & Accessories"
+   ],
+   "productCount": 32
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581905051:5848145051",
+   "name": "Pet Supplies:Dogs:Grooming:Claw Care",
+   "nodePath": [
+    "Pet Supplies:Dogs:Grooming:Claw Care"
+   ],
+   "productCount": 32
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581905051:5581978051",
+   "name": "Pet Supplies:Dogs:Grooming:Shampoos & Conditioners",
+   "nodePath": [
+    "Pet Supplies:Dogs:Grooming:Shampoos & Conditioners"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581889051:5848045051:6983853051",
+   "name": "Pet Supplies:Cats:Food:Wet:Pouches",
+   "nodePath": [
+    "Pet Supplies:Cats:Food:Wet:Pouches"
+   ],
+   "productCount": 29
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581904051:5848139051:6983862051",
+   "name": "Pet Supplies:Dogs:Food:Wet:Canned",
+   "nodePath": [
+    "Pet Supplies:Dogs:Food:Wet:Canned"
+   ],
+   "productCount": 29
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581910051:5581988051",
+   "name": "Pet Supplies:Dogs:Toys:Squeak Toys",
+   "nodePath": [
+    "Pet Supplies:Dogs:Toys:Squeak Toys"
+   ],
+   "productCount": 29
+  }
+ ]
+}

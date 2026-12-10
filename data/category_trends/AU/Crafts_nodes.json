@@ -1,0 +1,497 @@
+{
+ "site": "AU",
+ "category": "Crafts",
+ "query": "arts crafts",
+ "fetched_at": "2026-12-09T11:31:32",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "4851975051:7206924051",
+  "name": "Home:Arts & Crafts",
+  "nodePath": [
+   "Home:Arts & Crafts"
+  ],
+  "productCount": 2344
+ },
+ "nodes": [
+  {
+   "categoryId": "4851975051:7206924051",
+   "name": "Home:Arts & Crafts",
+   "nodePath": [
+    "Home:Arts & Crafts"
+   ],
+   "productCount": 2344
+  },
+  {
+   "categoryId": "4852617051:5030677051",
+   "name": "Toys & Games:Arts & Crafts",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts"
+   ],
+   "productCount": 652
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric"
+   ],
+   "productCount": 466
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051",
+   "name": "Home:Arts & Crafts:Party Supplies",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies"
+   ],
+   "productCount": 397
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269323051",
+   "name": "Home:Arts & Crafts:Drawing",
+   "nodePath": [
+    "Home:Arts & Crafts:Drawing"
+   ],
+   "productCount": 325
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7206953051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Notions",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Notions"
+   ],
+   "productCount": 271
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269323051:5269333051",
+   "name": "Home:Arts & Crafts:Drawing:Drawing Media",
+   "nodePath": [
+    "Home:Arts & Crafts:Drawing:Drawing Media"
+   ],
+   "productCount": 244
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030704051",
+   "name": "Toys & Games:Arts & Crafts:Craft Kits",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Craft Kits"
+   ],
+   "productCount": 241
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269273051",
+   "name": "Home:Arts & Crafts:Adhesives",
+   "nodePath": [
+    "Home:Arts & Crafts:Adhesives"
+   ],
+   "productCount": 235
+  },
+  {
+   "categoryId": "4851975051:7206924051:10328871051",
+   "name": "Home:Arts & Crafts:Crafting",
+   "nodePath": [
+    "Home:Arts & Crafts:Crafting"
+   ],
+   "productCount": 202
+  },
+  {
+   "categoryId": "4851975051:7206924051:10286173051",
+   "name": "Home:Arts & Crafts:Beading & Jewellery Making",
+   "nodePath": [
+    "Home:Arts & Crafts:Beading & Jewellery Making"
+   ],
+   "productCount": 191
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269372051",
+   "name": "Home:Arts & Crafts:Painting",
+   "nodePath": [
+    "Home:Arts & Crafts:Painting"
+   ],
+   "productCount": 156
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030706051",
+   "name": "Toys & Games:Arts & Crafts:Drawing & Painting Supplies",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Drawing & Painting Supplies"
+   ],
+   "productCount": 154
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269323051:5269333051:5269338051",
+   "name": "Home:Arts & Crafts:Drawing:Drawing Media:Markers",
+   "nodePath": [
+    "Home:Arts & Crafts:Drawing:Drawing Media:Markers"
+   ],
+   "productCount": 153
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030712051",
+   "name": "Toys & Games:Arts & Crafts:Stickers",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Stickers"
+   ],
+   "productCount": 113
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations"
+   ],
+   "productCount": 110
+  },
+  {
+   "categoryId": "4851975051:7206924051:10328871051:10508897051",
+   "name": "Home:Arts & Crafts:Crafting:Paper & Paper Crafts",
+   "nodePath": [
+    "Home:Arts & Crafts:Crafting:Paper & Paper Crafts"
+   ],
+   "productCount": 108
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269432051",
+   "name": "Home:Arts & Crafts:Scrapbooking",
+   "nodePath": [
+    "Home:Arts & Crafts:Scrapbooking"
+   ],
+   "productCount": 108
+  },
+  {
+   "categoryId": "4851975051:7206924051:10328871051:10508897051:10508898051",
+   "name": "Home:Arts & Crafts:Crafting:Paper & Paper Crafts:Paper",
+   "nodePath": [
+    "Home:Arts & Crafts:Crafting:Paper & Paper Crafts:Paper"
+   ],
+   "productCount": 99
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7206953051:7206983051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Notions:Tools",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Notions:Tools"
+   ],
+   "productCount": 99
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7207018051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Trim & Embellishments",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Trim & Embellishments"
+   ],
+   "productCount": 98
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554467051",
+   "name": "Home:Arts & Crafts:Party Supplies:Tableware",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Tableware"
+   ],
+   "productCount": 96
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269273051:5269277051",
+   "name": "Home:Arts & Crafts:Adhesives:Art Glues",
+   "nodePath": [
+    "Home:Arts & Crafts:Adhesives:Art Glues"
+   ],
+   "productCount": 88
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269273051:5269279051",
+   "name": "Home:Arts & Crafts:Adhesives:Arts & Crafts Tape",
+   "nodePath": [
+    "Home:Arts & Crafts:Adhesives:Arts & Crafts Tape"
+   ],
+   "productCount": 84
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030702051",
+   "name": "Toys & Games:Arts & Crafts:Clay & Dough",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Clay & Dough"
+   ],
+   "productCount": 82
+  },
+  {
+   "categoryId": "4851975051:7206924051:10435224051",
+   "name": "Home:Arts & Crafts:Cutting Tools",
+   "nodePath": [
+    "Home:Arts & Crafts:Cutting Tools"
+   ],
+   "productCount": 75
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030706051:5031010051",
+   "name": "Toys & Games:Arts & Crafts:Drawing & Painting Supplies:Colouring Pens & Markers",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Drawing & Painting Supplies:Colouring Pens & Markers"
+   ],
+   "productCount": 69
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554467051:14899641051",
+   "name": "Home:Arts & Crafts:Party Supplies:Tableware:Cups",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Tableware:Cups"
+   ],
+   "productCount": 67
+  },
+  {
+   "categoryId": "4851975051:7206924051:10286173051:14899568051",
+   "name": "Home:Arts & Crafts:Beading & Jewellery Making:Beads & Bead Assortments",
+   "nodePath": [
+    "Home:Arts & Crafts:Beading & Jewellery Making:Beads & Bead Assortments"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4851975051:7206924051:10328871051:10508897051:10508898051:5269342051",
+   "name": "Home:Arts & Crafts:Crafting:Paper & Paper Crafts:Paper:Drawing Pads & Books",
+   "nodePath": [
+    "Home:Arts & Crafts:Crafting:Paper & Paper Crafts:Paper:Drawing Pads & Books"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269372051:5269403051",
+   "name": "Home:Arts & Crafts:Painting:Paints",
+   "nodePath": [
+    "Home:Arts & Crafts:Painting:Paints"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206928051",
+   "name": "Home:Arts & Crafts:Knitting & Crochet",
+   "nodePath": [
+    "Home:Arts & Crafts:Knitting & Crochet"
+   ],
+   "productCount": 61
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554463051",
+   "name": "Home:Arts & Crafts:Party Supplies:Party Games & Activities",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Party Games & Activities"
+   ],
+   "productCount": 61
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030704051:5030994051",
+   "name": "Toys & Games:Arts & Crafts:Craft Kits:Jewellery",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Craft Kits:Jewellery"
+   ],
+   "productCount": 61
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269323051:5269325051",
+   "name": "Home:Arts & Crafts:Drawing:Art Paper",
+   "nodePath": [
+    "Home:Arts & Crafts:Drawing:Art Paper"
+   ],
+   "productCount": 60
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7206953051:7206957051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Notions:Fasteners",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Notions:Fasteners"
+   ],
+   "productCount": 60
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7207018051:7207028051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Trim & Embellishments:Ribbons",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Trim & Embellishments:Ribbons"
+   ],
+   "productCount": 56
+  },
+  {
+   "categoryId": "4851975051:7206924051:10286173051:10286176051",
+   "name": "Home:Arts & Crafts:Beading & Jewellery Making:Resin Jewellery Making",
+   "nodePath": [
+    "Home:Arts & Crafts:Beading & Jewellery Making:Resin Jewellery Making"
+   ],
+   "productCount": 52
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269372051:5269385051",
+   "name": "Home:Arts & Crafts:Painting:Paintbrushes",
+   "nodePath": [
+    "Home:Arts & Crafts:Painting:Paintbrushes"
+   ],
+   "productCount": 49
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269432051:5269452051",
+   "name": "Home:Arts & Crafts:Scrapbooking:Stickers",
+   "nodePath": [
+    "Home:Arts & Crafts:Scrapbooking:Stickers"
+   ],
+   "productCount": 49
+  },
+  {
+   "categoryId": "4851975051:7206924051:10435224051:5269321051",
+   "name": "Home:Arts & Crafts:Cutting Tools:Craft Scissors",
+   "nodePath": [
+    "Home:Arts & Crafts:Cutting Tools:Craft Scissors"
+   ],
+   "productCount": 48
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269372051:5269385051:5269397051",
+   "name": "Home:Arts & Crafts:Painting:Paintbrushes:Paintbrush Sets",
+   "nodePath": [
+    "Home:Arts & Crafts:Painting:Paintbrushes:Paintbrush Sets"
+   ],
+   "productCount": 47
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206925051",
+   "name": "Home:Arts & Crafts:Furniture, Storage & Transport",
+   "nodePath": [
+    "Home:Arts & Crafts:Furniture, Storage & Transport"
+   ],
+   "productCount": 45
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030704051:5030996051",
+   "name": "Toys & Games:Arts & Crafts:Craft Kits:Painting",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Craft Kits:Painting"
+   ],
+   "productCount": 44
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206928051:7206929051",
+   "name": "Home:Arts & Crafts:Knitting & Crochet:Crochet",
+   "nodePath": [
+    "Home:Arts & Crafts:Knitting & Crochet:Crochet"
+   ],
+   "productCount": 43
+  },
+  {
+   "categoryId": "4851975051:7206924051:10328871051:10328872051",
+   "name": "Home:Arts & Crafts:Crafting:Mosaic Making",
+   "nodePath": [
+    "Home:Arts & Crafts:Crafting:Mosaic Making"
+   ],
+   "productCount": 41
+  },
+  {
+   "categoryId": "4851975051:7206924051:10328871051:10328872051:10331502051",
+   "name": "Home:Arts & Crafts:Crafting:Mosaic Making:Diamond Painting Kits & Accessories",
+   "nodePath": [
+    "Home:Arts & Crafts:Crafting:Mosaic Making:Diamond Painting Kits & Accessories"
+   ],
+   "productCount": 39
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7206953051:7206983051:7206990051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Notions:Tools:Sewing Tool Sets & Kits",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Notions:Tools:Sewing Tool Sets & Kits"
+   ],
+   "productCount": 39
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269323051:5269333051:5269340051",
+   "name": "Home:Arts & Crafts:Drawing:Drawing Media:Pencils",
+   "nodePath": [
+    "Home:Arts & Crafts:Drawing:Drawing Media:Pencils"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7206953051:7206976051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Notions:Pins & Pincushions",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Notions:Pins & Pincushions"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7206953051:7206976051:7206978051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Notions:Pins & Pincushions:Pins",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Notions:Pins & Pincushions:Pins"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "4851975051:7206924051:10286173051:14899569051",
+   "name": "Home:Arts & Crafts:Beading & Jewellery Making:Jewellery Making Kits",
+   "nodePath": [
+    "Home:Arts & Crafts:Beading & Jewellery Making:Jewellery Making Kits"
+   ],
+   "productCount": 33
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269432051:5269449051",
+   "name": "Home:Arts & Crafts:Scrapbooking:Scrapbooking Tools",
+   "nodePath": [
+    "Home:Arts & Crafts:Scrapbooking:Scrapbooking Tools"
+   ],
+   "productCount": 32
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269349051",
+   "name": "Home:Arts & Crafts:Fabric Painting & Dyeing",
+   "nodePath": [
+    "Home:Arts & Crafts:Fabric Painting & Dyeing"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10342956051",
+   "name": "Home:Arts & Crafts:Party Supplies:Favours",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Favours"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206949051:7206952051",
+   "name": "Home:Arts & Crafts:Sewing & Fabric:Fabric",
+   "nodePath": [
+    "Home:Arts & Crafts:Sewing & Fabric:Fabric"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051:10554471051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations:Banners",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations:Banners"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030706051:5031011051",
+   "name": "Toys & Games:Arts & Crafts:Drawing & Painting Supplies:Crayons",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Drawing & Painting Supplies:Crayons"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206925051:5269366051",
+   "name": "Home:Arts & Crafts:Furniture, Storage & Transport:Drawing Boards",
+   "nodePath": [
+    "Home:Arts & Crafts:Furniture, Storage & Transport:Drawing Boards"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "4851975051:7206924051:5269323051:5269333051:5269341051",
+   "name": "Home:Arts & Crafts:Drawing:Drawing Media:Pens",
+   "nodePath": [
+    "Home:Arts & Crafts:Drawing:Drawing Media:Pens"
+   ],
+   "productCount": 26
+  }
+ ]
+}

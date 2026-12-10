@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Crafts",
+ "categoryId": "4851975051:7206924051",
+ "nodeName": "Home:Arts & Crafts",
+ "fetched_at": "2026-12-09T12:18:00",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

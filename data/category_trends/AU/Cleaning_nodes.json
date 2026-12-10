@@ -1,0 +1,494 @@
+{
+ "site": "AU",
+ "category": "Cleaning",
+ "query": "cleaning supplies",
+ "fetched_at": "2026-12-09T11:30:58",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "4851917051:5379065051",
+  "name": "Health, Household & Personal Care:Household & Cleaning"
+ },
+ "nodes": [
+  {
+   "categoryId": "5514967051",
+   "name": "Pet Supplies",
+   "nodePath": [
+    "Pet Supplies"
+   ],
+   "productCount": 2652
+  },
+  {
+   "categoryId": "5514967051:5581860051",
+   "name": "Pet Supplies:Dogs",
+   "nodePath": [
+    "Pet Supplies:Dogs"
+   ],
+   "productCount": 1470
+  },
+  {
+   "categoryId": "4851975051:7341396051",
+   "name": "Home:Household Cleaning Tools & Vacuums",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums"
+   ],
+   "productCount": 947
+  },
+  {
+   "categoryId": "4851917051:5379065051",
+   "name": "Health, Household & Personal Care:Household & Cleaning",
+   "nodePath": [
+    "Health, Household & Personal Care:Household & Cleaning"
+   ],
+   "productCount": 829
+  },
+  {
+   "categoryId": "4851975051:5016785051",
+   "name": "Home:Household Supplies",
+   "nodePath": [
+    "Home:Household Supplies"
+   ],
+   "productCount": 790
+  },
+  {
+   "categoryId": "5514967051:5581859051",
+   "name": "Pet Supplies:Cats",
+   "nodePath": [
+    "Pet Supplies:Cats"
+   ],
+   "productCount": 790
+  },
+  {
+   "categoryId": "4851917051:5148204051",
+   "name": "Health, Household & Personal Care:Medical Supplies & Equipment",
+   "nodePath": [
+    "Health, Household & Personal Care:Medical Supplies & Equipment"
+   ],
+   "productCount": 655
+  },
+  {
+   "categoryId": "4852445051:4915580051",
+   "name": "Stationery & Office Products:Office Supplies",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies"
+   ],
+   "productCount": 572
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories"
+   ],
+   "productCount": 497
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051:5017323051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories"
+   ],
+   "productCount": 444
+  },
+  {
+   "categoryId": "4851975051:5016785051:5017306051",
+   "name": "Home:Household Supplies:Household Cleaners",
+   "nodePath": [
+    "Home:Household Supplies:Household Cleaners"
+   ],
+   "productCount": 439
+  },
+  {
+   "categoryId": "4852445051:4915581051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies"
+   ],
+   "productCount": 403
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051",
+   "name": "Home:Arts & Crafts:Party Supplies",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies"
+   ],
+   "productCount": 397
+  },
+  {
+   "categoryId": "4852445051:4915576051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies"
+   ],
+   "productCount": 396
+  },
+  {
+   "categoryId": "4851975051:7341396051:7341402051:5017323051:5017661051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories:Replacement Parts",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Cleaning Tool Parts & Accessories:Vacuum Accessories:Replacement Parts"
+   ],
+   "productCount": 368
+  },
+  {
+   "categoryId": "4851975051:5016785051:5017305051",
+   "name": "Home:Household Supplies:Cleaning Tools",
+   "nodePath": [
+    "Home:Household Supplies:Cleaning Tools"
+   ],
+   "productCount": 333
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials"
+   ],
+   "productCount": 327
+  },
+  {
+   "categoryId": "5547635051:5555312051:5555367051",
+   "name": "Pantry Food & Drinks:Cooking Ingredients:Baking Supplies",
+   "nodePath": [
+    "Pantry Food & Drinks:Cooking Ingredients:Baking Supplies"
+   ],
+   "productCount": 304
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051:4915671051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping"
+   ],
+   "productCount": 293
+  },
+  {
+   "categoryId": "4851917051:5379065051:5379086051",
+   "name": "Health, Household & Personal Care:Household & Cleaning:Laundry",
+   "nodePath": [
+    "Health, Household & Personal Care:Household & Cleaning:Laundry"
+   ],
+   "productCount": 244
+  },
+  {
+   "categoryId": "4851917051:5148204051:5148239051",
+   "name": "Health, Household & Personal Care:Medical Supplies & Equipment:Braces, Splints & Slings",
+   "nodePath": [
+    "Health, Household & Personal Care:Medical Supplies & Equipment:Braces, Splints & Slings"
+   ],
+   "productCount": 232
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581910051",
+   "name": "Pet Supplies:Dogs:Toys",
+   "nodePath": [
+    "Pet Supplies:Dogs:Toys"
+   ],
+   "productCount": 225
+  },
+  {
+   "categoryId": "5514967051:5581857051",
+   "name": "Pet Supplies:Fish & Aquatic Pets",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets"
+   ],
+   "productCount": 224
+  },
+  {
+   "categoryId": "4852617051:5030691051",
+   "name": "Toys & Games:Party Supplies",
+   "nodePath": [
+    "Toys & Games:Party Supplies"
+   ],
+   "productCount": 221
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915647051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Pens & Refills"
+   ],
+   "productCount": 216
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581905051",
+   "name": "Pet Supplies:Dogs:Grooming",
+   "nodePath": [
+    "Pet Supplies:Dogs:Grooming"
+   ],
+   "productCount": 215
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581912051",
+   "name": "Pet Supplies:Dogs:Treats",
+   "nodePath": [
+    "Pet Supplies:Dogs:Treats"
+   ],
+   "productCount": 212
+  },
+  {
+   "categoryId": "5514967051:5581857051:6983811051",
+   "name": "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories",
+   "nodePath": [
+    "Pet Supplies:Fish & Aquatic Pets:Aquarium Accessories"
+   ],
+   "productCount": 187
+  },
+  {
+   "categoryId": "4851975051:5016785051:5017306051:8494122051",
+   "name": "Home:Household Supplies:Household Cleaners:Disinfectant Sprays & Liquids",
+   "nodePath": [
+    "Home:Household Supplies:Household Cleaners:Disinfectant Sprays & Liquids"
+   ],
+   "productCount": 177
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581889051",
+   "name": "Pet Supplies:Cats:Food",
+   "nodePath": [
+    "Pet Supplies:Cats:Food"
+   ],
+   "productCount": 165
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581906051",
+   "name": "Pet Supplies:Dogs:Health Supplies",
+   "nodePath": [
+    "Pet Supplies:Dogs:Health Supplies"
+   ],
+   "productCount": 159
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915633051",
+   "name": "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps"
+   ],
+   "productCount": 156
+  },
+  {
+   "categoryId": "4852617051:5030677051:5030706051",
+   "name": "Toys & Games:Arts & Crafts:Drawing & Painting Supplies",
+   "nodePath": [
+    "Toys & Games:Arts & Crafts:Drawing & Painting Supplies"
+   ],
+   "productCount": 154
+  },
+  {
+   "categoryId": "4851917051:5148204051:5148240051",
+   "name": "Health, Household & Personal Care:Medical Supplies & Equipment:Diagnostics & Health Monitors",
+   "nodePath": [
+    "Health, Household & Personal Care:Medical Supplies & Equipment:Diagnostics & Health Monitors"
+   ],
+   "productCount": 153
+  },
+  {
+   "categoryId": "4851917051:5148205051:5148249051:5148464051",
+   "name": "Health, Household & Personal Care:Medication & Remedies:First Aid:Plasters & Dressing Supplies",
+   "nodePath": [
+    "Health, Household & Personal Care:Medication & Remedies:First Aid:Plasters & Dressing Supplies"
+   ],
+   "productCount": 153
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581912051:5581990051",
+   "name": "Pet Supplies:Dogs:Treats:Cookies, Biscuits & Snacks",
+   "nodePath": [
+    "Pet Supplies:Dogs:Treats:Cookies, Biscuits & Snacks"
+   ],
+   "productCount": 153
+  },
+  {
+   "categoryId": "4851917051:5379065051:5379095051",
+   "name": "Health, Household & Personal Care:Household & Cleaning:Paper, Foils & Wraps",
+   "nodePath": [
+    "Health, Household & Personal Care:Household & Cleaning:Paper, Foils & Wraps"
+   ],
+   "productCount": 151
+  },
+  {
+   "categoryId": "4851917051:5148204051:5148242051",
+   "name": "Health, Household & Personal Care:Medical Supplies & Equipment:Mobility & Daily Living Aids",
+   "nodePath": [
+    "Health, Household & Personal Care:Medical Supplies & Equipment:Mobility & Daily Living Aids"
+   ],
+   "productCount": 150
+  },
+  {
+   "categoryId": "4851975051:7341396051:5017324051",
+   "name": "Home:Household Cleaning Tools & Vacuums:Vacuums",
+   "nodePath": [
+    "Home:Household Cleaning Tools & Vacuums:Vacuums"
+   ],
+   "productCount": 148
+  },
+  {
+   "categoryId": "4851917051:5379065051:5379066051",
+   "name": "Health, Household & Personal Care:Household & Cleaning:Dishwashing Supplies",
+   "nodePath": [
+    "Health, Household & Personal Care:Household & Cleaning:Dishwashing Supplies"
+   ],
+   "productCount": 145
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913465051:4913535051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Chargers & Docking Stations:Chargers & Power Supplies",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Chargers & Docking Stations:Chargers & Power Supplies"
+   ],
+   "productCount": 139
+  },
+  {
+   "categoryId": "4851917051:5379065051:5379109051",
+   "name": "Health, Household & Personal Care:Household & Cleaning:Tissues, Toilet Paper & Sprays",
+   "nodePath": [
+    "Health, Household & Personal Care:Household & Cleaning:Tissues, Toilet Paper & Sprays"
+   ],
+   "productCount": 134
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581908051",
+   "name": "Pet Supplies:Dogs:Litter & Housetraining",
+   "nodePath": [
+    "Pet Supplies:Dogs:Litter & Housetraining"
+   ],
+   "productCount": 126
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581892051",
+   "name": "Pet Supplies:Cats:Litter & Housetraining",
+   "nodePath": [
+    "Pet Supplies:Cats:Litter & Housetraining"
+   ],
+   "productCount": 123
+  },
+  {
+   "categoryId": "4852445051:4915580051:4915633051:4915785051",
+   "name": "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers",
+   "nodePath": [
+    "Stationery & Office Products:Office Supplies:Labels, Index Dividers & Stamps:Labels & Stickers"
+   ],
+   "productCount": 123
+  },
+  {
+   "categoryId": "4851917051:5148205051:5148249051:5148464051:5149022051",
+   "name": "Health, Household & Personal Care:Medication & Remedies:First Aid:Plasters & Dressing Supplies:Plasters",
+   "nodePath": [
+    "Health, Household & Personal Care:Medication & Remedies:First Aid:Plasters & Dressing Supplies:Plasters"
+   ],
+   "productCount": 121
+  },
+  {
+   "categoryId": "4851917051:5148201051:5148218051",
+   "name": "Health, Household & Personal Care:Dental Care:Interdental Cleaning",
+   "nodePath": [
+    "Health, Household & Personal Care:Dental Care:Interdental Cleaning"
+   ],
+   "productCount": 118
+  },
+  {
+   "categoryId": "4852445051:4915576051:4915601051:4915671051:4915857051",
+   "name": "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Bags",
+   "nodePath": [
+    "Stationery & Office Products:Envelopes & Mailing Supplies:Packing Materials:Gift Wrapping:Gift Bags"
+   ],
+   "productCount": 118
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10345353051",
+   "name": "Home:Arts & Crafts:Party Supplies:Decorations",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Decorations"
+   ],
+   "productCount": 110
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581895051",
+   "name": "Pet Supplies:Cats:Toys",
+   "nodePath": [
+    "Pet Supplies:Cats:Toys"
+   ],
+   "productCount": 109
+  },
+  {
+   "categoryId": "4851917051:5379065051:5379066051:5379070051",
+   "name": "Health, Household & Personal Care:Household & Cleaning:Dishwashing Supplies:Dishwasher Detergent",
+   "nodePath": [
+    "Health, Household & Personal Care:Household & Cleaning:Dishwashing Supplies:Dishwasher Detergent"
+   ],
+   "productCount": 108
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581902051",
+   "name": "Pet Supplies:Dogs:Feeding & Watering Supplies",
+   "nodePath": [
+    "Pet Supplies:Dogs:Feeding & Watering Supplies"
+   ],
+   "productCount": 107
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581889051:5848045051",
+   "name": "Pet Supplies:Cats:Food:Wet",
+   "nodePath": [
+    "Pet Supplies:Cats:Food:Wet"
+   ],
+   "productCount": 105
+  },
+  {
+   "categoryId": "5653743051:5707516051",
+   "name": "Garden:Pools, Hot Tubs & Supplies",
+   "nodePath": [
+    "Garden:Pools, Hot Tubs & Supplies"
+   ],
+   "productCount": 99
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581887051",
+   "name": "Pet Supplies:Cats:Feeding & Watering Supplies",
+   "nodePath": [
+    "Pet Supplies:Cats:Feeding & Watering Supplies"
+   ],
+   "productCount": 98
+  },
+  {
+   "categoryId": "4851975051:7206924051:10329280051:10554467051",
+   "name": "Home:Arts & Crafts:Party Supplies:Tableware",
+   "nodePath": [
+    "Home:Arts & Crafts:Party Supplies:Tableware"
+   ],
+   "productCount": 96
+  },
+  {
+   "categoryId": "4852445051:4915581051:4915644051",
+   "name": "Stationery & Office Products:Pens, Pencils & Writing Supplies:Markers & Highlighters",
+   "nodePath": [
+    "Stationery & Office Products:Pens, Pencils & Writing Supplies:Markers & Highlighters"
+   ],
+   "productCount": 95
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030880051",
+   "name": "Toys & Games:Party Supplies:Decorations",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Decorations"
+   ],
+   "productCount": 93
+  },
+  {
+   "categoryId": "4852617051:5030691051:5030884051",
+   "name": "Toys & Games:Party Supplies:Party Favours",
+   "nodePath": [
+    "Toys & Games:Party Supplies:Party Favours"
+   ],
+   "productCount": 92
+  },
+  {
+   "categoryId": "4851917051:5148204051:5148239051:5148375051",
+   "name": "Health, Household & Personal Care:Medical Supplies & Equipment:Braces, Splints & Slings:Leg & Foot Supports",
+   "nodePath": [
+    "Health, Household & Personal Care:Medical Supplies & Equipment:Braces, Splints & Slings:Leg & Foot Supports"
+   ],
+   "productCount": 87
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

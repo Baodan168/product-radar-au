@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""bestseller_snapshot.py — DE 站畅销榜快照 + 趋势 diff（P1，2026-12-05）
+"""bestseller_snapshot.py — AU 站畅销榜快照 + 趋势 diff（P1，2026-12-05）
 
 背景：Amazon 榜单无记忆，Movers & Shakers 是低基数放大器（几十件销量
-就能刷出大涨幅），单日上榜≠真趋势。本脚本每天对已验证的 DE 榜单类目
+就能刷出大涨幅），单日上榜≠真趋势。本脚本每天对已验证的 AU 榜单类目
 抓 Top50 快照，落盘后与昨天 diff：
   - 新上榜 ASIN（今日有、昨日无）
   - 连续上榜 streak ≥2 的 ASIN（连续多日上榜 = 真实趋势的最便宜过滤）
@@ -11,7 +11,10 @@
   data/bestseller_snapshots/{YYYY-MM-DD}.json   全量快照
   data/bestseller_snapshots/trend_digest.json   趋势摘要（供发现 cron 读取）
 
-抓取通道复用 sources/amazon_au.py 的 _curl_fetch（2026-12-05 实测可过）。低频日频，不触发反爬。AU 直连 curl_cffi 常被拦，走 _curl_fetch 完整通道链（curl_cffi→Cloak→Worker）。
+抓取通道（2026-12-10 优化）：预热 curl_cffi 会话（先访问 amazon.com.au 首页
+建 cookie，后续类目页复用同一 Session，冷请求改热会话——DE 同款范式，实测
+成功率 86% vs AU 冷请求 13%）；预热失败或被拦退回 _curl_fetch 完整四级链
+（裸curl→curl_cffi→Cloak→BrowserAct）。
 
 用法: python3 bestseller_snapshot.py
 """
@@ -99,6 +102,40 @@ def compute_streak(asin, snapshots, date, channel="categories"):
     return streak
 
 
+# 预热会话状态（2026-12-10）：首抓前访问 amazon.com.au 首页建 cookie，
+# 后续类目页复用同一 curl_cffi Session——DE 同款范式，热会话被拦率远低于冷请求
+_au_sess_state = {"sess": None, "dead": False}
+
+
+def _fetch_page_au(url):
+    """AU 快照专用抓取：预热 curl_cffi 会话主通道 + _curl_fetch 四级链兜底。
+
+    2026-12-10 优化：原实现每页都是冷请求（直连也常被拦），DE 会话预热
+    实测成功率 86% vs AU 冷请求 13%。预热失败或热会话被拦，退回
+    _curl_fetch 完整链（裸curl→curl_cffi→Cloak→BrowserAct）。
+    """
+    if _au_sess_state["sess"] is None and not _au_sess_state["dead"]:
+        try:
+            from curl_cffi import requests as cffi_req
+            sess = cffi_req.Session(impersonate="chrome")
+            sess.headers.update({"Accept-Language": "en-AU,en;q=0.9",
+                                 "Cookie": "lc-main=en_AU; i18n-prefs=AUD"})
+            sess.get("https://www.amazon.com.au", timeout=20)  # 预热
+            _au_sess_state["sess"] = sess
+            print("  🔥 AU 会话已预热", file=sys.stderr)
+        except Exception as e:
+            _au_sess_state["dead"] = True
+            print(f"  🔥 AU 会话预热失败，退回冷请求: {str(e)[:60]}", file=sys.stderr)
+    if _au_sess_state["sess"]:
+        try:
+            r = _au_sess_state["sess"].get(url, timeout=20)
+            if r.status_code == 200 and len(r.text) > 5000:
+                return r.text
+        except Exception:
+            pass
+    return _curl_fetch(url)  # 原四级链兜底
+
+
 def main():
     today = datetime.now()
     today_str = today.strftime("%Y-%m-%d")
@@ -128,21 +165,21 @@ def main():
                 break
             cat = key.split("|")[0]
             items = []
-            # 每个类目最多 2 次尝试，尝试间隔 20-30s 随机，类目间 25-45s 随机
-            for attempt in range(2):
-                html = _curl_fetch(url)
+            # 每个类目最多 3 次尝试（2026-12-10 对齐 DE），尝试间隔 20-30s 随机，类目间 25-45s 随机
+            for attempt in range(3):
+                html = _fetch_page_au(url)
                 if html:
                     items = parse_bestsellers(html)
                     if items:
                         break
-                if attempt < 1:
+                if attempt < 2:
                     time.sleep(random.uniform(20, 30))
             snapshot[snap_key][cat] = [{"rank": r, "asin": a, "title": t, "image_url": i} for r, a, t, i in items]
             _done += 1
             if items:
                 print(f"  ✅ [{label}] {cat}: {len(items)} 个 ASIN")
             else:
-                print(f"  ⚠️ [{label}] {cat}: 2 次尝试均失败（反爬/网络），次日重试")
+                print(f"  ⚠️ [{label}] {cat}: 3 次尝试均失败（反爬/网络），次日重试")
             time.sleep(random.uniform(25, 45))
 
     fn = SNAP_DIR / f"{today_str}.json"

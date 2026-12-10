@@ -1,0 +1,1038 @@
+{
+ "site": "AU",
+ "updated_at": "2026-12-09T13:02:36",
+ "results": {
+  "snack tray": {
+   "keyword": "snack tray",
+   "festival": "初春+橄榄球决赛月",
+   "date": "2027-09-01",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    },
+    {
+     "month": 202611,
+     "sv": 365
+    }
+   ],
+   "ramp_start": 202611,
+   "lead_days": null
+  },
+  "tool belt": {
+   "keyword": "tool belt",
+   "festival": "父亲节(澳洲)",
+   "date": "2026-09-06",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 2591
+    },
+    {
+     "month": 202512,
+     "sv": 2368
+    },
+    {
+     "month": 202601,
+     "sv": 2234
+    },
+    {
+     "month": 202602,
+     "sv": 3242
+    },
+    {
+     "month": 202603,
+     "sv": 3841
+    },
+    {
+     "month": 202604,
+     "sv": 3482
+    },
+    {
+     "month": 202605,
+     "sv": 3273
+    },
+    {
+     "month": 202606,
+     "sv": 3232
+    },
+    {
+     "month": 202607,
+     "sv": 3020
+    },
+    {
+     "month": 202608,
+     "sv": 3356
+    },
+    {
+     "month": 202609,
+     "sv": 3262
+    },
+    {
+     "month": 202610,
+     "sv": 2840
+    },
+    {
+     "month": 202611,
+     "sv": 2867
+    }
+   ],
+   "ramp_start": 202602,
+   "lead_days": 210
+  },
+  "kids explorer kit": {
+   "keyword": "kids explorer kit",
+   "festival": "春假(9月中-10月初)",
+   "date": "2027-09-19",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 600
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": 202512,
+   "lead_days": null
+  },
+  "game day party supplies": {
+   "keyword": "footy party plates",
+   "festival": "AFL总决赛日",
+   "date": "2027-09-25",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "dry bag": {
+   "keyword": "dry bag",
+   "festival": "劳动节长周末(NSW)",
+   "date": "2027-10-04",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 3428
+    },
+    {
+     "month": 202512,
+     "sv": 3259
+    },
+    {
+     "month": 202601,
+     "sv": 3928
+    },
+    {
+     "month": 202602,
+     "sv": 4107
+    },
+    {
+     "month": 202603,
+     "sv": 4833
+    },
+    {
+     "month": 202604,
+     "sv": 4006
+    },
+    {
+     "month": 202605,
+     "sv": 4191
+    },
+    {
+     "month": 202606,
+     "sv": 3458
+    },
+    {
+     "month": 202607,
+     "sv": 3193
+    },
+    {
+     "month": 202608,
+     "sv": 3486
+    },
+    {
+     "month": 202609,
+     "sv": 3459
+    },
+    {
+     "month": 202610,
+     "sv": 3537
+    },
+    {
+     "month": 202611,
+     "sv": 4045
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "garden bunting": {
+   "keyword": "party banner outdoor",
+   "festival": "春季赛马嘉年华预热",
+   "date": "2027-10-23",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "beach toy bag": {
+   "keyword": "beach toy bag",
+   "festival": "初夏准备(10月末)",
+   "date": "2027-10-28",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "trick or treat bag": {
+   "keyword": "halloween tote",
+   "festival": "万圣节(增长中)",
+   "date": "2027-10-31",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "race day party supplies": {
+   "keyword": "melbourne cup party decor",
+   "festival": "墨尔本杯赛马日",
+   "date": "2027-11-02",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "beach christmas ornaments": {
+   "keyword": "australian christmas decor",
+   "festival": "圣诞购物峰值启动(夏日圣诞)",
+   "date": "2027-11-15",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "storage bags clothes": {
+   "keyword": "vacuum storage bags small",
+   "festival": "黑五网一",
+   "date": "2027-11-26",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 339
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "cricket cheer sticks": {
+   "keyword": "inflatable bang bang sticks",
+   "festival": "BBL板球赛季(12月开幕-1月底决赛)",
+   "date": "2026-12-12",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "giant bubble wands": {
+   "keyword": "bubble wand set kids",
+   "festival": "暑期亲子季(12月中-1月底)",
+   "date": "2026-12-14",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "beach blanket sandproof": {
+   "keyword": "oversized beach mat",
+   "festival": "圣诞节(盛夏版)",
+   "date": "2026-12-25",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "packing cubes travel": {
+   "keyword": "luggage organiser set",
+   "festival": "节礼日大促",
+   "date": "2026-12-26",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "hanging toiletry bag": {
+   "keyword": "hanging toiletry bag",
+   "festival": "新年跨年旅行季",
+   "date": "2026-12-28",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 3512
+    },
+    {
+     "month": 202512,
+     "sv": 4105
+    },
+    {
+     "month": 202601,
+     "sv": 4289
+    },
+    {
+     "month": 202602,
+     "sv": 4011
+    },
+    {
+     "month": 202603,
+     "sv": 4099
+    },
+    {
+     "month": 202604,
+     "sv": 4421
+    },
+    {
+     "month": 202605,
+     "sv": 4546
+    },
+    {
+     "month": 202606,
+     "sv": 4801
+    },
+    {
+     "month": 202607,
+     "sv": 4141
+    },
+    {
+     "month": 202608,
+     "sv": 4533
+    },
+    {
+     "month": 202609,
+     "sv": 4462
+    },
+    {
+     "month": 202610,
+     "sv": 4314
+    },
+    {
+     "month": 202611,
+     "sv": 4442
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "waterproof phone pouch beach": {
+   "keyword": "dry phone case swim",
+   "festival": "盛夏海滩季峰值",
+   "date": "2027-01-10",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "australia day party supplies": {
+   "keyword": "aussie flag party decor",
+   "festival": "澳大利亚国庆日",
+   "date": "2027-01-26",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "kids lunch bag insulated": {
+   "keyword": "kids lunch bag insulated",
+   "festival": "返校季Term1(⭐最大文具节点)",
+   "date": "2027-01-27",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 501
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": 202601,
+   "lead_days": null
+  },
+  "chinese new year lanterns": {
+   "keyword": "lunar new year decor",
+   "festival": "农历新年(澳洲大城市大节点)",
+   "date": "2027-02-06",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "couple picture frame": {
+   "keyword": "photo frame valentines gift",
+   "festival": "情人节",
+   "date": "2027-02-14",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "folding stool lightweight": {
+   "keyword": "portable camping stool",
+   "festival": "夏末户外延续",
+   "date": "2027-02-20",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "vacuum storage bags": {
+   "keyword": "vacuum storage bags",
+   "festival": "入秋整理季",
+   "date": "2027-03-01",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 14002
+    },
+    {
+     "month": 202512,
+     "sv": 13390
+    },
+    {
+     "month": 202601,
+     "sv": 22101
+    },
+    {
+     "month": 202602,
+     "sv": 15675
+    },
+    {
+     "month": 202603,
+     "sv": 13889
+    },
+    {
+     "month": 202604,
+     "sv": 14725
+    },
+    {
+     "month": 202605,
+     "sv": 15501
+    },
+    {
+     "month": 202606,
+     "sv": 15570
+    },
+    {
+     "month": 202607,
+     "sv": 13739
+    },
+    {
+     "month": 202608,
+     "sv": 16745
+    },
+    {
+     "month": 202609,
+     "sv": 22652
+    },
+    {
+     "month": 202610,
+     "sv": 22595
+    },
+    {
+     "month": 202611,
+     "sv": 19233
+    }
+   ],
+   "ramp_start": 202601,
+   "lead_days": 60
+  },
+  "collapsible laundry basket": {
+   "keyword": "collapsible laundry basket",
+   "festival": "Click Frenzy 3月场(PayPal Frenzy)",
+   "date": "2027-03-02",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 2585
+    },
+    {
+     "month": 202512,
+     "sv": 2587
+    },
+    {
+     "month": 202601,
+     "sv": 3958
+    },
+    {
+     "month": 202602,
+     "sv": 3737
+    },
+    {
+     "month": 202603,
+     "sv": 3795
+    },
+    {
+     "month": 202604,
+     "sv": 3614
+    },
+    {
+     "month": 202605,
+     "sv": 3462
+    },
+    {
+     "month": 202606,
+     "sv": 3236
+    },
+    {
+     "month": 202607,
+     "sv": 3502
+    },
+    {
+     "month": 202608,
+     "sv": 3642
+    },
+    {
+     "month": 202609,
+     "sv": 3842
+    },
+    {
+     "month": 202610,
+     "sv": 3524
+    },
+    {
+     "month": 202611,
+     "sv": 2958
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "rainbow bunting banner": {
+   "keyword": "mardi gras decorations",
+   "festival": "悉尼狂欢节Mardi Gras",
+   "date": "2027-03-06",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "womens day gift card set": {
+   "keyword": "greeting cards boxed",
+   "festival": "蒙巴节/维州劳动节+妇女节",
+   "date": "2027-03-08",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "st patricks day bunting": {
+   "keyword": "shamrock garland",
+   "festival": "圣帕特里克节",
+   "date": "2027-03-17",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "desk organiser foldable": {
+   "keyword": "storage box office",
+   "festival": "Afterpay Day(3月场)",
+   "date": "2027-03-19",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "inflatable party headband": {
+   "keyword": "animal ear headband party",
+   "festival": "悉尼皇家复活节展",
+   "date": "2027-03-19",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "easter baskets for kids": {
+   "keyword": "easter baskets for kids",
+   "festival": "复活节(秋假重叠)",
+   "date": "2027-03-28",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 0
+    },
+    {
+     "month": 202512,
+     "sv": 0
+    },
+    {
+     "month": 202601,
+     "sv": 0
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 2439
+    },
+    {
+     "month": 202604,
+     "sv": 881
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 0
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 0
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    }
+   ],
+   "ramp_start": 202603,
+   "lead_days": null
+  },
+  "sleeping bag liner": {
+   "keyword": "sleeping bag liner",
+   "festival": "秋季学期露营季",
+   "date": "2027-04-20",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 1924
+    },
+    {
+     "month": 202512,
+     "sv": 1134
+    },
+    {
+     "month": 202601,
+     "sv": 1435
+    },
+    {
+     "month": 202602,
+     "sv": 1845
+    },
+    {
+     "month": 202603,
+     "sv": 2129
+    },
+    {
+     "month": 202604,
+     "sv": 2439
+    },
+    {
+     "month": 202605,
+     "sv": 2792
+    },
+    {
+     "month": 202606,
+     "sv": 2834
+    },
+    {
+     "month": 202607,
+     "sv": 2173
+    },
+    {
+     "month": 202608,
+     "sv": 2446
+    },
+    {
+     "month": 202609,
+     "sv": 2225
+    },
+    {
+     "month": 202610,
+     "sv": 1724
+    },
+    {
+     "month": 202611,
+     "sv": 1509
+    }
+   ],
+   "ramp_start": 202602,
+   "lead_days": 60
+  },
+  "anzac biscuit cutter": {
+   "keyword": "baking set gifts",
+   "festival": "澳新军团日",
+   "date": "2027-04-25",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "jewellery box travel": {
+   "keyword": "jewellery box travel",
+   "festival": "母亲节(澳洲5月)",
+   "date": "2027-05-09",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 395
+    },
+    {
+     "month": 202512,
+     "sv": 674
+    },
+    {
+     "month": 202601,
+     "sv": 618
+    },
+    {
+     "month": 202602,
+     "sv": 0
+    },
+    {
+     "month": 202603,
+     "sv": 0
+    },
+    {
+     "month": 202604,
+     "sv": 0
+    },
+    {
+     "month": 202605,
+     "sv": 0
+    },
+    {
+     "month": 202606,
+     "sv": 491
+    },
+    {
+     "month": 202607,
+     "sv": 0
+    },
+    {
+     "month": 202608,
+     "sv": 486
+    },
+    {
+     "month": 202609,
+     "sv": 0
+    },
+    {
+     "month": 202610,
+     "sv": 0
+    },
+    {
+     "month": 202611,
+     "sv": 376
+    }
+   ],
+   "ramp_start": 202512,
+   "lead_days": 150
+  },
+  "cable organiser desk clip": {
+   "keyword": "cord management",
+   "festival": "Click Frenzy Mayhem(5月)",
+   "date": "2027-05-14",
+   "months": [
+    {
+     "month": 202511,
+     "sv": 1521
+    },
+    {
+     "month": 202512,
+     "sv": 1121
+    },
+    {
+     "month": 202601,
+     "sv": 1215
+    },
+    {
+     "month": 202602,
+     "sv": 539
+    },
+    {
+     "month": 202603,
+     "sv": 760
+    },
+    {
+     "month": 202604,
+     "sv": 1188
+    },
+    {
+     "month": 202605,
+     "sv": 959
+    },
+    {
+     "month": 202606,
+     "sv": 729
+    },
+    {
+     "month": 202607,
+     "sv": 712
+    },
+    {
+     "month": 202608,
+     "sv": 815
+    },
+    {
+     "month": 202609,
+     "sv": 867
+    },
+    {
+     "month": 202610,
+     "sv": 808
+    },
+    {
+     "month": 202611,
+     "sv": 353
+    }
+   ],
+   "ramp_start": null,
+   "lead_days": null
+  },
+  "tackle box organiser": {
+   "keyword": "lure storage case",
+   "festival": "秋钓季开启",
+   "date": "2027-05-15",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "hot water bottle cover knit": {
+   "keyword": "hot water bag 2 litre",
+   "festival": "入冬准备(南半球6月冬)",
+   "date": "2027-06-01",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "card games family": {
+   "keyword": "travel board games compact",
+   "festival": "英王诞辰日长周末",
+   "date": "2027-06-14",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "jigsaw puzzles adults 500 pieces": {
+   "keyword": "family puzzle australian scenery",
+   "festival": "寒假室内季",
+   "date": "2027-06-26",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "desk file organiser": {
+   "keyword": "office paper tray stackable",
+   "festival": "财年末EOFY(⭐澳独有)",
+   "date": "2027-06-30",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "package opener knife": {
+   "keyword": "box cutter safe mail",
+   "festival": "Prime Day AU",
+   "date": "2027-07-08",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "christmas tablecloth waterproof": {
+   "keyword": "xmas table cover",
+   "festival": "七月圣诞(反季营销)",
+   "date": "2027-07-25",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "ice packs lunch boxes reusable": {
+   "keyword": "slim ice pack kids",
+   "festival": "返校季Term3",
+   "date": "2027-07-26",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "seedling trays biodegradable": {
+   "keyword": "seed starter kit peat pots",
+   "festival": "冬末修园+早春播种",
+   "date": "2027-08-15",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "fridge side organizer": {
+   "keyword": "magnetic fridge storage",
+   "festival": "Afterpay Day(8月场)",
+   "date": "2027-08-20",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "multi tool pliers compact": {
+   "keyword": "gifts for dad tools",
+   "festival": "父亲节(澳洲9月)",
+   "date": "2027-09-05",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "stackable storage boxes": {
+   "keyword": "stackable bins organising",
+   "festival": "Prime Big Deal Days(10月场)",
+   "date": "2027-09-29",
+   "error": "no_data（词库未收录或无趋势）"
+  },
+  "diwali lanterns": {
+   "keyword": "paper lantern decor",
+   "festival": "排灯节Diwali",
+   "date": "2027-10-29",
+   "error": "no_data（词库未收录或无趋势）"
+  }
+ }
+}

@@ -1,0 +1,497 @@
+{
+ "site": "AU",
+ "category": "Tech",
+ "query": "computers",
+ "fetched_at": "2026-12-09T11:32:28",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "4851683051:4913305051",
+  "name": "Computers:Accessories",
+  "nodePath": [
+   "Computers:Accessories"
+  ],
+  "productCount": 2111
+ },
+ "nodes": [
+  {
+   "categoryId": "4851683051",
+   "name": "Computers",
+   "nodePath": [
+    "Computers"
+   ],
+   "productCount": 3009
+  },
+  {
+   "categoryId": "4851683051:4913305051",
+   "name": "Computers:Accessories",
+   "nodePath": [
+    "Computers:Accessories"
+   ],
+   "productCount": 2111
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051",
+   "name": "Computers:Accessories:Cables & Accessories",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories"
+   ],
+   "productCount": 645
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051:4913324051",
+   "name": "Computers:Accessories:Cables & Accessories:Cables",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories:Cables"
+   ],
+   "productCount": 584
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051:4913324051:4913440051",
+   "name": "Computers:Accessories:Cables & Accessories:Cables:USB Cables",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories:Cables:USB Cables"
+   ],
+   "productCount": 438
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051",
+   "name": "Computers:Accessories:Portable Computer Accessories",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories"
+   ],
+   "productCount": 383
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913334051",
+   "name": "Computers:Accessories:Tablet Accessories",
+   "nodePath": [
+    "Computers:Accessories:Tablet Accessories"
+   ],
+   "productCount": 294
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913326051",
+   "name": "Computers:Accessories:Keyboards, Mice & Input Devices",
+   "nodePath": [
+    "Computers:Accessories:Keyboards, Mice & Input Devices"
+   ],
+   "productCount": 290
+  },
+  {
+   "categoryId": "4851683051:4913314051",
+   "name": "Computers:Printers, Ink & Accessories",
+   "nodePath": [
+    "Computers:Printers, Ink & Accessories"
+   ],
+   "productCount": 290
+  },
+  {
+   "categoryId": "4851683051:4913307051",
+   "name": "Computers:Data Storage",
+   "nodePath": [
+    "Computers:Data Storage"
+   ],
+   "productCount": 201
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913465051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Chargers & Docking Stations",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Chargers & Docking Stations"
+   ],
+   "productCount": 190
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913334051:4913475051",
+   "name": "Computers:Accessories:Tablet Accessories:Bags, Cases & Sleeves",
+   "nodePath": [
+    "Computers:Accessories:Tablet Accessories:Bags, Cases & Sleeves"
+   ],
+   "productCount": 181
+  },
+  {
+   "categoryId": "4851683051:4913314051:4913385051",
+   "name": "Computers:Printers, Ink & Accessories:Printer Accessories",
+   "nodePath": [
+    "Computers:Printers, Ink & Accessories:Printer Accessories"
+   ],
+   "productCount": 181
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913334051:4913475051:4913539051",
+   "name": "Computers:Accessories:Tablet Accessories:Bags, Cases & Sleeves:Cases",
+   "nodePath": [
+    "Computers:Accessories:Tablet Accessories:Bags, Cases & Sleeves:Cases"
+   ],
+   "productCount": 157
+  },
+  {
+   "categoryId": "4851683051:4913313051",
+   "name": "Computers:Networking Devices",
+   "nodePath": [
+    "Computers:Networking Devices"
+   ],
+   "productCount": 157
+  },
+  {
+   "categoryId": "4851683051:4913314051:4913385051:4913516051",
+   "name": "Computers:Printers, Ink & Accessories:Printer Accessories:Printer Ink, Toner & Ribbons",
+   "nodePath": [
+    "Computers:Printers, Ink & Accessories:Printer Accessories:Printer Ink, Toner & Ribbons"
+   ],
+   "productCount": 157
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913465051:4913535051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Chargers & Docking Stations:Chargers & Power Supplies",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Chargers & Docking Stations:Chargers & Power Supplies"
+   ],
+   "productCount": 139
+  },
+  {
+   "categoryId": "4851683051:4913306051",
+   "name": "Computers:Components",
+   "nodePath": [
+    "Computers:Components"
+   ],
+   "productCount": 117
+  },
+  {
+   "categoryId": "4851683051:4913314051:4913385051:4913516051:12722689051",
+   "name": "Computers:Printers, Ink & Accessories:Printer Accessories:Printer Ink, Toner & Ribbons:Inkjet Ink Cartridges",
+   "nodePath": [
+    "Computers:Printers, Ink & Accessories:Printer Accessories:Printer Ink, Toner & Ribbons:Inkjet Ink Cartridges"
+   ],
+   "productCount": 112
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913326051:4913452051",
+   "name": "Computers:Accessories:Keyboards, Mice & Input Devices:Mice",
+   "nodePath": [
+    "Computers:Accessories:Keyboards, Mice & Input Devices:Mice"
+   ],
+   "productCount": 101
+  },
+  {
+   "categoryId": "4851683051:4913307051:4913352051",
+   "name": "Computers:Data Storage:External Data Storage",
+   "nodePath": [
+    "Computers:Data Storage:External Data Storage"
+   ],
+   "productCount": 100
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913321051",
+   "name": "Computers:Accessories:Adapters",
+   "nodePath": [
+    "Computers:Accessories:Adapters"
+   ],
+   "productCount": 91
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913322051",
+   "name": "Computers:Accessories:Audio & Video Accessories",
+   "nodePath": [
+    "Computers:Accessories:Audio & Video Accessories"
+   ],
+   "productCount": 82
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051:4913324051:4913430051",
+   "name": "Computers:Accessories:Cables & Accessories:Cables:Lightning Cables",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories:Cables:Lightning Cables"
+   ],
+   "productCount": 82
+  },
+  {
+   "categoryId": "4851683051:4913305051:7058127051",
+   "name": "Computers:Accessories:USB Hubs",
+   "nodePath": [
+    "Computers:Accessories:USB Hubs"
+   ],
+   "productCount": 78
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913463051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Bags & Cases",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Bags & Cases"
+   ],
+   "productCount": 77
+  },
+  {
+   "categoryId": "4851683051:4913314051:4913386051",
+   "name": "Computers:Printers, Ink & Accessories:Printers",
+   "nodePath": [
+    "Computers:Printers, Ink & Accessories:Printers"
+   ],
+   "productCount": 74
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913328051",
+   "name": "Computers:Accessories:Memory Card Accessories",
+   "nodePath": [
+    "Computers:Accessories:Memory Card Accessories"
+   ],
+   "productCount": 70
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913326051:4913449051",
+   "name": "Computers:Accessories:Keyboards, Mice & Input Devices:Keyboard & Mouse Accessories",
+   "nodePath": [
+    "Computers:Accessories:Keyboards, Mice & Input Devices:Keyboard & Mouse Accessories"
+   ],
+   "productCount": 69
+  },
+  {
+   "categoryId": "4851683051:4913307051:4913352051:4885091051",
+   "name": "Computers:Data Storage:External Data Storage:Memory Cards",
+   "nodePath": [
+    "Computers:Data Storage:External Data Storage:Memory Cards"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913328051:4913458051",
+   "name": "Computers:Accessories:Memory Card Accessories:External Memory Card Readers",
+   "nodePath": [
+    "Computers:Accessories:Memory Card Accessories:External Memory Card Readers"
+   ],
+   "productCount": 64
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913326051:4913451051",
+   "name": "Computers:Accessories:Keyboards, Mice & Input Devices:Keyboards",
+   "nodePath": [
+    "Computers:Accessories:Keyboards, Mice & Input Devices:Keyboards"
+   ],
+   "productCount": 63
+  },
+  {
+   "categoryId": "4851683051:4913312051",
+   "name": "Computers:Monitors",
+   "nodePath": [
+    "Computers:Monitors"
+   ],
+   "productCount": 62
+  },
+  {
+   "categoryId": "4851683051:4913313051:4913383051",
+   "name": "Computers:Networking Devices:Routers",
+   "nodePath": [
+    "Computers:Networking Devices:Routers"
+   ],
+   "productCount": 58
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913329051",
+   "name": "Computers:Accessories:Monitor Accessories",
+   "nodePath": [
+    "Computers:Accessories:Monitor Accessories"
+   ],
+   "productCount": 57
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913334051:4913485051",
+   "name": "Computers:Accessories:Tablet Accessories:Stands",
+   "nodePath": [
+    "Computers:Accessories:Tablet Accessories:Stands"
+   ],
+   "productCount": 57
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913321051:4913406051",
+   "name": "Computers:Accessories:Adapters:USB to USB Adapters",
+   "nodePath": [
+    "Computers:Accessories:Adapters:USB to USB Adapters"
+   ],
+   "productCount": 56
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913326051:4913449051:4913527051",
+   "name": "Computers:Accessories:Keyboards, Mice & Input Devices:Keyboard & Mouse Accessories:Mouse Pads",
+   "nodePath": [
+    "Computers:Accessories:Keyboards, Mice & Input Devices:Keyboard & Mouse Accessories:Mouse Pads"
+   ],
+   "productCount": 56
+  },
+  {
+   "categoryId": "4851683051:4913307051:4913356051",
+   "name": "Computers:Data Storage:USB Flash Drives",
+   "nodePath": [
+    "Computers:Data Storage:USB Flash Drives"
+   ],
+   "productCount": 54
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051:14632248051",
+   "name": "Computers:Accessories:Cables & Accessories:Cable Organizer Bags",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories:Cable Organizer Bags"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913465051:4913536051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Chargers & Docking Stations:Docking Stations",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Chargers & Docking Stations:Docking Stations"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913334051:4913483051",
+   "name": "Computers:Accessories:Tablet Accessories:Screen Protectors",
+   "nodePath": [
+    "Computers:Accessories:Tablet Accessories:Screen Protectors"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "4851683051:4913307051:4913352051:4885091051:4885227051",
+   "name": "Computers:Data Storage:External Data Storage:Memory Cards:Micro SD",
+   "nodePath": [
+    "Computers:Data Storage:External Data Storage:Memory Cards:Micro SD"
+   ],
+   "productCount": 50
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913326051:4913450051",
+   "name": "Computers:Accessories:Keyboards, Mice & Input Devices:Keyboard & Mouse Sets",
+   "nodePath": [
+    "Computers:Accessories:Keyboards, Mice & Input Devices:Keyboard & Mouse Sets"
+   ],
+   "productCount": 47
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913473051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Skin Stickers",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Skin Stickers"
+   ],
+   "productCount": 46
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913473051:10353319051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Skin Stickers:Decals",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Skin Stickers:Decals"
+   ],
+   "productCount": 46
+  },
+  {
+   "categoryId": "4851683051:4913305051:4915802051",
+   "name": "Computers:Accessories:Electronics Compressed Air Dusters",
+   "nodePath": [
+    "Computers:Accessories:Electronics Compressed Air Dusters"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "4851683051:4913306051:4913340051",
+   "name": "Computers:Components:Fans & Cooling",
+   "nodePath": [
+    "Computers:Components:Fans & Cooling"
+   ],
+   "productCount": 38
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913474051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Stands",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Stands"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913331051:4913463051:4913529051",
+   "name": "Computers:Accessories:Portable Computer Accessories:Bags & Cases:Backpacks",
+   "nodePath": [
+    "Computers:Accessories:Portable Computer Accessories:Bags & Cases:Backpacks"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "4851683051:4913313051:4913376051",
+   "name": "Computers:Networking Devices:Network Adapters",
+   "nodePath": [
+    "Computers:Networking Devices:Network Adapters"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "4851683051:4913305051:10406404051:4913324051:4913426051",
+   "name": "Computers:Accessories:Cables & Accessories:Cables:Ethernet Cables",
+   "nodePath": [
+    "Computers:Accessories:Cables & Accessories:Cables:Ethernet Cables"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "4851683051:4913307051:4913354051",
+   "name": "Computers:Data Storage:Internal Solid State Drives",
+   "nodePath": [
+    "Computers:Data Storage:Internal Solid State Drives"
+   ],
+   "productCount": 34
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913325051",
+   "name": "Computers:Accessories:Hard Drive Accessories",
+   "nodePath": [
+    "Computers:Accessories:Hard Drive Accessories"
+   ],
+   "productCount": 32
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913322051:4913411051",
+   "name": "Computers:Accessories:Audio & Video Accessories:Webcams & VoIP Equipment",
+   "nodePath": [
+    "Computers:Accessories:Audio & Video Accessories:Webcams & VoIP Equipment"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913329051:10346827051",
+   "name": "Computers:Accessories:Monitor Accessories:Monitor Arms",
+   "nodePath": [
+    "Computers:Accessories:Monitor Accessories:Monitor Arms"
+   ],
+   "productCount": 29
+  },
+  {
+   "categoryId": "4851683051:4913313051:4913376051:4913508051",
+   "name": "Computers:Networking Devices:Network Adapters:USB Network Adapters",
+   "nodePath": [
+    "Computers:Networking Devices:Network Adapters:USB Network Adapters"
+   ],
+   "productCount": 29
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913322051:4913408051",
+   "name": "Computers:Accessories:Audio & Video Accessories:PC Headsets",
+   "nodePath": [
+    "Computers:Accessories:Audio & Video Accessories:PC Headsets"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "4851683051:4913305051:4913322051:4913411051:10500241051",
+   "name": "Computers:Accessories:Audio & Video Accessories:Webcams & VoIP Equipment:Webcams",
+   "nodePath": [
+    "Computers:Accessories:Audio & Video Accessories:Webcams & VoIP Equipment:Webcams"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "4851683051:4913309051",
+   "name": "Computers:External Components",
+   "nodePath": [
+    "Computers:External Components"
+   ],
+   "productCount": 27
+  }
+ ]
+}

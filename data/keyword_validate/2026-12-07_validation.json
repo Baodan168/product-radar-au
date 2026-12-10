@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T07:17:25",
+ "keywords": [
+  "cherry pitter",
+  "cherry olive pitter",
+  "silicone grill gloves",
+  "tearable adhesive tape",
+  "bbq grill gloves"
+ ],
+ "results": [
+  {
+   "keyword": "cherry pitter",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "cherry pitter",
+     "searches": null,
+     "purchaseRate": 0.0065
+    },
+    {
+     "kw": "olive pitter",
+     "searches": null,
+     "purchaseRate": 0.0093
+    },
+    {
+     "kw": "cherry pitter tool",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "cherry olive pitter",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "silicone grill gloves",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "tearable adhesive tape",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "bbq grill gloves",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "bbq accessories",
+     "searches": null,
+     "purchaseRate": 0.0087
+    },
+    {
+     "kw": "oven mitts",
+     "searches": null,
+     "purchaseRate": 0.0031
+    },
+    {
+     "kw": "cotton gloves",
+     "searches": null,
+     "purchaseRate": 0.0065
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}

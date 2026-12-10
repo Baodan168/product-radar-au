@@ -1,0 +1,497 @@
+{
+ "site": "AU",
+ "category": "Sports",
+ "query": "sports outdoor",
+ "fetched_at": "2026-12-09T11:30:38",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "4852559051:5043942051",
+  "name": "Sports, Fitness & Outdoors:Exercise & Fitness",
+  "nodePath": [
+   "Sports, Fitness & Outdoors:Exercise & Fitness"
+  ],
+  "productCount": 615
+ },
+ "nodes": [
+  {
+   "categoryId": "4852559051",
+   "name": "Sports, Fitness & Outdoors",
+   "nodePath": [
+    "Sports, Fitness & Outdoors"
+   ],
+   "productCount": 2391
+  },
+  {
+   "categoryId": "4852559051:5043942051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness"
+   ],
+   "productCount": 615
+  },
+  {
+   "categoryId": "4852559051:7317883051",
+   "name": "Sports, Fitness & Outdoors:Outdoor Recreation",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Outdoor Recreation"
+   ],
+   "productCount": 497
+  },
+  {
+   "categoryId": "4852559051:7317883051:5043932051",
+   "name": "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking"
+   ],
+   "productCount": 468
+  },
+  {
+   "categoryId": "4852617051:5030698051",
+   "name": "Toys & Games:Sport & Outdoor",
+   "nodePath": [
+    "Toys & Games:Sport & Outdoor"
+   ],
+   "productCount": 421
+  },
+  {
+   "categoryId": "4852559051:5043942051:5044229051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness:Strength Training Equipment",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness:Strength Training Equipment"
+   ],
+   "productCount": 270
+  },
+  {
+   "categoryId": "4852559051:5043920051",
+   "name": "Sports, Fitness & Outdoors:Accessories",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Accessories"
+   ],
+   "productCount": 244
+  },
+  {
+   "categoryId": "4852559051:5043937051",
+   "name": "Sports, Fitness & Outdoors:Cycling",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Cycling"
+   ],
+   "productCount": 223
+  },
+  {
+   "categoryId": "4852207051:4989905051",
+   "name": "Lighting:Outdoor Lighting",
+   "nodePath": [
+    "Lighting:Outdoor Lighting"
+   ],
+   "productCount": 218
+  },
+  {
+   "categoryId": "5653743051:5707507051",
+   "name": "Garden:Barbecue & Outdoor Dining",
+   "nodePath": [
+    "Garden:Barbecue & Outdoor Dining"
+   ],
+   "productCount": 194
+  },
+  {
+   "categoryId": "4852207051:10554305051:10554306051",
+   "name": "Lighting:String Lights:Indoor-Outdoor",
+   "nodePath": [
+    "Lighting:String Lights:Indoor-Outdoor"
+   ],
+   "productCount": 171
+  },
+  {
+   "categoryId": "4852207051:4989905051:4989946051",
+   "name": "Lighting:Outdoor Lighting:Decking & Patio Lighting",
+   "nodePath": [
+    "Lighting:Outdoor Lighting:Decking & Patio Lighting"
+   ],
+   "productCount": 168
+  },
+  {
+   "categoryId": "4852559051:5043920051:5043995051",
+   "name": "Sports, Fitness & Outdoors:Accessories:Water Bottles & Accessories",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Accessories:Water Bottles & Accessories"
+   ],
+   "productCount": 167
+  },
+  {
+   "categoryId": "4851917051:5148202051:5148230051",
+   "name": "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements",
+   "nodePath": [
+    "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements"
+   ],
+   "productCount": 162
+  },
+  {
+   "categoryId": "4852559051:5043985051",
+   "name": "Sports, Fitness & Outdoors:Boating & Water Sports",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Boating & Water Sports"
+   ],
+   "productCount": 136
+  },
+  {
+   "categoryId": "4852559051:5043975051",
+   "name": "Sports, Fitness & Outdoors:Sports Technology",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Sports Technology"
+   ],
+   "productCount": 124
+  },
+  {
+   "categoryId": "4852559051:5043942051:5044220051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness:Accessories",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness:Accessories"
+   ],
+   "productCount": 123
+  },
+  {
+   "categoryId": "5653743051:5265008051",
+   "name": "Garden:Mowers & Outdoor Power Tools",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools"
+   ],
+   "productCount": 122
+  },
+  {
+   "categoryId": "4852559051:5043920051:5043995051:5044585051",
+   "name": "Sports, Fitness & Outdoors:Accessories:Water Bottles & Accessories:Sports Water Bottles",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Accessories:Water Bottles & Accessories:Sports Water Bottles"
+   ],
+   "productCount": 121
+  },
+  {
+   "categoryId": "4852559051:5043985051:5044554051",
+   "name": "Sports, Fitness & Outdoors:Boating & Water Sports:Swimming",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Boating & Water Sports:Swimming"
+   ],
+   "productCount": 121
+  },
+  {
+   "categoryId": "4852617051:5030698051:5030967051",
+   "name": "Toys & Games:Sport & Outdoor:Pools & Water Fun",
+   "nodePath": [
+    "Toys & Games:Sport & Outdoor:Pools & Water Fun"
+   ],
+   "productCount": 110
+  },
+  {
+   "categoryId": "4852559051:5043952051",
+   "name": "Sports, Fitness & Outdoors:Golf",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Golf"
+   ],
+   "productCount": 105
+  },
+  {
+   "categoryId": "4852559051:5043937051:5044179051",
+   "name": "Sports, Fitness & Outdoors:Cycling:Accessories",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Cycling:Accessories"
+   ],
+   "productCount": 97
+  },
+  {
+   "categoryId": "5653743051:5707507051:5265197051",
+   "name": "Garden:Barbecue & Outdoor Dining:Barbecue Utensils",
+   "nodePath": [
+    "Garden:Barbecue & Outdoor Dining:Barbecue Utensils"
+   ],
+   "productCount": 92
+  },
+  {
+   "categoryId": "4852559051:5043942051:5044221051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness:Aerobic Training Machines",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness:Aerobic Training Machines"
+   ],
+   "productCount": 86
+  },
+  {
+   "categoryId": "4852617051:5030698051:5030976051",
+   "name": "Toys & Games:Sport & Outdoor:Toy Sports Equipment",
+   "nodePath": [
+    "Toys & Games:Sport & Outdoor:Toy Sports Equipment"
+   ],
+   "productCount": 81
+  },
+  {
+   "categoryId": "4852559051:5043942051:5044229051:10325625051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness:Strength Training Equipment:Resistance Bands",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness:Strength Training Equipment:Resistance Bands"
+   ],
+   "productCount": 80
+  },
+  {
+   "categoryId": "4852559051:5043942051:5044229051:10325629051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness:Strength Training Equipment:Weights & Accessories",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness:Strength Training Equipment:Weights & Accessories"
+   ],
+   "productCount": 72
+  },
+  {
+   "categoryId": "5653743051:5707507051:5707522051",
+   "name": "Garden:Barbecue & Outdoor Dining:Barbecue & Smoker Accessories",
+   "nodePath": [
+    "Garden:Barbecue & Outdoor Dining:Barbecue & Smoker Accessories"
+   ],
+   "productCount": 70
+  },
+  {
+   "categoryId": "5547635051:5555314051:5555383051",
+   "name": "Pantry Food & Drinks:Drinks:Sports & Health Drinks",
+   "nodePath": [
+    "Pantry Food & Drinks:Drinks:Sports & Health Drinks"
+   ],
+   "productCount": 66
+  },
+  {
+   "categoryId": "4851856051:5130734051:5130763051:5130951051",
+   "name": "Clothing, Shoes & Accessories:Men:Clothing:Sports & Outdoors",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Men:Clothing:Sports & Outdoors"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4852559051:7317883051:5043932051:5044138051",
+   "name": "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Personal Care",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Personal Care"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4852559051:5043975051:5044472051",
+   "name": "Sports, Fitness & Outdoors:Sports Technology:Gadget Accessories",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Sports Technology:Gadget Accessories"
+   ],
+   "productCount": 63
+  },
+  {
+   "categoryId": "4851917051:5148202051:5148230051:10441900051",
+   "name": "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements:Electrolyte Replacements",
+   "nodePath": [
+    "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements:Electrolyte Replacements"
+   ],
+   "productCount": 59
+  },
+  {
+   "categoryId": "4852559051:7317883051:5043932051:5044137051",
+   "name": "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Lights & Lanterns",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Lights & Lanterns"
+   ],
+   "productCount": 59
+  },
+  {
+   "categoryId": "4852559051:5043985051:5044554051:5046100051",
+   "name": "Sports, Fitness & Outdoors:Boating & Water Sports:Swimming:Goggles",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Boating & Water Sports:Swimming:Goggles"
+   ],
+   "productCount": 58
+  },
+  {
+   "categoryId": "5653743051:5265008051:5737301051",
+   "name": "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories"
+   ],
+   "productCount": 57
+  },
+  {
+   "categoryId": "4852559051:7317883051:5043932051:5044140051",
+   "name": "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Sleeping Gear",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Sleeping Gear"
+   ],
+   "productCount": 53
+  },
+  {
+   "categoryId": "4852559051:5043942051:5044221051:5045029051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness:Aerobic Training Machines:Treadmills",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness:Aerobic Training Machines:Treadmills"
+   ],
+   "productCount": 52
+  },
+  {
+   "categoryId": "4852559051:7317883051:5043932051:5044126051",
+   "name": "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Camp Kitchen",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Camp Kitchen"
+   ],
+   "productCount": 52
+  },
+  {
+   "categoryId": "4851917051:5148202051:5148230051:5148339051",
+   "name": "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements:Pre-Workout",
+   "nodePath": [
+    "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements:Pre-Workout"
+   ],
+   "productCount": 46
+  },
+  {
+   "categoryId": "4852559051:5043920051:5043995051:5044584051",
+   "name": "Sports, Fitness & Outdoors:Accessories:Water Bottles & Accessories:Sports Water Bottle Accessories",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Accessories:Water Bottles & Accessories:Sports Water Bottle Accessories"
+   ],
+   "productCount": 45
+  },
+  {
+   "categoryId": "4852617051:5030698051:8490309051",
+   "name": "Toys & Games:Sport & Outdoor:Bubbles",
+   "nodePath": [
+    "Toys & Games:Sport & Outdoor:Bubbles"
+   ],
+   "productCount": 44
+  },
+  {
+   "categoryId": "4852559051:7317884051",
+   "name": "Sports, Fitness & Outdoors:Sports",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Sports"
+   ],
+   "productCount": 43
+  },
+  {
+   "categoryId": "4851917051:5148202051:5148230051:5148340051",
+   "name": "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements:Supplements Shakers",
+   "nodePath": [
+    "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements:Supplements Shakers"
+   ],
+   "productCount": 42
+  },
+  {
+   "categoryId": "4852559051:5043920051:5043990051",
+   "name": "Sports, Fitness & Outdoors:Accessories:Inflation Devices & Accessories",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Accessories:Inflation Devices & Accessories"
+   ],
+   "productCount": 42
+  },
+  {
+   "categoryId": "4852559051:5043937051:5044180051",
+   "name": "Sports, Fitness & Outdoors:Cycling:Bike Tools & Equipment",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Cycling:Bike Tools & Equipment"
+   ],
+   "productCount": 41
+  },
+  {
+   "categoryId": "4852559051:5043937051:5044183051",
+   "name": "Sports, Fitness & Outdoors:Cycling:Components & Parts",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Cycling:Components & Parts"
+   ],
+   "productCount": 41
+  },
+  {
+   "categoryId": "4852559051:5043947051",
+   "name": "Sports, Fitness & Outdoors:Soccer",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Soccer"
+   ],
+   "productCount": 41
+  },
+  {
+   "categoryId": "5653743051:10467033051:5707548051",
+   "name": "Garden:Garden Décor:Outdoor Holiday Decorations",
+   "nodePath": [
+    "Garden:Garden Décor:Outdoor Holiday Decorations"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "4852559051:5043942051:5044229051:10325623051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness:Strength Training Equipment:Strength Training Devices",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness:Strength Training Equipment:Strength Training Devices"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "4851856051:10352226051:10209943051",
+   "name": "Clothing, Shoes & Accessories:Sport Specific Clothing:Hiking & Outdoor Recreation",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Sport Specific Clothing:Hiking & Outdoor Recreation"
+   ],
+   "productCount": 39
+  },
+  {
+   "categoryId": "4852559051:5043942051:5044220051:5045019051",
+   "name": "Sports, Fitness & Outdoors:Exercise & Fitness:Accessories:Straps",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Exercise & Fitness:Accessories:Straps"
+   ],
+   "productCount": 38
+  },
+  {
+   "categoryId": "4852617051:5030698051:8490309051:5030951051",
+   "name": "Toys & Games:Sport & Outdoor:Bubbles:Bubble Makers",
+   "nodePath": [
+    "Toys & Games:Sport & Outdoor:Bubbles:Bubble Makers"
+   ],
+   "productCount": 38
+  },
+  {
+   "categoryId": "4852617051:5030698051:7966259051",
+   "name": "Toys & Games:Sport & Outdoor:Sandboxes & Beach Toys",
+   "nodePath": [
+    "Toys & Games:Sport & Outdoor:Sandboxes & Beach Toys"
+   ],
+   "productCount": 38
+  },
+  {
+   "categoryId": "4851856051:5130739051:5130782051:5131088051",
+   "name": "Clothing, Shoes & Accessories:Women:Clothing:Sports & Outdoors",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Women:Clothing:Sports & Outdoors"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "4851917051:5148202051:5148230051:5148339051:5148710051",
+   "name": "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements:Pre-Workout:Powders",
+   "nodePath": [
+    "Health, Household & Personal Care:Vitamins & Supplements:Sports Supplements:Pre-Workout:Powders"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "4852559051:5043975051:5044466051",
+   "name": "Sports, Fitness & Outdoors:Sports Technology:Activity Trackers",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Sports Technology:Activity Trackers"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "4852559051:5043975051:5044472051:5045921051",
+   "name": "Sports, Fitness & Outdoors:Sports Technology:Gadget Accessories:Watchbands",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Sports Technology:Gadget Accessories:Watchbands"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "5653743051:5265008051:5737302051",
+   "name": "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tools",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tools"
+   ],
+   "productCount": 36
+  }
+ ]
+}

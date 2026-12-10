@@ -1,0 +1,494 @@
+{
+ "site": "AU",
+ "category": "Garden",
+ "query": "garden furniture",
+ "fetched_at": "2026-12-09T11:30:14",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "5653743051:10467033051",
+  "name": "Garden:Garden Décor"
+ },
+ "nodes": [
+  {
+   "categoryId": "5653743051",
+   "name": "Garden",
+   "nodePath": [
+    "Garden"
+   ],
+   "productCount": 1425
+  },
+  {
+   "categoryId": "5653743051:5707512051",
+   "name": "Garden:Gardening",
+   "nodePath": [
+    "Garden:Gardening"
+   ],
+   "productCount": 731
+  },
+  {
+   "categoryId": "4851975051:4975210051",
+   "name": "Home:Furniture",
+   "nodePath": [
+    "Home:Furniture"
+   ],
+   "productCount": 599
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707564051",
+   "name": "Garden:Gardening:Lawn & Plant Care",
+   "nodePath": [
+    "Garden:Gardening:Lawn & Plant Care"
+   ],
+   "productCount": 280
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975233051",
+   "name": "Home:Furniture:Home Office Furniture",
+   "nodePath": [
+    "Home:Furniture:Home Office Furniture"
+   ],
+   "productCount": 259
+  },
+  {
+   "categoryId": "5653743051:5707507051",
+   "name": "Garden:Barbecue & Outdoor Dining",
+   "nodePath": [
+    "Garden:Barbecue & Outdoor Dining"
+   ],
+   "productCount": 194
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707564051:5707670051",
+   "name": "Garden:Gardening:Lawn & Plant Care:Traps",
+   "nodePath": [
+    "Garden:Gardening:Lawn & Plant Care:Traps"
+   ],
+   "productCount": 139
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975233051:4975384051",
+   "name": "Home:Furniture:Home Office Furniture:Furniture Accessories",
+   "nodePath": [
+    "Home:Furniture:Home Office Furniture:Furniture Accessories"
+   ],
+   "productCount": 132
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707569051",
+   "name": "Garden:Gardening:Watering Equipment",
+   "nodePath": [
+    "Garden:Gardening:Watering Equipment"
+   ],
+   "productCount": 130
+  },
+  {
+   "categoryId": "5653743051:5265008051",
+   "name": "Garden:Mowers & Outdoor Power Tools",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools"
+   ],
+   "productCount": 122
+  },
+  {
+   "categoryId": "5653743051:10467033051",
+   "name": "Garden:Garden Décor",
+   "nodePath": [
+    "Garden:Garden Décor"
+   ],
+   "productCount": 104
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975226051",
+   "name": "Home:Furniture:Bedroom Furniture",
+   "nodePath": [
+    "Home:Furniture:Bedroom Furniture"
+   ],
+   "productCount": 102
+  },
+  {
+   "categoryId": "5653743051:5707516051",
+   "name": "Garden:Pools, Hot Tubs & Supplies",
+   "nodePath": [
+    "Garden:Pools, Hot Tubs & Supplies"
+   ],
+   "productCount": 99
+  },
+  {
+   "categoryId": "5653743051:5707507051:5265197051",
+   "name": "Garden:Barbecue & Outdoor Dining:Barbecue Utensils",
+   "nodePath": [
+    "Garden:Barbecue & Outdoor Dining:Barbecue Utensils"
+   ],
+   "productCount": 92
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581898051",
+   "name": "Pet Supplies:Dogs:Beds & Furniture",
+   "nodePath": [
+    "Pet Supplies:Dogs:Beds & Furniture"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "5514967051:5581859051:5581882051",
+   "name": "Pet Supplies:Cats:Beds, Bedding & Furniture",
+   "nodePath": [
+    "Pet Supplies:Cats:Beds, Bedding & Furniture"
+   ],
+   "productCount": 80
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975227051",
+   "name": "Home:Furniture:Children's Furniture",
+   "nodePath": [
+    "Home:Furniture:Children's Furniture"
+   ],
+   "productCount": 74
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975235051",
+   "name": "Home:Furniture:Living Room Furniture",
+   "nodePath": [
+    "Home:Furniture:Living Room Furniture"
+   ],
+   "productCount": 74
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975233051:4975384051:4975793051",
+   "name": "Home:Furniture:Home Office Furniture:Furniture Accessories:Back & Seat Cushions",
+   "nodePath": [
+    "Home:Furniture:Home Office Furniture:Furniture Accessories:Back & Seat Cushions"
+   ],
+   "productCount": 71
+  },
+  {
+   "categoryId": "5653743051:5707507051:5707522051",
+   "name": "Garden:Barbecue & Outdoor Dining:Barbecue & Smoker Accessories",
+   "nodePath": [
+    "Garden:Barbecue & Outdoor Dining:Barbecue & Smoker Accessories"
+   ],
+   "productCount": 70
+  },
+  {
+   "categoryId": "5653743051:5707512051:5265010051",
+   "name": "Garden:Gardening:Hand Tools",
+   "nodePath": [
+    "Garden:Gardening:Hand Tools"
+   ],
+   "productCount": 67
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707564051:5707668051",
+   "name": "Garden:Gardening:Lawn & Plant Care:Repellents",
+   "nodePath": [
+    "Garden:Gardening:Lawn & Plant Care:Repellents"
+   ],
+   "productCount": 59
+  },
+  {
+   "categoryId": "5653743051:5265008051:5737301051",
+   "name": "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories"
+   ],
+   "productCount": 57
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707558051",
+   "name": "Garden:Gardening:Fertilisers & Plant Food",
+   "nodePath": [
+    "Garden:Gardening:Fertilisers & Plant Food"
+   ],
+   "productCount": 56
+  },
+  {
+   "categoryId": "4851510051:5081704051:5081745051",
+   "name": "Baby:Nursery:Furniture",
+   "nodePath": [
+    "Baby:Nursery:Furniture"
+   ],
+   "productCount": 53
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707563051",
+   "name": "Garden:Gardening:Plant Containers & Accessories",
+   "nodePath": [
+    "Garden:Gardening:Plant Containers & Accessories"
+   ],
+   "productCount": 52
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707565051",
+   "name": "Garden:Gardening:Raised Beds & Support Structures",
+   "nodePath": [
+    "Garden:Gardening:Raised Beds & Support Structures"
+   ],
+   "productCount": 48
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975233051:4975382051",
+   "name": "Home:Furniture:Home Office Furniture:Chairs & Sofas",
+   "nodePath": [
+    "Home:Furniture:Home Office Furniture:Chairs & Sofas"
+   ],
+   "productCount": 48
+  },
+  {
+   "categoryId": "4852033051:5159222051:5159280051",
+   "name": "Home Improvement:Hardware:Furniture Hardware",
+   "nodePath": [
+    "Home Improvement:Hardware:Furniture Hardware"
+   ],
+   "productCount": 46
+  },
+  {
+   "categoryId": "5653743051:5707518051",
+   "name": "Garden:Thermometers & Meteorological Instruments",
+   "nodePath": [
+    "Garden:Thermometers & Meteorological Instruments"
+   ],
+   "productCount": 45
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206925051",
+   "name": "Home:Arts & Crafts:Furniture, Storage & Transport",
+   "nodePath": [
+    "Home:Arts & Crafts:Furniture, Storage & Transport"
+   ],
+   "productCount": 45
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975226051:4975329051",
+   "name": "Home:Furniture:Bedroom Furniture:Mattresses & Box Springs",
+   "nodePath": [
+    "Home:Furniture:Bedroom Furniture:Mattresses & Box Springs"
+   ],
+   "productCount": 43
+  },
+  {
+   "categoryId": "5653743051:10467671051",
+   "name": "Garden:Garden & Patio Furniture",
+   "nodePath": [
+    "Garden:Garden & Patio Furniture"
+   ],
+   "productCount": 42
+  },
+  {
+   "categoryId": "5653743051:10467033051:5707548051",
+   "name": "Garden:Garden Décor:Outdoor Holiday Decorations",
+   "nodePath": [
+    "Garden:Garden Décor:Outdoor Holiday Decorations"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975226051:4975329051:4975770051",
+   "name": "Home:Furniture:Bedroom Furniture:Mattresses & Box Springs:Mattresses",
+   "nodePath": [
+    "Home:Furniture:Bedroom Furniture:Mattresses & Box Springs:Mattresses"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975233051:4975383051",
+   "name": "Home:Furniture:Home Office Furniture:Desks & Workstations",
+   "nodePath": [
+    "Home:Furniture:Home Office Furniture:Desks & Workstations"
+   ],
+   "productCount": 40
+  },
+  {
+   "categoryId": "5653743051:5707508051",
+   "name": "Garden:Backyard Birding & Wildlife",
+   "nodePath": [
+    "Garden:Backyard Birding & Wildlife"
+   ],
+   "productCount": 39
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975233051:4975383051:4975791051",
+   "name": "Home:Furniture:Home Office Furniture:Desks & Workstations:Desks",
+   "nodePath": [
+    "Home:Furniture:Home Office Furniture:Desks & Workstations:Desks"
+   ],
+   "productCount": 39
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581898051:5581963051",
+   "name": "Pet Supplies:Dogs:Beds & Furniture:Beds",
+   "nodePath": [
+    "Pet Supplies:Dogs:Beds & Furniture:Beds"
+   ],
+   "productCount": 39
+  },
+  {
+   "categoryId": "5653743051:5707516051:5707584051",
+   "name": "Garden:Pools, Hot Tubs & Supplies:Cleaning Tools & Attachments",
+   "nodePath": [
+    "Garden:Pools, Hot Tubs & Supplies:Cleaning Tools & Attachments"
+   ],
+   "productCount": 37
+  },
+  {
+   "categoryId": "5653743051:5265008051:5737302051",
+   "name": "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tools",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tools"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "4852559051:7317883051:5043932051:5044127051",
+   "name": "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Camping Furniture",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Camping Furniture"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707569051:5707684051",
+   "name": "Garden:Gardening:Watering Equipment:Hoses & Accessories",
+   "nodePath": [
+    "Garden:Gardening:Watering Equipment:Hoses & Accessories"
+   ],
+   "productCount": 35
+  },
+  {
+   "categoryId": "5653743051:5707507051:5265197051:5737339051",
+   "name": "Garden:Barbecue & Outdoor Dining:Barbecue Utensils:Barbecue Tongs",
+   "nodePath": [
+    "Garden:Barbecue & Outdoor Dining:Barbecue Utensils:Barbecue Tongs"
+   ],
+   "productCount": 31
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975225051",
+   "name": "Home:Furniture:Bathroom Furniture",
+   "nodePath": [
+    "Home:Furniture:Bathroom Furniture"
+   ],
+   "productCount": 31
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975230051",
+   "name": "Home:Furniture:Hallway Furniture",
+   "nodePath": [
+    "Home:Furniture:Hallway Furniture"
+   ],
+   "productCount": 31
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975235051:4975410051",
+   "name": "Home:Furniture:Living Room Furniture:Tables",
+   "nodePath": [
+    "Home:Furniture:Living Room Furniture:Tables"
+   ],
+   "productCount": 31
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707561051",
+   "name": "Garden:Gardening:Greenhouses & Plant Germination Equipment",
+   "nodePath": [
+    "Garden:Gardening:Greenhouses & Plant Germination Equipment"
+   ],
+   "productCount": 30
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707564051:5707671051",
+   "name": "Garden:Gardening:Lawn & Plant Care:Weed Killers",
+   "nodePath": [
+    "Garden:Gardening:Lawn & Plant Care:Weed Killers"
+   ],
+   "productCount": 29
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975233051:4975382051:4975785051",
+   "name": "Home:Furniture:Home Office Furniture:Chairs & Sofas:Desk Chairs",
+   "nodePath": [
+    "Home:Furniture:Home Office Furniture:Chairs & Sofas:Desk Chairs"
+   ],
+   "productCount": 28
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707569051:5707683051",
+   "name": "Garden:Gardening:Watering Equipment:Hose Timers",
+   "nodePath": [
+    "Garden:Gardening:Watering Equipment:Hose Timers"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "5653743051:5707550051",
+   "name": "Garden:Ponds & Water Gardens",
+   "nodePath": [
+    "Garden:Ponds & Water Gardens"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "5653743051:5707518051:5707599051",
+   "name": "Garden:Thermometers & Meteorological Instruments:Thermometers",
+   "nodePath": [
+    "Garden:Thermometers & Meteorological Instruments:Thermometers"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "4851975051:7206924051:7206925051:5269366051",
+   "name": "Home:Arts & Crafts:Furniture, Storage & Transport:Drawing Boards",
+   "nodePath": [
+    "Home:Arts & Crafts:Furniture, Storage & Transport:Drawing Boards"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "4851975051:4975210051:4975233051:4975384051:4975797051",
+   "name": "Home:Furniture:Home Office Furniture:Furniture Accessories:Footrests",
+   "nodePath": [
+    "Home:Furniture:Home Office Furniture:Furniture Accessories:Footrests"
+   ],
+   "productCount": 27
+  },
+  {
+   "categoryId": "5653743051:5265008051:5737301051:5737320051",
+   "name": "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories:Pressure Washer Accessories",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories:Pressure Washer Accessories"
+   ],
+   "productCount": 26
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707558051:14652675051",
+   "name": "Garden:Gardening:Fertilisers & Plant Food:Multi-Purpose Fertilisers",
+   "nodePath": [
+    "Garden:Gardening:Fertilisers & Plant Food:Multi-Purpose Fertilisers"
+   ],
+   "productCount": 24
+  },
+  {
+   "categoryId": "5653743051:5265008051:5737301051:5737322051",
+   "name": "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories:String Trimmer Accessories",
+   "nodePath": [
+    "Garden:Mowers & Outdoor Power Tools:Outdoor Power Tool Accessories:String Trimmer Accessories"
+   ],
+   "productCount": 23
+  },
+  {
+   "categoryId": "5653743051:5707518051:5707599051:5707710051",
+   "name": "Garden:Thermometers & Meteorological Instruments:Thermometers:Indoor Thermometers",
+   "nodePath": [
+    "Garden:Thermometers & Meteorological Instruments:Thermometers:Indoor Thermometers"
+   ],
+   "productCount": 23
+  },
+  {
+   "categoryId": "5653743051:5707512051:5707563051:5707654051",
+   "name": "Garden:Gardening:Plant Containers & Accessories:Accessories",
+   "nodePath": [
+    "Garden:Gardening:Plant Containers & Accessories:Accessories"
+   ],
+   "productCount": 22
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

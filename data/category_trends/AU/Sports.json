@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Sports",
+ "categoryId": "4852559051:5043942051",
+ "nodeName": "Sports, Fitness & Outdoors:Exercise & Fitness",
+ "fetched_at": "2026-12-09T12:14:18",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

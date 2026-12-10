@@ -1,0 +1,198 @@
+{
+ "site": "AU",
+ "category": "Travel",
+ "query": "travel accessories",
+ "fetched_at": "2026-12-09T11:32:38",
+ "total_nodes": 23,
+ "picked": {
+  "categoryId": "4851856051:5130733051",
+  "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear"
+ },
+ "nodes": [
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories"
+   ],
+   "productCount": 340
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories"
+   ],
+   "productCount": 180
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051:5131460051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Packing Organisers",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Packing Organisers"
+   ],
+   "productCount": 80
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:5131469051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Travel Pillows",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Travel Pillows"
+   ],
+   "productCount": 61
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:5131466051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Toiletry Bags",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Toiletry Bags"
+   ],
+   "productCount": 54
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581899051:5264329051",
+   "name": "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories",
+   "nodePath": [
+    "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories"
+   ],
+   "productCount": 46
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051:7260880051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Tags & Handle Wraps",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Tags & Handle Wraps"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051:7260880051:5131457051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Tags & Handle Wraps:Luggage Tags",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Tags & Handle Wraps:Luggage Tags"
+   ],
+   "productCount": 36
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051:5131454051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Locks",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Locks"
+   ],
+   "productCount": 26
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581899051:5264329051:5264333051",
+   "name": "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories:Seat Covers",
+   "nodePath": [
+    "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories:Seat Covers"
+   ],
+   "productCount": 26
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051:5131456051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Straps",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Straps"
+   ],
+   "productCount": 17
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:5131463051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Shoe Bags",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Shoe Bags"
+   ],
+   "productCount": 13
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051:5131455051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Scales",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Scales"
+   ],
+   "productCount": 11
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:5131462051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Passport Wallets",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Passport Wallets"
+   ],
+   "productCount": 11
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581899051:5264329051:5264331051",
+   "name": "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories:Booster Seats",
+   "nodePath": [
+    "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories:Booster Seats"
+   ],
+   "productCount": 9
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581899051:5264329051:5264334051",
+   "name": "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories:Vehicle Ramps",
+   "nodePath": [
+    "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories:Vehicle Ramps"
+   ],
+   "productCount": 8
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:5131451051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Dry Bags",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Dry Bags"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:5131461051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Passport Covers",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Passport Covers"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051:5131464051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Suitcase Covers",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Suitcase Covers"
+   ],
+   "productCount": 3
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:5131458051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Money Belts",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Money Belts"
+   ],
+   "productCount": 2
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:7260879051:5131453051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Cosmetic Cases",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Luggage Accessories:Luggage Cosmetic Cases"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "4851856051:5130733051:5130754051:5130909051:5131459051",
+   "name": "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Neck Pouches",
+   "nodePath": [
+    "Clothing, Shoes & Accessories:Luggage & Travel Gear:Accessories:Travel Accessories:Neck Pouches"
+   ],
+   "productCount": 1
+  },
+  {
+   "categoryId": "5514967051:5581860051:5581899051:5264329051:5264330051",
+   "name": "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories:Barriers",
+   "nodePath": [
+    "Pet Supplies:Dogs:Carriers & Travel Products:Dog Car Travel Accessories:Barriers"
+   ],
+   "productCount": 1
+  }
+ ],
+ "picked_by": "manual-2026-12-09"
+}

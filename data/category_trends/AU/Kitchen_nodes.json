@@ -1,0 +1,497 @@
+{
+ "site": "AU",
+ "category": "Kitchen",
+ "query": "kitchen",
+ "fetched_at": "2026-12-09T11:30:04",
+ "total_nodes": 100,
+ "picked": {
+  "categoryId": "4852150051:5016613051",
+  "name": "Kitchen & Dining:Kitchen Tools & Gadgets",
+  "nodePath": [
+   "Kitchen & Dining:Kitchen Tools & Gadgets"
+  ],
+  "productCount": 1255
+ },
+ "nodes": [
+  {
+   "categoryId": "4852150051",
+   "name": "Kitchen & Dining",
+   "nodePath": [
+    "Kitchen & Dining"
+   ],
+   "productCount": 4268
+  },
+  {
+   "categoryId": "4852150051:5016613051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets"
+   ],
+   "productCount": 1255
+  },
+  {
+   "categoryId": "4852150051:5016612051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation"
+   ],
+   "productCount": 1233
+  },
+  {
+   "categoryId": "4852150051:5016616051",
+   "name": "Kitchen & Dining:Tableware",
+   "nodePath": [
+    "Kitchen & Dining:Tableware"
+   ],
+   "productCount": 712
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances"
+   ],
+   "productCount": 615
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage"
+   ],
+   "productCount": 581
+  },
+  {
+   "categoryId": "4852150051:5016608051",
+   "name": "Kitchen & Dining:Coffee, Tea & Espresso",
+   "nodePath": [
+    "Kitchen & Dining:Coffee, Tea & Espresso"
+   ],
+   "productCount": 483
+  },
+  {
+   "categoryId": "4852150051:5016607051",
+   "name": "Kitchen & Dining:Bakeware",
+   "nodePath": [
+    "Kitchen & Dining:Bakeware"
+   ],
+   "productCount": 377
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers"
+   ],
+   "productCount": 314
+  },
+  {
+   "categoryId": "4852150051:5016607051:5016621051",
+   "name": "Kitchen & Dining:Bakeware:Baking Tools & Accessories",
+   "nodePath": [
+    "Kitchen & Dining:Bakeware:Baking Tools & Accessories"
+   ],
+   "productCount": 270
+  },
+  {
+   "categoryId": "4852150051:5016616051:5016781051",
+   "name": "Kitchen & Dining:Tableware:Dishware & Serving Pieces",
+   "nodePath": [
+    "Kitchen & Dining:Tableware:Dishware & Serving Pieces"
+   ],
+   "productCount": 264
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016679051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Kitchen Storage Accessories",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Kitchen Storage Accessories"
+   ],
+   "productCount": 235
+  },
+  {
+   "categoryId": "4852150051:5016616051:5016783051",
+   "name": "Kitchen & Dining:Tableware:Glassware",
+   "nodePath": [
+    "Kitchen & Dining:Tableware:Glassware"
+   ],
+   "productCount": 235
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016686051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Barware",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Barware"
+   ],
+   "productCount": 230
+  },
+  {
+   "categoryId": "4852033051:5159224051",
+   "name": "Home Improvement:Kitchen & Bath Fixtures",
+   "nodePath": [
+    "Home Improvement:Kitchen & Bath Fixtures"
+   ],
+   "productCount": 191
+  },
+  {
+   "categoryId": "4852150051:5016609051",
+   "name": "Kitchen & Dining:Cookware",
+   "nodePath": [
+    "Kitchen & Dining:Cookware"
+   ],
+   "productCount": 188
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051:5017419051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Container Sets",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Container Sets"
+   ],
+   "productCount": 175
+  },
+  {
+   "categoryId": "4852150051:5016608051:5016628051",
+   "name": "Kitchen & Dining:Coffee, Tea & Espresso:Coffee Machine Accessories",
+   "nodePath": [
+    "Kitchen & Dining:Coffee, Tea & Espresso:Coffee Machine Accessories"
+   ],
+   "productCount": 174
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks"
+   ],
+   "productCount": 172
+  },
+  {
+   "categoryId": "4852150051:5016616051:5016779051",
+   "name": "Kitchen & Dining:Tableware:Cutlery",
+   "nodePath": [
+    "Kitchen & Dining:Tableware:Cutlery"
+   ],
+   "productCount": 168
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:8519250051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers"
+   ],
+   "productCount": 155
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016681051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders"
+   ],
+   "productCount": 148
+  },
+  {
+   "categoryId": "4852150051:5016616051:5016781051:5017260051",
+   "name": "Kitchen & Dining:Tableware:Dishware & Serving Pieces:Plates & Serving Dishes",
+   "nodePath": [
+    "Kitchen & Dining:Tableware:Dishware & Serving Pieces:Plates & Serving Dishes"
+   ],
+   "productCount": 145
+  },
+  {
+   "categoryId": "4851975051:4975212051:4975274051",
+   "name": "Home:Home Textiles:Kitchen Linen",
+   "nodePath": [
+    "Home:Home Textiles:Kitchen Linen"
+   ],
+   "productCount": 139
+  },
+  {
+   "categoryId": "4852033051:5159224051:5159292051",
+   "name": "Home Improvement:Kitchen & Bath Fixtures:Bathroom Fixtures",
+   "nodePath": [
+    "Home Improvement:Kitchen & Bath Fixtures:Bathroom Fixtures"
+   ],
+   "productCount": 124
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016998051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Storage Jars & Canisters",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Storage Jars & Canisters"
+   ],
+   "productCount": 118
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016995051:5017420051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Containers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Containers:Containers"
+   ],
+   "productCount": 116
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016752051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Blenders, Mixers & Food Processors",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Blenders, Mixers & Food Processors"
+   ],
+   "productCount": 112
+  },
+  {
+   "categoryId": "4852150051:5016609051:5016656051",
+   "name": "Kitchen & Dining:Cookware:Pots & Pans",
+   "nodePath": [
+    "Kitchen & Dining:Cookware:Pots & Pans"
+   ],
+   "productCount": 112
+  },
+  {
+   "categoryId": "4852150051:5016616051:5016783051:5017257051",
+   "name": "Kitchen & Dining:Tableware:Glassware:Cups, Mugs & Saucers",
+   "nodePath": [
+    "Kitchen & Dining:Tableware:Glassware:Cups, Mugs & Saucers"
+   ],
+   "productCount": 109
+  },
+  {
+   "categoryId": "4852150051:5016616051:5016783051:5017257051:7953143051",
+   "name": "Kitchen & Dining:Tableware:Glassware:Cups, Mugs & Saucers:Coffee Cups & Mugs",
+   "nodePath": [
+    "Kitchen & Dining:Tableware:Glassware:Cups, Mugs & Saucers:Coffee Cups & Mugs"
+   ],
+   "productCount": 104
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016677051:5016994051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Food Storage:Food Carriers"
+   ],
+   "productCount": 102
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016708051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Kitchen Knives",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Kitchen Knives"
+   ],
+   "productCount": 101
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016774051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Speciality Appliances",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Speciality Appliances"
+   ],
+   "productCount": 88
+  },
+  {
+   "categoryId": "4852150051:5016607051:5016621051:5016820051",
+   "name": "Kitchen & Dining:Bakeware:Baking Tools & Accessories:Decorating Tools",
+   "nodePath": [
+    "Kitchen & Dining:Bakeware:Baking Tools & Accessories:Decorating Tools"
+   ],
+   "productCount": 83
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016683051:8519250051:5017034051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Drink Flasks",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Thermos Flasks:Insulated Beverage Containers:Drink Flasks"
+   ],
+   "productCount": 79
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016738051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Spatulas & Turners",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Spatulas & Turners"
+   ],
+   "productCount": 77
+  },
+  {
+   "categoryId": "4852150051:5016616051:5016781051:10355946051",
+   "name": "Kitchen & Dining:Tableware:Dishware & Serving Pieces:Dinnerware",
+   "nodePath": [
+    "Kitchen & Dining:Tableware:Dishware & Serving Pieces:Dinnerware"
+   ],
+   "productCount": 76
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016710051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Kitchen Thermometers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Kitchen Thermometers"
+   ],
+   "productCount": 75
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016767051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Kitchen Scales",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Kitchen Scales"
+   ],
+   "productCount": 74
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016767051:14899605051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Kitchen Scales:Digital Scales",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Kitchen Scales:Digital Scales"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016686051:5017057051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Barware:Straws",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Barware:Straws"
+   ],
+   "productCount": 73
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016766051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Kettles & Hot Water Dispensers",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Kettles & Hot Water Dispensers"
+   ],
+   "productCount": 70
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016761051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Fryers",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Fryers"
+   ],
+   "productCount": 68
+  },
+  {
+   "categoryId": "4852150051:5016607051:5016620051",
+   "name": "Kitchen & Dining:Bakeware:Bakeware Tins & Trays",
+   "nodePath": [
+    "Kitchen & Dining:Bakeware:Bakeware Tins & Trays"
+   ],
+   "productCount": 68
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016752051:5017150051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Blenders, Mixers & Food Processors:Blenders",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Blenders, Mixers & Food Processors:Blenders"
+   ],
+   "productCount": 67
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016766051:5017159051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Kettles & Hot Water Dispensers:Electric Kettles",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Kettles & Hot Water Dispensers:Electric Kettles"
+   ],
+   "productCount": 67
+  },
+  {
+   "categoryId": "4852150051:5016608051:5016638051",
+   "name": "Kitchen & Dining:Coffee, Tea & Espresso:Milk Frothers & Accessories",
+   "nodePath": [
+    "Kitchen & Dining:Coffee, Tea & Espresso:Milk Frothers & Accessories"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016693051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Chopping Boards",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Chopping Boards"
+   ],
+   "productCount": 65
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016738051:5017142051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Spatulas & Turners:Spatulas",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Spatulas & Turners:Spatulas"
+   ],
+   "productCount": 63
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:5016761051:10351598051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Fryers:Air Fryers",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Fryers:Air Fryers"
+   ],
+   "productCount": 61
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016681051:5017011051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Dish Drainers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Racks & Holders:Dish Drainers"
+   ],
+   "productCount": 59
+  },
+  {
+   "categoryId": "4852150051:5016613051:5016712051",
+   "name": "Kitchen & Dining:Kitchen Tools & Gadgets:Knife Sharpeners",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Tools & Gadgets:Knife Sharpeners"
+   ],
+   "productCount": 59
+  },
+  {
+   "categoryId": "4851975051:4975287051:4975697051",
+   "name": "Home:Waste & Recycling:Kitchen Trash Cans",
+   "nodePath": [
+    "Home:Waste & Recycling:Kitchen Trash Cans"
+   ],
+   "productCount": 56
+  },
+  {
+   "categoryId": "4852150051:5016609051:5016656051:5016893051",
+   "name": "Kitchen & Dining:Cookware:Pots & Pans:Frying Pans",
+   "nodePath": [
+    "Kitchen & Dining:Cookware:Pots & Pans:Frying Pans"
+   ],
+   "productCount": 56
+  },
+  {
+   "categoryId": "4852617051:5030693051:5030901051",
+   "name": "Toys & Games:Pretend Play:Kitchen Toys",
+   "nodePath": [
+    "Toys & Games:Pretend Play:Kitchen Toys"
+   ],
+   "productCount": 53
+  },
+  {
+   "categoryId": "4852559051:7317883051:5043932051:5044126051",
+   "name": "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Camp Kitchen",
+   "nodePath": [
+    "Sports, Fitness & Outdoors:Outdoor Recreation:Camping & Hiking:Camp Kitchen"
+   ],
+   "productCount": 52
+  },
+  {
+   "categoryId": "4852150051:5016608051:14632607051",
+   "name": "Kitchen & Dining:Coffee, Tea & Espresso:Coffee Makers",
+   "nodePath": [
+    "Kitchen & Dining:Coffee, Tea & Espresso:Coffee Makers"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "4852150051:5016612051:5016675051",
+   "name": "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers",
+   "nodePath": [
+    "Kitchen & Dining:Kitchen Storage & Organisation:Dressing & Spice Dispensers"
+   ],
+   "productCount": 51
+  },
+  {
+   "categoryId": "4851975051:7547902051:5016615051:7547928051",
+   "name": "Home:Household Appliances:Small Kitchen Appliances:Electric Pressure, Steam & Slow Cookers",
+   "nodePath": [
+    "Home:Household Appliances:Small Kitchen Appliances:Electric Pressure, Steam & Slow Cookers"
+   ],
+   "productCount": 50
+  }
+ ]
+}

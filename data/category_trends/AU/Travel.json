@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Travel",
+ "categoryId": "4851856051:5130733051",
+ "nodeName": "Clothing, Shoes & Accessories:Luggage & Travel Gear",
+ "fetched_at": "2026-12-09T12:23:29",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

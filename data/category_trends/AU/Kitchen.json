@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Kitchen",
+ "categoryId": "4852150051:5016613051",
+ "nodeName": "Kitchen & Dining:Kitchen Tools & Gadgets",
+ "fetched_at": "2026-12-09T12:11:35",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

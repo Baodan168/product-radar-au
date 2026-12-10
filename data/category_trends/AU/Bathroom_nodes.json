@@ -1,0 +1,82 @@
+{
+ "site": "AU",
+ "category": "Bathroom",
+ "query": "bathroom accessories",
+ "fetched_at": "2026-12-09T11:30:48",
+ "total_nodes": 9,
+ "picked": null,
+ "nodes": [
+  {
+   "categoryId": "4851975051:4975209051:4975223051",
+   "name": "Home:Bath:Bathroom Accessories",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories"
+   ],
+   "productCount": 231
+  },
+  {
+   "categoryId": "4851975051:4975209051:4975223051:4975308051",
+   "name": "Home:Bath:Bathroom Accessories:Holders & Dispensers",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories:Holders & Dispensers"
+   ],
+   "productCount": 74
+  },
+  {
+   "categoryId": "4851975051:4975209051:4975223051:4975311051",
+   "name": "Home:Bath:Bathroom Accessories:Toilet Accessories",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories:Toilet Accessories"
+   ],
+   "productCount": 64
+  },
+  {
+   "categoryId": "4851975051:4975209051:4975223051:4975311051:4975744051",
+   "name": "Home:Bath:Bathroom Accessories:Toilet Accessories:Toilet Brushes & Holders",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories:Toilet Accessories:Toilet Brushes & Holders"
+   ],
+   "productCount": 64
+  },
+  {
+   "categoryId": "4851975051:4975209051:4975223051:4975308051:4975727051",
+   "name": "Home:Bath:Bathroom Accessories:Holders & Dispensers:Soap Dishes",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories:Holders & Dispensers:Soap Dishes"
+   ],
+   "productCount": 25
+  },
+  {
+   "categoryId": "4851975051:4975209051:4975223051:4975310051",
+   "name": "Home:Bath:Bathroom Accessories:Shower Curtains, Hooks & Liners",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories:Shower Curtains, Hooks & Liners"
+   ],
+   "productCount": 15
+  },
+  {
+   "categoryId": "4851975051:4975209051:4975223051:4975310051:4975743051",
+   "name": "Home:Bath:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtains",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories:Shower Curtains, Hooks & Liners:Shower Curtains"
+   ],
+   "productCount": 7
+  },
+  {
+   "categoryId": "4851975051:4975209051:4975223051:4975312051",
+   "name": "Home:Bath:Bathroom Accessories:Towel Holders",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories:Towel Holders"
+   ],
+   "productCount": 6
+  },
+  {
+   "categoryId": "4851975051:4975209051:4975223051:4975312051:4975747051",
+   "name": "Home:Bath:Bathroom Accessories:Towel Holders:Towel Racks",
+   "nodePath": [
+    "Home:Bath:Bathroom Accessories:Towel Holders:Towel Racks"
+   ],
+   "productCount": 6
+  }
+ ]
+}

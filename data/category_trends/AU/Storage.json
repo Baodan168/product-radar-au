@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Storage",
+ "categoryId": "4852150051:5016612051",
+ "nodeName": "Kitchen & Dining:Kitchen Storage & Organisation",
+ "fetched_at": "2026-12-09T12:17:04",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

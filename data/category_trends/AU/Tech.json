@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Tech",
+ "categoryId": "4851683051:4913305051",
+ "nodeName": "Computers:Accessories",
+ "fetched_at": "2026-12-09T12:22:32",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}

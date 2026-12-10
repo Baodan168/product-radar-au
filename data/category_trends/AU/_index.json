@@ -1,0 +1,112 @@
+{
+ "site": "AU",
+ "updated_at": "2026-12-09T12:25:26",
+ "note": "近3月词池搜索量总和排序；mom=近3月环比(1.0=持平)",
+ "rows": [
+  {
+   "category": "Cleaning",
+   "node": "Health, Household & Personal Care:Household & Cleaning",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Crafts",
+   "node": "Home:Arts & Crafts",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Storage",
+   "node": "Kitchen & Dining:Kitchen Storage & Organisation",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Bedding",
+   "node": "Home:Bedding & Linen",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Phone",
+   "node": "Electronics:Headphones, Earbuds & Accessories",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Travel",
+   "node": "Clothing, Shoes & Accessories:Luggage & Travel Gear",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Pets",
+   "node": "Pet Supplies:Dogs",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Sports",
+   "node": "Sports, Fitness & Outdoors:Exercise & Fitness",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "DIY",
+   "node": "Home Improvement:Power & Hand Tools",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Home",
+   "node": "Home:Home Décor",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Kitchen",
+   "node": "Kitchen & Dining:Kitchen Tools & Gadgets",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Office",
+   "node": "Stationery & Office Products:Office Supplies",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Party",
+   "node": "Toys & Games:Party Supplies",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Tech",
+   "node": "Computers:Accessories",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  },
+  {
+   "category": "Garden",
+   "node": "Garden:Garden Décor",
+   "top_keywords": [],
+   "searches_recent_3m": 0,
+   "top_asins": []
+  }
+ ]
+}

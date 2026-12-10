@@ -1,0 +1,14 @@
+{
+ "site": "AU",
+ "category": "Garden",
+ "categoryId": "5653743051:10467033051",
+ "nodeName": "Garden:Garden Décor",
+ "fetched_at": "2026-12-09T12:12:29",
+ "keyword_pool": {
+  "items": [],
+  "total": null,
+  "hasNext": false
+ },
+ "trendList": [],
+ "top_error": "{'code': 'UPSTREAM_ERROR', 'message': 'category monthly tables is empty', 'retryable': True}"
+}
