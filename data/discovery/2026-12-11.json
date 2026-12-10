@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T07:35:00+08:00",
+  "scan_date": "2026-12-11",
+  "scan_time": "07:30",
+  "summary": "周五方向：节日前瞻（未来47天内Australia Day 1/26+Back to School开学季）+旅游配件。扫描Amazon AU榜单趋势摘要+TikTok澳区+Kmart/Target本土交叉验证+1688供应链，候选6词跑ABA量化验证：PASS 3（packing cubes月搜16,260/购买率1.88%/环比+0.2%；compression packing cubes月搜8,740；insulated lunch bag月搜8,246/Top3点击集中度21%竞争分散），NO_DATA 3（australia day party poppers、party blowers noisemakers、school lunch bag insulated——其中party poppers有Amazon AU在售+Woolworths在售+Ronis派对渠道+Nestpath节日专文≥4条真实多源需求信号，按规则保留但降权并注明未过ABA验证，school lunch bag insulated已弃用改用insulated lunch bag）。14天品类去重检查通过：packing cubes（收纳方格）与已推的真空压缩袋/充气颈枕为不同主品类，吹龙与已推的节日装饰/彩旗为不同主品类。输出3个机会覆盖旅行收纳/节日派对/开学文具3个不同主品类。利润口径：佣金+FBA A$4.2+1688采购三项硬成本，定价A$13.99-14.99落在config价格带8.99-16.99内，毛利率38-43%全部达标20%+。红线检查：3款均非电子无电池、无液体膏体、重量≤200g、包装≤30×21×6cm，全部可空运。",
+  "insights": [
+    {
+      "keyword": "压缩收纳方格套装/旅行行李箱分类包",
+      "keyword_cn": "压缩收纳方格套装（旅行行李箱分类3-4件装）",
+      "amazon_keyword": "compression packing cubes travel set",
+      "search_1688": "旅行收纳袋压缩三件套 跨境 批发",
+      "demand_signals": [
+        "Amazon AU Best Sellers「Travel Packing Organisers」榜单头部即该品类：BAGAIL 8件套4.6星55,336评、Amazon Basics 4件套16,110评、Samfolk 8件套4,344评，同类目3个榜单（Packing Organisers/Luggage/Travel Accessories）连续在榜（来源：Amazon AU三榜）",
+        "ABA验证「packing cubes」：月搜索16,260、购买率1.88%、排名环比+0.2%；「compression packing cubes」月搜8,740，两个核心词均PASS且走势环比向上（来源：keyword_validate.py 2026-12-11，AU口径）",
+        "本土渠道交叉验证：Target AU在售Anko 3/5/7件packing cube套装A$6-16、Kmart AU旅行配件区在售，Amazon+Kmart/Target双渠道均有热度=真实本土需求非平台内假信号（来源：Target AU、Kmart AU官网）",
+        "社媒与编辑信号：Gourmet Traveller 2026-11-10专文称organisation TikTok带动packing cubes需求激增；Kmart A$10两包装packing cubes因BookTok「书套」用法走红、读者晒断货扫货（来源：Gourmet Traveller、Nine.com.au）",
+        "1688供应链：旅行收纳七件套¥2.8-19、压缩三件套¥5-12，义乌/上饶工厂48小时发货、跨境专供款充足，单套重量轻小（来源：1688旅行收纳市场页）"
+      ],
+      "trend_score": 82,
+      "trend_direction": "上升",
+      "reason": "为什么是现在：12-2月是澳洲夏季+圣诞新年长假后出行高峰，packing cubes在Amazon AU三榜持续在榜、ABA月搜16,260且环比+0.2%处于上行通道；Gourmet Traveller 11月编辑专题与Kmart BookTok断货潮确认社媒需求真实；而ABA均价A$24.36意味着A$14.99的轻量套装有明显价格平替空间。差异化：头部全做8-10件大套装，我们做3-4件轻量基础套装+压缩拉链，避开大装红海，契合轻小件≤200g红线。",
+      "action": "定价：A$14.99（3-4件压缩套装，对ABA均价A$24.36打平替）。采购：1688搜「旅行收纳袋压缩三件套 跨境」，成本约¥8-12（A$1.7-2.5）。节奏：本周下首单30-50件空运（10-15天到仓，赶1月出行高峰），看出单/复购再定补货，1月中为需求峰值。",
+      "competition": "竞争密度高但结构清晰：榜单头部BAGAIL/Amazon Basics/Samfolk合计评论数万级、白牌混战，均为大装（8-10件）高客单A$18-47；轻小件3-4件套装价格带A$9-17内竞品评论普遍<1,000，无品牌垄断（Top3点击集中度29%）。差异化靠轻量+压缩+A$14.99平价定位。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 65,
+        "profit": 90,
+        "final": 82,
+        "recommendation": "strong_buy",
+        "profit_window": "售价A$14.99，佣金15%约A$2.25，FBA小标准件A$4.2，1688采购约¥8-12（A$1.7-2.5），单件净利A$5.9-6.5，毛利率39-43%，达标20%+"
+      }
+    },
+    {
+      "keyword": "澳大利亚日派对吹龙/节庆礼花吹笛",
+      "keyword_cn": "澳大利亚日派对吹龙（30支装绿金配色）",
+      "amazon_keyword": "australia day party poppers blowers",
+      "search_1688": "派对吹龙 礼花筒 30支 批发",
+      "demand_signals": [
+        "Amazon AU在售：Homiliky 20Pcs派对吹龙、Nenluny 30pcs 2027新年吹龙（2026-09-23上架新品，整包仅90.72g、20×18×1cm）、MUYIBENMU 30支装，均为新品低评阶段（来源：Amazon AU产品页）",
+        "本土零售渠道验证：Woolworths在售2支装派对礼花筒A$31.62，商品页明确标注适用场景「Wedding, Australia Day, Birthday, New Year's Eve」，确认Australia Day为该品类官方场景（来源：Woolworths官网）",
+        "节日采购时点信号：Ronis澳洲派对用品店12月仍更新Australia Day派对专区（旗帜、欢呼棒、沙滩球、纹身袖），本土派对渠道正为1/26备货铺货（来源：Ronis官网 Australia Day Party Needs）",
+        "趋势内容信号：Nestpath 2026-11-16发布「Best Australia Day Merchandise 2027」专文，对比Amazon AU在售的ANLEY 12支手持旗A$12.95、Wylario 149件派对套装4.6星81评，节日派对用品已进入电商备货期（来源：Nestpath）"
+      ],
+      "trend_score": 60,
+      "trend_direction": "上升（事件驱动）",
+      "reason": "为什么是现在：Australia Day 1/26落在本预测窗口内，47天内可赶卡航/快铁与空运备货；Amazon AU吹龙/noisemaker细分多为2026年9月新上架的低评新品，而同场景的礼花炮已被PrimePure（1.97万评）占住，吹龙细分竞争稀疏；绿金澳队配色+30支大装可与白牌基础款区分。注意：ABA无该词收录（NO_DATA），需求为事件驱动型利基，已降权处理，实际动销以1/20-1/26一周脉冲为主，属短窗口强节奏品。",
+      "action": "定价：A$13.99（30支装，对Woolworths 2支装A$31.62形成明显平价）。采购：1688搜「派对吹龙 礼花筒 30支」，成本约¥9-12（A$1.9-2.5）。节奏：12/30前必须空运下单（10-15天到仓+上架，保证1/20前入仓），首单50件；1/26当周为峰值，过后不补。",
+      "competition": "竞争低且窗口新：Amazon AU在售吹龙类均为2026年9月上架新品、评论数少（数百条以内）；礼花炮类虽有PrimePure 1.97万评大卖家，但那是礼花炮细分，吹龙/noisemaker细分新品期竞争稀疏，无品牌集中。诚实提示：ABA无数据，需求强度靠事件驱动而非搜索趋势，动销风险高于packing cubes。",
+      "signal_scores": {
+        "trend": 60,
+        "gap": 78,
+        "profit": 88,
+        "final": 70,
+        "recommendation": "buy",
+        "profit_window": "售价A$13.99，佣金15%约A$2.10，FBA小标准件A$4.2，1688采购约¥9-12（A$1.9-2.5），单件净利A$5.2-5.7，毛利率37-41%；该insight未过ABA数据验证（NO_DATA），按规则保留但降权，trend_score已下调"
+      }
+    },
+    {
+      "keyword": "学生保温午餐包/便当保温袋",
+      "keyword_cn": "学生保温午餐包（铝箔牛津布双层）",
+      "amazon_keyword": "insulated lunch bag for school",
+      "search_1688": "跨境保温午餐包 牛津布 铝箔 批发",
+      "demand_signals": [
+        "ABA验证「insulated lunch bag」：月搜索8,246、Top3点击集中度仅21%（竞争分散）、排名环比+0.2%，三个开学品类验证词中唯一PASS的午餐包主词（来源：keyword_validate.py 2026-12-11，AU口径）",
+        "Amazon AU/本土渠道：Smash保温午餐包A$15为Amazon AU校园热销款（ozfinds 2026-12-01 Back to School专稿），b.box 2027新款午餐包系列11月初上市、配套保温午餐包A$39.95-44.95（来源：ozfinds、Sinchies/b.box官网）",
+        "需求调研信号：Mumpower 2026-11-26调研406名澳洲妈妈：52%愿为耐用午餐盒/水瓶多花钱、开学Top10品牌含Kmart/Target，「品质耐用+一站式采购」是明确痛点，白牌平替空间成立（来源：Retail World Magazine）",
+        "1688供应链：牛津布铝箔双层保温午餐包¥2.59-12.5，跨境亚马逊款现货、50件起批，单件轻小符合空运红线（来源：1688保温袋/牛餐袋市场页）"
+      ],
+      "trend_score": 75,
+      "trend_direction": "上升（开学季临近）",
+      "reason": "为什么是现在：澳洲各州Term 1于1月底-2月初开学，Back to School采购在Boxing Day后启动、开学前一周达峰（ozfinds 12月初已发2027开学专稿，b.box 11月已开售新系列，供给端提前1个月动作确认时间线）；ABA Top3点击集中度仅21%说明无品牌垄断，品牌款A$35-45与平价款A$15之间存在A$9-13白牌平替带；夏季高温场景还要求保冷，铝箔双层结构是刚需卖点。",
+      "action": "定价：A$13.99（对品牌款A$35-45打平替，贴近Smash A$15热销位）。采购：1688搜「跨境保温午餐包 牛津布 铝箔」，成本约¥10-12（A$2.1-2.5）。节奏：1/8前空运下单（10-15天到仓+上架，保1/29开学周前入仓），首单50件；开学周后看复购，若动销稳转常备款。",
+      "competition": "竞争中等偏分散：Smash/b.box/MontiiCo等品牌占校园心智（评论587-1,463条、4.9星），但Top3点击集中度21%无垄断；白牌在A$9-13价格带竞品评论普遍不足千条，差异化靠铝箔保冷+轻量+平价，注意购买率0.31%偏低，需靠开学节点驱动而非自然流量。",
+      "signal_scores": {
+        "trend": 75,
+        "gap": 70,
+        "profit": 85,
+        "final": 72,
+        "recommendation": "buy",
+        "profit_window": "售价A$13.99，佣金13%（家居厨房类）约A$1.82，FBA小标准件A$4.2，1688采购约¥10-12（A$2.1-2.5），单件净利A$5.3-5.8，毛利率38-41%，达标20%+"
+      }
+    }
+  ],
+  "trend_forecast": "① 1月中（1/8-1/14）「新年出行收纳」窗口：驱动事件=圣诞-新年长假后澳洲国内旅游、露营与公路旅行进入高峰，行李箱分类收纳需求处于全年高位，ABA「packing cubes」月搜16,260且环比+0.2%确认上行。品类方向=压缩收纳方格3-4件轻量套装、行李箱内分类小包。最晚空运下单死线12/18（空运10-15天+入仓上架约3周，12/18下单可保证1月中旬窗口前入仓开卖）。② 1月下旬（1/15-1/21）「Australia Day备战周」窗口：驱动事件=1/26澳大利亚日临近，本土派对渠道（Ronis/Woolworths）节前集中铺货，社交分享与后院BBQ海滩聚会采购启动，Amazon AU吹龙类新品处于竞争稀疏期。品类方向=派对吹龙/礼花吹笛30支装、澳队绿金配色节日小件。最晚空运下单死线12/25。③ 1月底（1/22-1/28）「Australia Day峰值周」窗口：驱动事件=1/26公共假期当天+前后周末聚会，节日派对用品需求到达单点峰值，是派对小件全年最强一周。品类方向=派对吹龙/礼花、节日装饰补充件。最晚空运下单死线1/1（此窗口紧邻峰值，12/25前下单最稳，1/1为理论死线，过线不建议追）。④ 1月底-2月初（1/29-2/4）「Back to School开学季」窗口：驱动事件=澳洲各州Term 1于1月底-2月初开学，午餐包、水瓶、文具采购在Boxing Day后启动、开学前一周达峰，Mumpower调研确认52%家长愿为耐用午餐用品多花钱。品类方向=保温午餐包、文具收纳小件。最晚空运下单死线1/8。⑤ 2月上中旬（2/5-2/11）「开学延续+夏季尾季」窗口：驱动事件=开学后补充购买与换购需求，叠加2月夏季BBQ/露营尾季的户外旅行配件长尾，packing cubes等旅行收纳仍有复购。品类方向=旅行收纳、保温午餐包补充色、户外轻小件。最晚空运下单死线1/15。以上窗口均按空运10-15天+入仓上架约3周倒推死线，过线窗口不写入以免误导采购。"
+}
