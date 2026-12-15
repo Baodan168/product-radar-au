@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T07:10:00+08:00",
+  "scan_date": "2026-12-16",
+  "scan_time": "07:10 CST",
+  "summary": "周三轮换方向=花园园艺+汽车配件，产出3条insight，覆盖3个不同主品类（反光驱鸟盘/陶瓷蜜蜂饮水器/车载垃圾袋），均未在近14天推荐历史中出现。数据验证：3个候选词ABA均无收录（NO_DATA），按AU口径放宽规则——因每条均有≥3条其他来源真实信号（Amazon榜单streak+本土零售在售+1688货源），全部保留但trend_score降权10-15分，本条汇总已注明「未过数据验证」。榜单趋势摘要显示：反光驱鸟盘（streak 3天）、陶瓷蜜蜂饮水器（NHR Garden #1/#2）连续上榜，为今日深挖主线；车载方向由Amazon Automotive榜单+Kmart在售交叉验证。1688货源三方向均确认：驱鸟彩带¥10-25、瓷质鸟食罐¥2-12、折叠挂式车载垃圾袋¥4.8-9.8。利润按Lee硬成本口径（佣金+FBA A$4.2+采购）测算，利润率均32%+，符合20%+红线。",
+  "insights": [
+    {
+      "keyword": "reflective bird scare discs",
+      "keyword_cn": "反光驱鸟盘（3只挂串装）",
+      "amazon_keyword": "reflective bird scare discs outdoor",
+      "search_1688": "驱鸟彩带 双面反光 闪光彩条 跨境 批发",
+      "demand_signals": [
+        "Amazon AU Garden榜Hot New Releases #16、Backyard Birding & Wildlife畅销榜#13，OFFO 3.8星126评，trend_digest显示连续上榜3天（streak 3）——来源：Amazon AU榜单快照trend_digest.json 2026-12-16",
+        "BIG W在售反光驱鸟盘16片装A$35.95（Auunite品牌），本土大卖场验证真实需求——来源：bigw.com.au 2026-12-16搜索",
+        "专业驱鸟站birdspikes.net.au/birdspikes.au在售同款53cm挂串A$13.20，注明需求旺盛需5-7天交付——来源：birdspikes.net.au",
+        "Bunnings在售Reflecta Twists反射驱鸟带6支装A$10.44，建材连锁覆盖花园驱鸟刚需——来源：bunnings.com.au Pest Deterrent类目",
+        "1688跨境驱鸟彩带¥10-25有现货、义乌购风力反光驱鸟器¥10-25多规格库存充足——来源：1688/义乌购 2026-12-16搜索"
+      ],
+      "trend_score": 76,
+      "trend_direction": "上升（南半球夏末鸟类活跃期，驱鸟需求12-2月为年内高峰，圣诞后庭院维护叠加）",
+      "reason": "为什么是现在：澳洲12-2月夏季是鸟类繁殖与觅食最活跃的时段，果树、菜地、阳台受鸟害最严重；Amazon AU榜单连续3天上榜+BIG W/Bunnings/专业驱鸟站三家本土渠道同时在售，需求为真实本土趋势而非平台内流量假信号。OFFO同类款仅126评且评分3.8（差评集中于'鸟不害怕'），说明产品功能成立但体验有差异化空间（可加铃铛声/更大反射面/多串组合）。",
+      "action": "定价A$12.99（3只挂串装，卡价格带中位）；1688采购关键词「驱鸟彩带 反光 双面 跨境」或「风力驱鸟器 反光」，采购价按¥12/套测算（≈A$2.5）；卖点主打360°旋转+双面镜面反射+免工具悬挂。",
+      "competition": "中等偏弱：OFFO品牌一家独大（126评3.8星），其余为无评新品；BIG W/Bunnings为本土渠道不直接竞争Amazon流量。差异化机会：组合装（6只）+加铃铛提升惊吓效果，可规避OFFO差评痛点。",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 70,
+        "profit": 90,
+        "final": 76,
+        "recommendation": "推荐",
+        "profit_window": "A$12.99，硬成本利润率约33%（佣金15%+A$4.2 FBA+采购A$2.5）"
+      }
+    },
+    {
+      "keyword": "ceramic bee watering station",
+      "keyword_cn": "陶瓷蜜蜂饮水器（4件花园插桩装）",
+      "amazon_keyword": "ceramic bee watering station garden",
+      "search_1688": "瓷质鸟食罐 陶瓷喂鸟器 蜜蜂饮水器 批发",
+      "demand_signals": [
+        "Amazon AU Garden榜Hot New Releases #2（6件装A$29.99，5星4评）+ Backyard Birding & Wildlife畅销榜#1，上市即登顶——来源：Amazon AU榜单快照trend_digest.json 2026-12-16",
+        "Amazon AU同类4件装ASIN B0HGBF819F在售A$11.99、3.5星9评，价格带贴近我方目标区间——来源：Amazon AU商品页",
+        "ABC Gardening Australia 2026-10-23节目《New Drinking Hole》专题教学蜜蜂/鸟类饮水点设置，本土主流媒体推动授粉昆虫养护话题——来源：abc.net.au",
+        "happyvalleyseeds.com.au发布蜜蜂饮水站指南（浅盘+碎石结构），澳洲园艺内容生态持续产出该方向内容——来源：happyvalleyseeds.com.au",
+        "1688瓷质鸟食罐/陶瓷喂鸟器¥2-12有多家工厂现货，义乌购悬挂式喂鸟器¥12-16.97——来源：1688 wiki/义乌购 2026-12-16搜索"
+      ],
+      "trend_score": 72,
+      "trend_direction": "上升（授粉季12-2月为蜜蜂饮水需求高峰，圣诞花园礼物场景叠加）",
+      "reason": "为什么是现在：澳洲夏季蜜蜂高频采水散热，园艺内容（ABC节目、种子站指南）近期集中推广蜜蜂饮水点，带动消费品搜索；该品类在Amazon AU是新品类（6件装上市不足2个月即登NHR #2+畅销榜#1），供给端几乎无成熟中国卖家，属于早期卡位窗口。需注意陶瓷件FBA破损率与重量，建议选4件轻小装（约160g）并要求供应商加强防震包装。",
+      "action": "定价A$11.99（4件装插桩款，卡价格带低位）；1688采购关键词「瓷质鸟食罐 陶瓷 喂鸟器」或「陶瓷蜜蜂饮水器」，采购价按¥8/套测算（≈A$1.67）；卖点主打多彩釉面+插桩免安装+授粉昆虫友好。",
+      "competition": "极弱：Amazon AU仅2个在售ASIN（4评/9评），无品牌集中度问题，属于品类早期蓝海；本土Kmart/Bunnings暂未见同类陶瓷款在售，Amazon先行者优势窗口明确。风险点：陶瓷易碎、FBA破损率需用防震内衬控制。",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 85,
+        "profit": 88,
+        "final": 72,
+        "recommendation": "推荐（需控制破损率）",
+        "profit_window": "A$11.99，硬成本利润率约36%（佣金15%+A$4.2 FBA+采购A$1.67）"
+      }
+    },
+    {
+      "keyword": "car trash can with lid",
+      "keyword_cn": "车载垃圾袋（椅背挂式折叠带盖款）",
+      "amazon_keyword": "car trash can with lid",
+      "search_1688": "车载垃圾袋 折叠 挂式 椅背 批发",
+      "demand_signals": [
+        "Amazon AU硅胶车载垃圾桶（Garoopion）4.4星858评且曾断货（2026-12-10观察），需求旺盛供给不稳——来源：Amazon AU商品页B0D4QV7S69",
+        "Amazon AU『car gadgets』搜索页明示『Best Seller in Automobile Garbage Cans』，品类为官方认可热销方向——来源：Amazon AU搜索页 2026-12-16",
+        "Kmart在售Pop Up Bin车载弹出垃圾袋A$6、4.7星12评，本土大众零售验证刚需——来源：kmart.com.au",
+        "youi.com.au与snaggit.com.au 2026年车载配件导购均将车载垃圾桶列为车内必备收纳——来源：youi.com.au / snaggit.com.au 2026年文章",
+        "1688折叠挂式车载垃圾袋¥4.8-9.8（600件起批）、硅胶杯式¥10-11.5、一次性粘贴款¥0.65-3.7均有现货——来源：1688/义乌购/chinagoods 2026-12-16搜索"
+      ],
+      "trend_score": 70,
+      "trend_direction": "稳定向上（12-2月澳洲暑期自驾高峰，车内收纳需求全年刚需+暑期强化）",
+      "reason": "为什么是现在：澳洲12-2月是自驾游/公路旅行高峰，车内垃圾收纳为高频刚需；Amazon AU品类Best Seller曾断货说明供给端不稳定，存在切入机会；Kmart A$6低价款4.7星验证需求后，Amazon价格带A$9.99带盖升级款（防漏防臭+带盖）有明确差异化空间。1688货源成熟（多家工厂、起订量低），供应链风险最低的一条。",
+      "action": "定价A$9.99（椅背挂式折叠带盖款）；1688采购关键词「车载垃圾袋 折叠 挂式 椅背」或「车用垃圾桶 折叠 防水」，采购价按¥5/套测算（≈A$1.04）；卖点主打免安装挂带+防漏内胆+带盖防异味。",
+      "competition": "中等：Amazon AU该品类有2个头部ASIN（858评/1.3K评），品牌集中度中等（Garoopion/Mumoo Bear等），但头部存在断货与低评分（Mumoo Bear 3.1星）痛点；Kmart仅售无盖低价款，带盖升级款有空间。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 65,
+        "profit": 92,
+        "final": 70,
+        "recommendation": "推荐",
+        "profit_window": "A$9.99，硬成本利润率约33%（佣金15%+A$4.2 FBA+采购A$1.04）"
+      }
+    }
+  ],
+  "trend_forecast": "① 1月中旬（第4周，约1/12起）：圣诞后庭院整理与夏末花园养护启动，驱鸟盘与陶瓷蜜蜂饮水器需求延续。驱动事件：圣诞后花园维护+1月花园换季备货。品类方向：反光驱鸟盘、陶瓷蜜蜂饮水器。最晚空运下单死线12/22（1/12倒推3周）。② 1月下旬至2月初（第5-6周，约1/19-2/2）：澳洲暑期自驾与公路旅行高峰，车内收纳刚需走强，车载垃圾袋进入年内需求高位。驱动事件：暑期出行高峰（12-2月）。品类方向：椅背挂式折叠车载垃圾袋（带盖防漏款）。最晚空运下单死线12/29（1/19倒推3周），赶2月初入仓承接春节前后自驾订单。③ 2月中旬（第8周，约2/9起）：夏末BBQ与花园养护收尾，驱鸟需求进入第二波（鸟类2月仍活跃、果树防鸟持续），蜜蜂饮水器为春季（9月）授粉季前的预热补货窗口。驱动事件：夏末花园养护收尾+春季园艺前置备货。品类方向：反光驱鸟盘（组合装）、陶瓷蜜蜂饮水器。最晚空运下单死线1/19（2/9倒推3周）。以上窗口均按空运10-15天+入仓上架约3周倒推，过线窗口不再写入以免误导采购。"
+}
