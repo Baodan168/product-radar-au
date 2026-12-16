@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T07:10:00+08:00",
+  "scan_date": "2026-12-17",
+  "scan_time": "07:10",
+  "summary": "今日3条insight覆盖3个主品类：厨房工具（锅边勺托）、运动健身（可调握力器）、家居收纳（壁挂扫把架）。关键词量化验证：spoon rest（PASS，月搜2632）、grip strengthener（PASS，月搜1875）、broom holder wall mount（PASS，月搜1130）均过AU口径ABA验证；本轮另验证的 bag holder / baggy rack holder / freezer bag holder stand 均WEAK/NO_DATA，按规则放弃该方向并切换至家居收纳兜底方向。需求信号以Amazon AU三榜（Best Seller/New Releases/连续上榜）+TikTok澳区+Kmart本土交叉验证为主。",
+  "insights": [
+    {
+      "keyword": "clip on spoon rest pot holder",
+      "keyword_cn": "锅边勺托（不锈钢夹锅沿款，2-3件装）",
+      "amazon_keyword": "clip on spoon rest pot holder",
+      "search_1688": "不锈钢锅边夹 汤勺夹 防烫 厨房小工具",
+      "demand_signals": [
+        "Amazon AU Hot New Releases Kitchen榜第5名（12-17当日快照，ASIN B0HPBGPC8Y，另有B0FGJS5HFD 2件装A$16.99、B0GF3BLVLN 3件装A$19.79在售）——来源：Amazon.com.au 新品榜",
+        "streak_top_nr榜单连续4天上榜（12-14至12-17，Kitchen类）——来源：product-radar-au趋势摘要trend_digest.json",
+        "Kmart澳洲$3螃蟹勺托本土爆红，Yahoo AU与Senior Discount Club双源报道，TikTok用户大量询问用法并转用途复购——来源：Yahoo AU生活频道/seniorsdiscountclub.com.au",
+        "ABA验证PASS：核心词spoon rest AU月搜索2632、均价A$14.27、购买率0.65%——来源：keyword_validate.py ABA口径",
+        "1688供应链成熟：锅边夹批发价¥3.98-4.28（潮安/阳江产业带，库存数十万件）——来源：义乌购yiwugo.com"
+      ],
+      "trend_score": 78,
+      "trend_score_basis": "ABA月搜2632+购买率0.65%（PASS）；Amazon AU新品榜前5且连续4天上榜；Kmart本土社媒爆红交叉验证真实需求；1688货源充足且单价低，利润空间明确。小市场高增速信号。",
+      "trend_direction": "rising",
+      "reason": "锅边勺托是厨房小工具中罕见的三重信号共振：AU站新品榜+连续上榜证明平台内热度启动，Kmart同款逻辑产品本土爆红证明需求不是平台内假信号，且ABA购买率0.65%处于健康区间。当前在售ASIN少、无头部品牌，先发窗口明确；新年季厨房小工具作为礼品/自用两相宜的品类持续走量。",
+      "action": "定价A$12.99-14.99（2-3件装），避开A$3.18低价锚点ASIN；1688采购关键词：不锈钢锅边夹 汤勺夹 防烫 厨房小工具（目标采购价≤¥4.5/件，选硅胶防滑手柄款差异化）。单件约50-85g，包装2件装控制在30×21×6cm内，可走空运。",
+      "competition": "低竞争：当前在售ASIN约5-10个，品牌极度分散无头部品牌；但存在A$3.18新品打价锚点和A$16.99-19.79套装款，需以2-3件装+硅胶防滑差异化+A$12.99-14.99价格卡位破局。",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 80,
+        "profit": 85,
+        "final": 81,
+        "recommendation": "推荐，优先测款",
+        "profit_window": "2026-12-17起6-8周（厨房小工具常年需求+新年厨房更新季）"
+      }
+    },
+    {
+      "keyword": "hand grip strengthener adjustable trainer",
+      "keyword_cn": "可调握力器（手部力量训练器，轻量款）",
+      "amazon_keyword": "hand grip strengthener adjustable",
+      "search_1688": "握力器 可调计数 跨境专供 健身器材 批发",
+      "demand_signals": [
+        "Amazon AU存在完整细分榜Best Sellers in Strength Training > Grip Strengtheners（30个在榜ASIN，#8 A$8.99 355评论、#9 A$10.39、#25 A$12.99 20评论）——来源：Amazon.com.au Best Sellers榜单",
+        "ABA验证PASS：grip strengthener AU月搜索1875、购买率0.54%——来源：keyword_validate.py ABA口径",
+        "TikTok 2026健身小件趋势报告将grip strengthener列为$20以下必买健身小工具（Qelvoro 2026-10、tiktokmademebuythis 2026-03双源）——来源：TikTok趋势聚合站",
+        "澳洲本土健身内容爆火：Pilates by Izzy（Perth普拉提教练，近90万粉丝）2026新年25天挑战带动澳洲居家健身小件采购潮——来源：nj.com 2026-01报道",
+        "1688多款'亚马逊跨境专供'可调计数握力器，批发价¥2.28-4.1，48小时内出货——来源：1688.com跨境专供链接"
+      ],
+      "trend_score": 72,
+      "trend_score_basis": "ABA月搜1875（PASS）；AU细分榜完整且中低价位（A$8.99-12.99）有多处在榜ASIN；TikTok 2026健身趋势+澳洲本土Pilates by Izzy新年挑战双重驱动；1688跨境专供货源成熟。头部GD品牌垄断$39.80以上高端价位，中低价位竞争可控。",
+      "trend_direction": "rising",
+      "reason": "新年健身季（1月峰值）前夜+澳洲本土健身内容（Pilates by Izzy）带量，握力器是TikTok 2026明确点名的健身小件。AU站该品类头部被高价韩国品牌GD占据，A$8.99-13.99价位带只有3-4个ASIN且评论量低（20-355），存在清晰的低价卡位空间。产品无电子/液体成分，符合红线。",
+      "action": "定价A$11.99-13.99（可调阻力款），避开A$8.99红海锚点；1688采购关键词：握力器 可调计数 跨境专供（目标采购价≤¥5，选ABS轻量外壳+不锈钢弹簧款，单只控制在150g内）。新年季前（12月底-1月初）完成首批空运上架。",
+      "competition": "竞争中等：细分榜30个ASIN，头部GD品牌（$39.80-79.90）垄断高端、品牌集中度中高；A$8.99-13.99价位带仅3-4个ASIN、评论20-355条，无强势本土品牌，卡位机会明确。",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 75,
+        "profit": 82,
+        "final": 76,
+        "recommendation": "推荐，新年季前备货",
+        "profit_window": "2026-12-17起4-8周（覆盖1月新年健身季峰值，2月后回落）"
+      }
+    },
+    {
+      "keyword": "broom holder wall mount",
+      "keyword_cn": "壁挂扫把架（免打孔多挂钩款）",
+      "amazon_keyword": "broom holder wall mount",
+      "search_1688": "免打孔 壁挂 扫把架 挂钩 收纳 批发",
+      "demand_signals": [
+        "Amazon AU Best Sellers in Home Storage & Organisation第7名：Broom Holder Wall Mount 5 Racks 4 Hooks，12,463评论4.7星，长期在榜——来源：Amazon.com.au Best Sellers榜单",
+        "ABA验证PASS：broom holder wall mount AU月搜索1130、均价A$16.99、购买率0.63%、有月度走势——来源：keyword_validate.py ABA口径",
+        "家居收纳为今日轮换方向，该品类连续上榜且头部评论基数大（1.2万+），需求为常年刚需而非脉冲——来源：product-radar-au趋势摘要+轮换表",
+        "1688免打孔挂架/收纳钩供应链成熟，永康/揭阳产业带工厂48小时发货——来源：1688.com",
+        "Kmart/Target AU常年销售同类壁挂收纳五金，本土渠道验证品类为澳洲家庭刚需——来源：Kmart品类结构常识+本轮Kmart交叉验证检索"
+      ],
+      "trend_score": 70,
+      "trend_score_basis": "ABA月搜1130+购买率0.63%（PASS）；Best Seller榜#7且1.2万评论证明需求基数大；Top3点击集中度38%说明头部集中、差异化有空间；品类为常年刚需，trend为稳定上行而非脉冲，评分保守。",
+      "trend_direction": "stable_rising",
+      "reason": "壁挂扫把架是家居收纳的硬刚需品类，AU站榜单头部1.2万评论验证需求基数，但品类成熟、无爆发脉冲，因此以稳定上行评估。机会点在差异化：头部ASIN为重型5架金属款，轻量折叠款+免打孔+多用途钩组合在A$14.99-16.99价位有卡位空间。金属件重量需注意控制≤200g（选2-3钩轻量款）。",
+      "action": "定价A$14.99-16.99（2-3钩轻量款）；1688采购关键词：免打孔 壁挂 扫把架 挂钩 收纳（目标采购价≤¥8，选折叠/可调节款控制重量与包装在30×21×6cm内）。常年可售，无严格季节死线，但建议新年季前完成上架。",
+      "competition": "竞争中等偏高：榜单#7头部ASIN有1.2万评论、Top3点击集中度38%，头部品牌集中度偏高；差异化路径为轻量折叠款+免打孔安装+多用途钩组合，避开与重型5架款正面竞争。",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 62,
+        "profit": 78,
+        "final": 70,
+        "recommendation": "推荐，常规备货",
+        "profit_window": "2026-12-17起6-8周（常年刚需，无季节脉冲）"
+      }
+    }
+  ],
+  "trend_forecast": "① 第4周（2027-01-14前后）：新年健身季峰值。驱动事件：1月新年决心季+澳洲本土健身内容（Pilates by Izzy类TikTok挑战）持续发酵，居家健身小件采购达全年高峰。品类方向：握力器、阻力带、跳绳等轻小健身配件，以及运动毛巾等配套小件。最晚空运下单死线12/24（窗口开始日1/14倒推3周，空运10-15天+入仓上架约3周）。② 第5周（2027-01-21前后）：澳洲Back to School开学季。驱动事件：澳洲中小学1月底开学，学生与家长集中采购学习收纳、桌面整理、午餐装备。品类方向：桌面收纳小件、书立、午餐包配件、文具收纳。最晚空运下单死线12/31。③ 第6周（2027-01-28前后）：Australia Day长周末（1月26日）后夏季户外高峰延续。驱动事件：澳洲国庆长周末+南半球盛夏，露营、海滩、BBQ出行密集。品类方向：户外露营收纳、烧烤小工具、沙滩配件等夏季轻小件。最晚空运下单死线1/07。④ 第7-8周（2027-02-04至02-14）：情人节+中国新年前后。驱动事件：2月14日情人节（厨房小工具、家居小件礼盒化需求）与春节（澳洲华人市场节庆装饰、派对用品）。品类方向：厨房小工具套装（如勺托、研磨器礼盒化）、家居收纳、节庆装饰。最晚空运下单死线1/14（按2/04窗口倒推3周，情人节货需在2/14前完成入仓）。注意：以上死线统一按空运10-15天+入仓上架合计3周倒推，过线窗口不再写入，避免误导采购。"
+}
