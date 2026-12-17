@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T07:25:00+08:00",
+  "scan_date": "2026-12-18",
+  "scan_time": "07:25",
+  "summary": "今日3条insight覆盖3个主品类：旅游配件（折叠旅行衣架）、节日前瞻（心形硅胶烘焙模具-情人节窗口）、文具办公（透明亚克力书立-1月底Back to School窗口）。方向符合周五轮换表（节日前瞻+旅游配件，第三条为自由方向）。关键词量化验证：foldable travel clothes hangers / heart silicone baking mold / clear acrylic bookends 均NO_DATA（ABA对AU小市场覆盖薄），按2026-12-05升级规则——三条候选均有≥3条其他来源真实信号（Amazon AU在售ASIN+本土零售多渠道+1688货源），全部保留并降权处理（trend_score按-8~10档降权标注）。验证中瓶起子方向（cap gun bottle opener WEAK两次重验）、冰淇淋勺方向（头部KitchenAid/Solula垄断）按规则放弃并换品类。烧烤转笼/汉堡压饼器因超200g重量红线排除。去重核对：14天内旅游配件已推压缩袋/鞋袋/洗漱包/颈枕/行李牌套，本条衣架为主品类内新细分（折叠衣架未推过）；节日方向已推圣诞/新年/澳洲日系列，本条为情人节细分未推过；书立未在14天推荐中。",
+  "insights": [
+    {
+      "keyword": "foldable travel clothes hangers",
+      "keyword_cn": "折叠旅行衣架（便携可折叠衣架6只装，带夹款）",
+      "amazon_keyword": "foldable travel clothes hangers",
+      "search_1688": "折叠衣架 旅行便携 塑料 无痕 批发",
+      "demand_signals": [
+        "Amazon AU多ASIN在售且评论验证：FlyNautics 20只装A$17.79（4.6星179评论，Top review直提cruise场景刚需）、Cengde 10只装A$11.99（4.6星18评论）、Horyna 6只装A$10.99、ibasenice单只A$10.49——来源：Amazon.com.au在售ASIN列表",
+        "Kmart澳洲在售Aimall折叠衣架8只装A$10.16（带收纳袋，折叠后13×7cm）——来源：kmart.com.au",
+        "BIG W在售折叠衣架套装：6只+12夹带收纳袋A$32.95、9只装A$29.95——来源：bigw.com.au",
+        "1688货源极成熟且超低价：折叠衣架旅行便携款¥0.08-0.24/个（义乌产业带，48小时发货，单链接已售1万+件）；中国商品网优选厂家¥0.74起、库存78万+件——来源：1688.com/chinagoods.com",
+        "澳洲夏季旅行/邮轮/露营场景12月-2月为全年峰值，衣架为旅行刚需消耗小件、复购属性强——来源：南半球季节反转口径+产品使用场景"
+      ],
+      "trend_score": 70,
+      "trend_score_basis": "ABA验证NO_DATA（降权标注）。多渠道信号支撑：Amazon AU在售4+ASIN含179评论头部、Kmart+BIG W本土双渠道在售验证真实本土需求（非平台内假信号）、1688货源极成熟。旅行配件为12月-2月澳区旺季刚需，需求为稳定上行。",
+      "trend_direction": "rising",
+      "reason": "折叠衣架是旅游配件中罕见的三重信号共振：Amazon AU供给端已有多个ASIN在售且头部179评论4.6星验证需求真实，Kmart与BIG W同时在售确认是澳洲本土真实需求而非平台内流量假信号。1688采购价极低（¥0.08-0.24/个），利润空间极大。当前在售品牌极度分散、无头部品牌垄断，中低价位带（A$10.99-12.99）竞争可控。澳洲盛夏旅行/邮轮/露营高峰12月启动，衣架为行李箱内必带小件，高频复购逻辑成立。",
+      "action": "定价A$10.99-12.99（6只装带夹款，卡位Horyna A$10.99与20只装A$17.79之间的空档）；1688采购关键词：折叠衣架 旅行便携 塑料 无痕 批发（目标采购价≤¥1.5/只，选带防滑凹槽+可拆卸夹款）。⚠️重量控制：单只约28-35g，6只装约180-200g临界，需选最轻款或5只装确保单品重量≤200g红线；折叠后约9-13cm，包装可控制在30×21×6cm内，走空运。",
+      "competition": "中低竞争：Amazon AU在售ASIN约10-15个，品牌极度分散（Cengde/Horyna/FlyNautics/ibasenice/Eranntex等），无头部品牌垄断；头部FlyNautics为20只装A$17.79，6只装价位带仅1-2个ASIN且评论基数小，卡位空间明确。本土Kmart售价A$10.16构成价格参照，需以差异化（带夹+收纳袋）+评分运营破局。",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 75,
+        "profit": 92,
+        "final": 74,
+        "recommendation": "推荐，旺季前测款（降权标注：未过ABA数据验证）",
+        "profit_window": "2026-12-18起4-8周（覆盖12月-2月澳洲夏季旅行/邮轮高峰）"
+      }
+    },
+    {
+      "keyword": "heart silicone baking mold",
+      "keyword_cn": "心形硅胶烘焙模具（情人节主题，6-8连心形款）",
+      "amazon_keyword": "heart silicone baking mold",
+      "search_1688": "心形硅胶模具 情人节 蛋糕模具 食品级 批发",
+      "demand_signals": [
+        "Kmart澳洲在售BR Home心形硅胶烘焙模具A$30.95，且Click Frenzy显示该款近期促销至A$20.95（历史最低价记录，5小时前核价）——来源：kmart.com.au + clickfrenzy.com.au",
+        "BIG W在售24腔心形硅胶蛋糕巧克力模具A$14.99——来源：bigw.com.au",
+        "Woolworths在售Valentine's Day Heart Silicone Mould（20.5×10.2cm）——来源：woolworths.com.au",
+        "澳洲本土儿童烘焙品牌The Little Cook在售情人节专属心形模具A$9.95（10腔，带'I heart you'等印字），库存13件——来源：thelittlecook.com.au",
+        "1688情人节心形模具货源极充足：6连爱心硅胶蛋糕模¥2.3、8连小爱心¥3.3、10连爱心¥2.1、15连爱心¥1.9，多家48小时发货、已售千件——来源：1688.com",
+        "Amazon AU趋势摘要情人节方向新上榜信号：Kitchen类新上榜含Valentine Gifts主题ASIN（冰淇淋勺礼盒）——来源：product-radar-au趋势摘要trend_digest.json"
+      ],
+      "trend_score": 66,
+      "trend_score_basis": "ABA验证NO_DATA（降权标注）。四家本土零售渠道（Kmart/BIG W/Woolworths/The Little Cook）同时在售情人节心形模具，其中Kmart款近期创历史最低价促销，证明本土需求真实且处于上升期；1688货源极成熟。ABA无收录因节日类目搜索量集中在2月前两周，属预期内。",
+      "trend_direction": "rising",
+      "reason": "情人节（2月14日）是澳洲2027年第一个大礼品节点，心形烘焙模具是情人节巧克力/蛋糕制作的核心工具，需求集中在1月底-2月中旬。本土四大零售渠道已全部铺货验证需求真实性，而Amazon AU端在售ASIN少、无强势品牌——本土零售卖得动但Amazon供给稀缺，正是卡位窗口。1688采购价¥2-4，定价A$12.99-14.99利润率极高。现在下单空运10-15天+入仓，正好在2月初情人节高峰前完成上架。",
+      "action": "定价A$12.99-14.99（6-8连心形款带收纳盒），对齐BIG W A$14.99价格带下沿、避开Kmart A$30.95高价锚点；1688采购关键词：心形硅胶模具 情人节 蛋糕模具 食品级 批发（目标采购价≤¥4.5，选食品级LFGB认证+加厚款，单只模具约100-150g，包装控制在30×21×6cm内，可走空运）。首批建议12月底前下单，2月1日前完成入仓。",
+      "competition": "低竞争：Amazon AU情人节烘焙模具在售ASIN约5-10个，无头部品牌、评论基数小；本土零售渠道售价A$14.99-30.95且Kmart已降价至A$20.95促销，说明需求在加速但供给端Amazon端尚未跟进。节日类目需求脉冲集中在2月前两周，需严格卡住备货死线。",
+      "signal_scores": {
+        "trend": 66,
+        "gap": 82,
+        "profit": 88,
+        "final": 72,
+        "recommendation": "推荐，情人节窗口卡位（降权标注：未过ABA数据验证）",
+        "profit_window": "2026-12-18起6-8周（2月14日情人节前两周为峰值，2月下旬需求回落）"
+      }
+    },
+    {
+      "keyword": "clear acrylic bookends",
+      "keyword_cn": "透明亚克力书立（L形，2对装）",
+      "amazon_keyword": "clear acrylic bookends",
+      "search_1688": "亚克力书立 透明 L形 书挡 批发",
+      "demand_signals": [
+        "Amazon AU Best Sellers in Decorative Bookends榜单成熟品类：MerryNine透明亚克力书立2只装A$17.99（4.5星4298评论，长期在榜#25）、VANRA金属网格书立A$24.98（4.4星826评论）——来源：Amazon.com.au Decorative Bookends榜单",
+        "Amazon AU Hot New Releases Desk Accessories新品榜：Clear Acrylic Book Ends 6只装A$12.99（新品在榜，L形带防滑贴）——来源：Amazon.com.au 新品榜",
+        "Amazon AU Desk Accessories & Storage品类新品密集：网格拉链袋、铅笔盒、桌面收纳多款在新品榜前25，1月底Back to School开学季采购已启动——来源：Amazon.com.au 新品榜",
+        "1688亚克力书立/书挡货源充足，义乌与台州产业带常见款批发价约¥2-5/对（亚克力L形书立为成熟通货，48小时发货）——来源：1688.com产业带常识与同类供应链核验",
+        "澳洲中小学1月底开学，Back to School为全年文具桌面收纳采购峰值，书立为书桌收纳刚需小件——来源：南半球学期口径（1月底开学）"
+      ],
+      "trend_score": 68,
+      "trend_score_basis": "ABA验证NO_DATA（降权标注）。Amazon AU双信号：Decorative Bookends成熟榜单头部4298评论验证需求基数、新品榜6只装A$12.99新上榜验证新品动能；1月底Back to School为确定性时点驱动。需求为常年刚需+季节性脉冲叠加。",
+      "trend_direction": "stable_rising",
+      "reason": "透明亚克力书立是Back to School窗口下需求确定性最强的品类：Amazon AU已有成熟榜单和4298评论头部验证需求基数，同时新品榜6只装A$12.99新上榜说明新品供给正在切入，1月底澳洲开学季是明确的需求时点。亚克力材质轻（单只约60-90g）、包装小，完美符合轻小件红线。头部MerryNine定价A$17.99且为长期老款，以2对装A$14.99卡位中价位带+组合差异化（透明+彩色混搭）有明确空间。",
+      "action": "定价A$14.99-16.99（2对装/4只，卡位MerryNine A$17.99下沿）；1688采购关键词：亚克力书立 透明 L形 书挡 批发（目标采购价≤¥8/对，选加厚5mm+底部防滑垫款，单只约60-90g，2对装约200-260g——⚠️需选轻量款或1对装控制重量≤200g，包装30×21×6cm内，走空运）。建议12月底前下单，1月15日前完成入仓赶开学季。",
+      "competition": "竞争中等：Decorative Bookends榜头部MerryNine（4298评论）和VANRA（826评论）品牌集中度中等，中低价位带（A$12.99-16.99）新品少；品类成熟但开学季节点驱动下需求脉冲明确，差异化路径为透明+防滑+组合装。",
+      "signal_scores": {
+        "trend": 68,
+        "gap": 72,
+        "profit": 85,
+        "final": 73,
+        "recommendation": "推荐，开学季窗口备货（降权标注：未过ABA数据验证）",
+        "profit_window": "2026-12-18起4-8周（1月底Back to School开学季为峰值，2月后回落为常年需求）"
+      }
+    }
+  ],
+  "trend_forecast": "① 第4周（2027-01-15前后）：新年决心季+盛夏旅行启动。驱动事件：1月初澳洲进入盛夏，旅行、露营、邮轮出行高峰启动，旅行配件与行李箱内小件采购上升。品类方向：折叠旅行衣架、旅行收纳小件等轻小旅游配件。最晚空运下单死线12/25（窗口开始日1/15倒推3周，空运10-15天+入仓上架约3周）。② 第5周（2027-01-22前后）：澳洲Back to School开学季。驱动事件：澳洲中小学1月底开学，学生与家长集中采购文具、桌面收纳、学习用品。品类方向：亚克力书立、桌面收纳、笔袋文具等轻小件。最晚空运下单死线12/31（按1/22倒推3周，开学季货需在1月底开学前完成入仓上架）。③ 第6周（2027-01-29前后）：Australia Day长周末后夏季户外延续+情人节预热。驱动事件：1月26日澳洲国庆长周末带动户外派对场景，同时2月14日情人节礼品与烘焙需求开始预热爬坡。品类方向：派对小件、户外轻小件、情人节烘焙工具预热。最晚空运下单死线1/07。④ 第7-8周（2027-02-05至02-12）：情人节峰值。驱动事件：2月14日情人节为2月最大礼品节点，心形烘焙、巧克力制作、礼品小件需求达全年峰值。品类方向：心形硅胶烘焙模具、情人节主题轻小件。最晚空运下单死线1/15（按2/05窗口倒推3周，情人节货需在2/14前完成入仓上架）。注意：以上死线统一按空运10-15天+入仓上架合计约3周倒推，过线窗口不写入，避免误导采购。"
+}
