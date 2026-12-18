@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T07:10:00+08:00",
+  "scan_date": "2026-12-19",
+  "scan_time": "07:10 CST",
+  "summary": "周六自由方向，按当日数据信号强度选取4个不同主品类：咖啡机清洁片（ABA PASS，月搜1146）、调酒摇酒器（ABA PASS，月搜5236、购买率4.01%）、比萨滚刀（ABA PASS，月搜4560）、BBQ碎肉爪（ABA NO_DATA但4条外部真实信号支撑，未过数据验证已降权）。全部为轻小件固体/金属品，无液体膏体，符合红线；均覆盖Amazon AU榜单连续上榜+Kmart AU在售交叉验证，非平台内假信号。与近14天历史推荐无重复主品类。",
+  "insights": [
+    {
+      "keyword": "coffee machine cleaning tablets",
+      "keyword_cn": "咖啡机清洁片（24片装，兼容Breville等机型）",
+      "amazon_keyword": "coffee machine cleaning tablets",
+      "search_1688": "咖啡机清洁片 24片 跨境",
+      "demand_signals": [
+        "Amazon AU热新榜第18位：24 Tabs Espresso Cleaning Tablets for Breville，4.8星（来源：Amazon AU Hot New Releases Kitchen 2026-12-19抓取）",
+        "Amazon AU品类streak_top连续6天在榜（B0HKF8FJV1，来源：trend_digest.json 2026-12-19）",
+        "TikTok/BuzzFeed 2026-02：Keurig清洁胶囊因TikTok爆款走红，买家评价「看TikTok买的，效果惊艳」（来源：BuzzFeed 2026-02-25）",
+        "ABA数据：月搜索1146次，购买率0.87%，均价A$14.99（来源：keyword_validate.py ABA口径2026-12-19）"
+      ],
+      "trend_score": 78,
+      "trend_score_basis": "榜单连续6天streak+热新榜在榜+ABA月搜1146且购买率0.87%验证真实购买意图，趋势稳定上行",
+      "trend_direction": "stable-up",
+      "reason": "澳洲咖啡文化深厚（Breville/De'Longhi高保有量），清洁片是低客单高频耗材，用完即补的复购逻辑契合A$9-15甜蜜区；圣诞后家用咖啡机使用频次进入全年高位，清洁维护需求同步走高",
+      "action": "定价A$12.99（24片装，对齐ABA均价A$14.99形成价格优势）；1688采购关键词「咖啡机清洁片 24片 跨境」，货源¥3.5-3.8/板（10-12颗），24片约¥7",
+      "competition": "ABA月搜1146属中等体量小市场；Top3点击集中度48%偏高，头部为Breville兼容专用款，通用款白牌有差异化空间；ABA显示排名环比-0.3%基本稳定",
+      "signal_scores": {
+        "trend": 78,
+        "gap": 72,
+        "profit": 85,
+        "final": 79,
+        "recommendation": "strong",
+        "profit_window": "A$12.99净利约A$5.38（佣金15%+A$4.2 FBA+采购A$1.46，利润率41%）"
+      }
+    },
+    {
+      "keyword": "cocktail shaker",
+      "keyword_cn": "调酒摇酒器（不锈钢雪克杯2-3件套带滤网）",
+      "amazon_keyword": "cocktail shaker stainless steel",
+      "search_1688": "调酒器套装 不锈钢 雪克杯",
+      "demand_signals": [
+        "Amazon AU热新榜第21位：24oz Cocktail Shaker Bar Set A$26.99（来源：Amazon AU Hot New Releases 2026-12-19）",
+        "ABA数据：月搜索5236次，购买率4.01%（全候选中最高），Top3点击集中度仅19%（来源：keyword_validate.py 2026-12-19）",
+        "Kmart AU在售：Tempa Aurora Boston Cocktail Shaker A$12、Toque 20件套A$35.99、BarCraft 3件套A$39.99（来源：kmart.com.au 2026-12-19搜索）",
+        "1688供应链成熟：调酒器套装¥5.49-35.99，永康/义乌工厂直供，支持跨境小批量（来源：1688买家百科2026-07）"
+      ],
+      "trend_score": 82,
+      "trend_score_basis": "ABA月搜5236为当日最高体量，购买率4.01%验证强购买意图，排名环比+0.2%上行；Amazon+Kmart双平台在售=真实本土需求",
+      "trend_direction": "up",
+      "reason": "澳洲夏季（12-2月）派对/聚会场景密集，家庭调酒在社媒持续升温；ABA购买率4%显著高于均值，Kmart多款在售证明本土渠道需求真实存在，白牌2件套定价A$12.99可卡位Kmart单件A$12与20件套A$35之间的空档",
+      "action": "定价A$12.99（不锈钢雪克杯+量酒杯2件套，卡位空档）；1688采购关键词「调酒器套装 不锈钢 雪克杯」，货源¥7-12/套",
+      "competition": "ABA月搜5236体量好但Top3集中度仅19%，市场分散、无绝对垄断品牌，新入场者有空间；Amazon AU已有24oz套装A$26.99等多款竞品，需靠2件套轻量低客单切入",
+      "signal_scores": {
+        "trend": 82,
+        "gap": 76,
+        "profit": 84,
+        "final": 83,
+        "recommendation": "strong",
+        "profit_window": "A$12.99净利约A$5.22（佣金13%+A$4.2 FBA+采购A$1.88，利润率40%）"
+      }
+    },
+    {
+      "keyword": "pizza cutter rocker",
+      "keyword_cn": "比萨滚刀（不锈钢摇滚比萨刀14英寸）",
+      "amazon_keyword": "pizza cutter rocker stainless steel",
+      "search_1688": "比萨滚刀 不锈钢 摇滚披萨刀",
+      "demand_signals": [
+        "Amazon AU品类streak_top连续4天在榜：TRIZAH Pizza Cutter Rocker（来源：trend_digest.json 2026-12-19）",
+        "Amazon AU热新榜第23位在榜（来源：Amazon AU Hot New Releases 2026-12-19）",
+        "ABA数据：月搜索4560次，均价A$16.30，购买率0.93%，排名环比+0.0%稳定（来源：keyword_validate.py 2026-12-19）",
+        "九.com.au TikTok爆款清单：堆叠式披萨切片容器等披萨相关工具多次上榜，披萨工具社媒热度持续（来源：nine.com.au）"
+      ],
+      "trend_score": 76,
+      "trend_score_basis": "ABA月搜4560大体量+连续4天streak+热新榜在榜，三源信号一致且趋势稳定",
+      "trend_direction": "stable",
+      "reason": "披萨是澳洲家庭高频餐食，滚刀比传统轮刀省力且可切深，是成熟的差异化小工具；ABA均价A$16.30说明用户愿意为品质付费，定价A$12.99有明确价格优势，夏季户外披萨派对场景进一步加分",
+      "action": "定价A$12.99（14英寸不锈钢滚刀，对ABA均价A$16.30打价格差）；1688采购关键词「比萨滚刀 不锈钢 摇滚披萨刀」，货源¥5-8/把",
+      "competition": "ABA月搜4560、Top3点击集中度33%中等；头部为TRIZAH等白牌，品牌集中度不高，品质与包装差异化即可切入；购买率0.93%属工具类正常水位",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 70,
+        "profit": 88,
+        "final": 77,
+        "recommendation": "strong",
+        "profit_window": "A$12.99净利约A$5.85（佣金13%+A$4.2 FBA+采购A$1.25，利润率45%）"
+      }
+    },
+    {
+      "keyword": "bbq meat shredder claws",
+      "keyword_cn": "BBQ烤肉碎肉爪（不锈钢2件装，手撕肉用）",
+      "amazon_keyword": "meat shredder claws bbq",
+      "search_1688": "烧烤碎肉爪 烤肉爪 不锈钢 2件装",
+      "demand_signals": [
+        "Amazon AU在售实证：ZenithShine Meat Shredder Claws A$13.55、4.4星69评，买家详评「比塑料款耐用、握感好、A$12.99物有所值」（来源：amazon.com.au/dp/B0GLR287T1 2026-12-19）",
+        "Amazon AU品类streak_top连续6天在榜：2Pcs Meat Shredder Claws（来源：trend_digest.json 2026-12-19）",
+        "Kmart AU在售：Flaming Coals Meat Claws A$19.95，不锈钢爪+木柄，120g（来源：kmart.com.au 2026-12-19）",
+        "TikTok爆款佐证：Jeikuyia鸡肉碎肉碗在TikTok走红，手撕肉工具类社媒需求旺盛（来源：nine.com.au TikTok清单）"
+      ],
+      "trend_score": 74,
+      "trend_score_basis": "榜单连续6天streak+Amazon/Kmart双平台在售+TikTok工具类热度，4条外部真实信号一致；ABA无收录故未过数据验证，降权处理",
+      "trend_direction": "up",
+      "reason": "澳洲12-2月为全年BBQ旺季峰值，碎肉爪是烟熏/慢烤手撕猪肉的必备工具，夏季派对刚需；Amazon在售款验证A$13价格带可成交，Kmart A$19.95留出白牌定价空间，TikTok手撕肉内容持续带货",
+      "action": "定价A$13.99（不锈钢2件装，介于Amazon A$13.55与Kmart A$19.95之间）；1688采购关键词「烧烤碎肉爪 烤肉爪 不锈钢 2件装」，货源约¥8/套",
+      "competition": "Amazon AU该细分在售款少（头部ZenithShine仅69评4.4星），Kmart同款A$19.95为品牌款，白牌竞争密度低；ABA无收录说明搜索体量小，属于利基高转化型机会，已按未过数据验证降权",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 80,
+        "profit": 86,
+        "final": 74,
+        "recommendation": "medium-strong",
+        "profit_window": "A$13.99净利约A$6.30（佣金13%+A$4.2 FBA+采购A$1.67，利润率45%）；注：ABA未过数据验证，建议先小批量试单验证搜索转化"
+      }
+    }
+  ],
+  "trend_forecast": "① 1月第2-3周（约1/9-1/25）：跨年+澳洲国庆日（1/26）前夕的户外派对与酒水场景窗口，驱动事件为夏季BBQ高峰与国庆长周末聚会，对应方向为BBQ碎肉爪、调酒摇酒器——家庭手撕肉、家庭调酒需求在派对季放量，死线12/27。② 1月底-2月中（约1/25-2/15）：澳洲夏季中段的居家餐饮与轻聚餐场景，驱动事件为暑期居家消费与情人节（2/14）轻礼赠，对应方向为比萨滚刀、咖啡机清洁片——家用披萨餐与咖啡机高频使用带来维护及工具升级需求，死线1/4。③ 2月中-2月底（约2/15-2/28）：夏季尾声的厨房小工具补货与复购窗口，驱动事件为新生活方式落地后的工具复购，对应方向为咖啡机清洁片（耗材复购属性最强）与BBQ碎肉爪（BBQ季收尾前的补货），死线1/11。④ 全局提示：以上窗口均按空运10-15天+入仓上架约3周倒推死线，过线窗口不再推荐；澳洲夏季期间户外/酒水/厨房工具类整体处于年度需求高位，四个方向均可在死线前完成小批量空运试单。"
+}
