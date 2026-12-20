@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T07:30:00+10:00",
+  "scan_date": "2026-12-21",
+  "scan_time": "07:30",
+  "summary": "本轮3条insight覆盖3个不同主品类（厨房工具/户外烧烤耗材/运动健身-匹克球），符合周一轮换方向（厨房工具+户外露营）+1条自由方向。新品/复扫说明：3条主品类均为最近14天未推荐的新主品类（已主动避开12-07烧烤手套、12-08水球、12-09烧烤刷等已推方向）。数据验证：3条候选EN关键词ABA均NO_DATA（AU小市场ABA覆盖薄，规则放宽一档），但每条均有≥3条独立真实信号（榜单+本土零售渠道+行业报告/媒体）支撑，按规则保留并已在trend_score中降权。利润：A$12.99净利A$5.54（42.7%）、A$11.99净利A$4.69（39.1%），均≥20%目标。季节校准：澳洲12-2月=夏季，BBQ/户外/夏季运动为本季主场，无北半球冬季误判。",
+  "trend_forecast": "① 1月中旬-下旬（第4-5周，窗口自1/18起）：Australia Day（1月26日）国庆周，海滩聚会+后院BBQ是全澳统一场景，澳洲国旗周边、沙滩/野餐小配件、BBQ耗材（铝箔盘/滴油盘）迎来年度峰值之一。空运10-15天+入仓3周倒推，最晚空运下单死线12/28，过线不追。② 1月底-2月初（第5-6周）：Back to School开学季（各州公立校1月底-2月初陆续开学），午餐保温袋配件、文具收纳、姓名标签类轻小件需求集中释放，母亲采购高频。最晚空运下单死线1/4。③ 2月上旬（第6-7周）：中国新年（2027年2月6日），澳洲华人及多元文化家庭有节庆装饰与红包礼赠场景，新年红包袋、生肖挂饰、节庆桌布小件有窗口；同时CNY前后中国工厂停工约2周，需提前锁产能。最晚空运下单死线1/11。④ 2月中旬（第8周）：情人节（2/14），心形烘焙模具、礼品袋、贺卡类轻小件短窗爆发，属7-10天快消窗口，需卡位上架节奏。最晚空运下单死线1/18。⑤ 持续性窗口（贯穿4-8周）：澳洲夏季BBQ/露营高峰延续至2月底，BBQ耗材复购需求稳定；匹克球随1月澳网（含匹克球项目）媒体曝光进一步放量，球类耗材复购加速，属结构性增长而非脉冲，可持续补货不卡死线。",
+  "insights": [
+    {
+      "keyword": "香草厨房多用剪（多刃+剥离器）",
+      "keyword_cn": "香草厨房多用剪",
+      "amazon_keyword": "herb kitchen scissors with herb stripper",
+      "search_1688": "葱花剪 五层 多功能厨房剪 带刀套",
+      "demand_signals": [
+        "Amazon AU Kitchen Tools & Gadgets Best Sellers常驻：OXO Kitchen & Herb Scissors 13,136条评论/4.8★/A$25-29，品牌页显示月售1K+，剪类工具是AU厨房刚需品类 — 来源:amazon.com.au bestsellers抓取",
+        "Amazon AU Hot New Releases 2026-12-21快照：「Herb Scissors with 5 Blades and Cover, 2027 New」新上榜（B0HTBQ7Y4C）— 来源:trend_digest.json榜单快照",
+        "Target AU在售Anko Kitchen Scissors A$5（4.8★/121评），本土大众渠道验证剪刀为澳家庭高频常购品 — 来源:target.com.au",
+        "澳洲12-2月夏季=香草花园收获季+烧烤配菜切配高峰，1688葱花剪（五层多功能剪）已售100+件，供给端成熟、跨境卖家正在起量 — 来源:1688.com"
+      ],
+      "trend_score": 72,
+      "trend_score_note": "NO_DATA未过ABA验证已降权（原始信号面评估约78）",
+      "trend_direction": "up",
+      "reason": "为什么是现在：AU夏季（12-2月）香草种植/收获+烧烤切配场景叠加，OXO以A$25-29垄断高端、Target A$5单剪只做低端，A$10-15价位带「多刃+香草剥离器+刀套」专用款在AU几乎是空档；12-21榜单刚出现2027新款香草剪新上榜，说明平台流量正往这个细分倾斜。",
+      "action": "定价A$12.99（佣金13%+FBA4.2+采购A$1.3→净利A$5.54/42.7%）；1688采购关键词「葱花剪 五层 厨房剪」，基础款约¥4.8、带刀套款≤¥7.5；选带香草剥离器+保护套+可拆洗款做差异化；单把约60-90g、包装约25×10×2cm，符合轻小件红线。",
+      "competition": "OXO一家独大（13,136评/A$25-29高端），Target Anko低端A$5；A$10-15香草专用多刃剪AU在售链接少、评论普遍两位数，竞争中等偏低，价位错开明显。",
+      "signal_scores": {
+        "trend": 68,
+        "gap": 70,
+        "profit": 85,
+        "final": 74,
+        "recommendation": "buy",
+        "profit_window": "4-8周（夏季烹饪季+1月新年厨房焕新）"
+      }
+    },
+    {
+      "keyword": "BBQ铝箔滴油盘（通用款10只装）",
+      "keyword_cn": "BBQ铝箔滴油盘",
+      "amazon_keyword": "aluminum foil bbq drip trays pack",
+      "search_1688": "铝箔烤盘 烧烤滴油盘 锡纸盘",
+      "demand_signals": [
+        "Amazon AU Barbecue & Smoker Accessories Best Sellers #3：Weber Grease Tray Liner 10-Pack，39,840条评论/4.7★/A$16.15，耗材复购模型已验证 — 来源:amazon.com.au bestsellers抓取",
+        "Amazon AU Outdoor Cooking Best Sellers #17：BBQ Buddy铝箔滴油盘10只装仅A$8.99在榜，低价位同样有真实销量 — 来源:amazon.com.au bestsellers抓取",
+        "trend_digest 2026-12-21 Garden类Hot New Releases集中出现3条BBQ新品（滚筒烤篮×2、BBQ铲），BBQ配件子类目整体处于夏季上量通道 — 来源:trend_digest.json",
+        "Kmart A$30电动BBQ刷12月初被Yahoo Lifestyle澳媒报道为夏季爆款（'lifesaver'），BBQ配件是当下全澳消费热点，不止Amazon单渠道 — 来源:au.lifestyle.yahoo.com 2026-12-04"
+      ],
+      "trend_score": 68,
+      "trend_score_note": "NO_DATA未过ABA验证已降权（原始信号面评估约75）",
+      "trend_direction": "up",
+      "reason": "为什么是现在：澳洲12-2月=BBQ高峰季，圣诞家宴+1月26日Australia Day是全年烤肉场景最密集窗口；Weber原厂衬垫A$16.15验证了耗材复购单价与频次，通用款在AU链接稀少，属于「榜单已热、供给未饱和」的耗材型机会，复购带来的LTV优于一次性工具。",
+      "action": "定价A$12.99/10只装（净利A$5.54/42.7%）；1688采购关键词「铝箔烤盘 烧烤滴油盘」，单片¥0.42-1.25、10只装成本约¥5-8；选8.5×6寸浅盘10只装，堆叠包装约22×16×6cm合规、总重约150g；主图打「通用适配所有烤炉」差异化，标题避开Weber品牌词防侵权。",
+      "competition": "Weber原厂衬垫垄断专属款（39,840评/A$16.15），通用款AU在售链接少、BBQ Buddy仅少量评论在榜；耗材通用品竞争中等，用「通用适配+加厚」打差异。品牌集中度：高端被Weber锁定，通用段分散。",
+      "signal_scores": {
+        "trend": 70,
+        "gap": 75,
+        "profit": 85,
+        "final": 76,
+        "recommendation": "buy",
+        "profit_window": "4-8周（1-2月BBQ高峰+Australia Day 1/26）"
+      }
+    },
+    {
+      "keyword": "匹克球（户外40孔比赛球4只装）",
+      "keyword_cn": "匹克球",
+      "amazon_keyword": "outdoor pickleball balls 40 hole pack",
+      "search_1688": "匹克球 40孔 户外 夜光",
+      "demand_signals": [
+        "澳洲匹克球结构性爆发：Pickleball Australia会员4年从967→15,166（16倍），9.2万+参与者/367家俱乐部，澳网自2025年起设匹克球项目 — 来源:The Business of Pickleball 2026-06行业报告",
+        "Kmart AU已开匹克球专柜：Summit 12只装A$19.05、Hacienda 6只装A$24.95（均为marketplace在售），本土大众渠道验证真实需求 — 来源:kmart.com.au",
+        "Amazon AU Hot New Releases 2026-12-21快照：匹克球拍套装（2拍+4球+包）新上榜（B0HQCJ98VC），球类随拍类共同起量 — 来源:trend_digest.json",
+        "7NEWS专题报道匹克球套装为Amazon AU畅销品（4.7-4.9★口碑），主流媒体持续加热品类 — 来源:7news.com.au",
+        "球是耗材（丢失/开裂需复购），美国市场Franklin X-40单链接25,333条评论验证复购模型，AU处于渗透早期红利段 — 来源:行业报告Amazon Top Products"
+      ],
+      "trend_score": 85,
+      "trend_score_note": "NO_DATA未过ABA验证已降权（原始信号面评估约90）",
+      "trend_direction": "up",
+      "reason": "为什么是现在：匹克球是澳洲增长最快的运动（4年16倍会员增长），1月澳网含匹克球项目带来媒体曝光峰值，夏季（12-2月）是户外球类运动主场；本土品牌（Six Zero/HUSTL/HAMR）全部聚焦球拍、几乎无人做球，而球是高频复购耗材——拍先热、球跟涨，正是切入时点。",
+      "action": "定价A$11.99/4只装（佣金15%+FBA4.2+采购A$1.3→净利A$4.69/39.1%）；1688采购关键词「匹克球 40孔 户外」，单价约¥1.2（已售1w+件的夜光款）、4只装成本约¥5+网袋¥1-2；包装约15×15×5cm、总重约130g合规；选荧光黄/橙高可见度+附收纳网袋做差异。",
+      "competition": "AU站匹克球专用球链接少、评论普遍低两位数；本土头部品牌聚焦球拍不做球，Kmart为marketplace第三方供货；竞争低-中，处渗透早期。美国Franklin等大牌暂未大规模进入AU球类单品。",
+      "signal_scores": {
+        "trend": 88,
+        "gap": 72,
+        "profit": 80,
+        "final": 80,
+        "recommendation": "buy",
+        "profit_window": "4-8周（夏季运动季+1月澳网匹克球曝光）"
+      }
+    }
+  ]
+}
