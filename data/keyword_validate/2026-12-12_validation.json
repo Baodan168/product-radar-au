@@ -1,0 +1,796 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T07:19:32",
+ "keywords": [
+  "wine cooler",
+  "fly trap",
+  "insect trap",
+  "fly catcher"
+ ],
+ "results": [
+  {
+   "keyword": "wine cooler",
+   "source": "aba",
+   "searches": 2309,
+   "impressions": 63307,
+   "clicks": 907,
+   "purchases": 12,
+   "purchaseRate": 0.005200000014156103,
+   "avgPrice": 39.64,
+   "searchRank": 5846,
+   "searchRankGrowthRate": 0.6043,
+   "top3Asins": [
+    "B07RHC25V7",
+    "B0CP43J5JS",
+    "B08945HTTZ"
+   ],
+   "top3ClickShare": [
+    0.1284,
+    0.0988,
+    0.0728
+   ],
+   "verdict": "PASS",
+   "note": "月搜索2309，均价A$39.64，Top3点击集中度30%，购买率0.52%，排名环比+0.6%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "wine cooler",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 5539
+      },
+      {
+       "date": "2025-12-01",
+       "value": 2039
+      },
+      {
+       "date": "2026-01-01",
+       "value": 13766
+      },
+      {
+       "date": "2026-02-01",
+       "value": 19636
+      },
+      {
+       "date": "2026-03-01",
+       "value": 27449
+      },
+      {
+       "date": "2026-04-01",
+       "value": 40153
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 31626
+      },
+      {
+       "date": "2026-08-01",
+       "value": 38612
+      },
+      {
+       "date": "2026-09-01",
+       "value": 16471
+      },
+      {
+       "date": "2026-10-01",
+       "value": 14773
+      },
+      {
+       "date": "2026-11-01",
+       "value": 5846
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 2407
+      },
+      {
+       "date": "2025-12-01",
+       "value": 4843
+      },
+      {
+       "date": "2026-01-01",
+       "value": 1322
+      },
+      {
+       "date": "2026-02-01",
+       "value": 918
+      },
+      {
+       "date": "2026-03-01",
+       "value": 707
+      },
+      {
+       "date": "2026-04-01",
+       "value": 489
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 619
+      },
+      {
+       "date": "2026-08-01",
+       "value": 509
+      },
+      {
+       "date": "2026-09-01",
+       "value": 1084
+      },
+      {
+       "date": "2026-10-01",
+       "value": 1145
+      },
+      {
+       "date": "2026-11-01",
+       "value": 2309
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.39590000000000003
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3091
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3064
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2445
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3143
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.4
+      },
+      {
+       "date": "2026-05-01",
+       "value": null
+      },
+      {
+       "date": "2026-06-01",
+       "value": null
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.23679999999999998
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.37929999999999997
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3389
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2547
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3799
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.32920000000000005
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.26
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1429
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.5
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.0
+      },
+      {
+       "date": "2026-05-01",
+       "value": null
+      },
+      {
+       "date": "2026-06-01",
+       "value": null
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3333
+      },
+      {
+       "date": "2026-08-01",
+       "value": 1.0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2706
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "fly trap",
+   "source": "aba",
+   "searches": 6487,
+   "impressions": 149619,
+   "clicks": 3192,
+   "purchases": 114,
+   "purchaseRate": 0.017500000074505806,
+   "avgPrice": 29.99,
+   "searchRank": 1202,
+   "searchRankGrowthRate": 0.1016,
+   "top3Asins": [
+    "B0F7R7Y6NN",
+    "B09SLX6GQS",
+    "B077RZDVXP"
+   ],
+   "top3ClickShare": [
+    0.1951,
+    0.0712,
+    0.0533
+   ],
+   "verdict": "PASS",
+   "note": "月搜索6487，均价A$29.99，Top3点击集中度32%，购买率1.75%，排名环比+0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "fly trap",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 904
+      },
+      {
+       "date": "2025-12-01",
+       "value": 1063
+      },
+      {
+       "date": "2026-01-01",
+       "value": 1623
+      },
+      {
+       "date": "2026-02-01",
+       "value": 1956
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1426
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1875
+      },
+      {
+       "date": "2026-05-01",
+       "value": 5247
+      },
+      {
+       "date": "2026-06-01",
+       "value": 12470
+      },
+      {
+       "date": "2026-07-01",
+       "value": 17331
+      },
+      {
+       "date": "2026-08-01",
+       "value": 9057
+      },
+      {
+       "date": "2026-09-01",
+       "value": 1930
+      },
+      {
+       "date": "2026-10-01",
+       "value": 1338
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1202
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 7460
+      },
+      {
+       "date": "2025-12-01",
+       "value": 6863
+      },
+      {
+       "date": "2026-01-01",
+       "value": 5706
+      },
+      {
+       "date": "2026-02-01",
+       "value": 4977
+      },
+      {
+       "date": "2026-03-01",
+       "value": 5872
+      },
+      {
+       "date": "2026-04-01",
+       "value": 5156
+      },
+      {
+       "date": "2026-05-01",
+       "value": 2619
+      },
+      {
+       "date": "2026-06-01",
+       "value": 1399
+      },
+      {
+       "date": "2026-07-01",
+       "value": 1142
+      },
+      {
+       "date": "2026-08-01",
+       "value": 1631
+      },
+      {
+       "date": "2026-09-01",
+       "value": 5118
+      },
+      {
+       "date": "2026-10-01",
+       "value": 6155
+      },
+      {
+       "date": "2026-11-01",
+       "value": 6487
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3146
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.30010000000000003
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.31289999999999996
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3208
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3085
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3468
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3372
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3151
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3273
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2881
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3492
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3058
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3196
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2233
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.20240000000000002
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.23820000000000002
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2318
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.19169999999999998
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2091
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2254
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.1522
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.28200000000000003
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1098
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.27040000000000003
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.253
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.26080000000000003
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "insect trap",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "zevo flying insect trap",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "fly catcher",
+   "source": "aba",
+   "searches": 942,
+   "impressions": 24056,
+   "clicks": 381,
+   "purchases": 4,
+   "purchaseRate": 0.005200000014156103,
+   "avgPrice": 21.05,
+   "searchRank": 18971,
+   "searchRankGrowthRate": -0.0261,
+   "top3Asins": [
+    "B0F7R7Y6NN",
+    "B09SLX6GQS",
+    "B0HH8J32VB"
+   ],
+   "top3ClickShare": [
+    0.1371,
+    0.0736,
+    0.0535
+   ],
+   "verdict": "WEAK",
+   "note": "月搜索942，需求偏窄",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "fly catcher",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 11071
+      },
+      {
+       "date": "2025-12-01",
+       "value": 13977
+      },
+      {
+       "date": "2026-01-01",
+       "value": 15095
+      },
+      {
+       "date": "2026-02-01",
+       "value": 18351
+      },
+      {
+       "date": "2026-03-01",
+       "value": 27772
+      },
+      {
+       "date": "2026-04-01",
+       "value": 17659
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 36627
+      },
+      {
+       "date": "2026-10-01",
+       "value": 18489
+      },
+      {
+       "date": "2026-11-01",
+       "value": 18971
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 1432
+      },
+      {
+       "date": "2025-12-01",
+       "value": 1282
+      },
+      {
+       "date": "2026-01-01",
+       "value": 1196
+      },
+      {
+       "date": "2026-02-01",
+       "value": 964
+      },
+      {
+       "date": "2026-03-01",
+       "value": 699
+      },
+      {
+       "date": "2026-04-01",
+       "value": 987
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0
+      },
+      {
+       "date": "2026-09-01",
+       "value": 537
+      },
+      {
+       "date": "2026-10-01",
+       "value": 959
+      },
+      {
+       "date": "2026-11-01",
+       "value": 942
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3277
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3019
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3156
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.2979
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.4118
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.34619999999999995
+      },
+      {
+       "date": "2026-05-01",
+       "value": null
+      },
+      {
+       "date": "2026-06-01",
+       "value": null
+      },
+      {
+       "date": "2026-07-01",
+       "value": null
+      },
+      {
+       "date": "2026-08-01",
+       "value": null
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3794
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2782
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2642
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3378
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1539
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2128
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3636
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.625
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.1667
+      },
+      {
+       "date": "2026-05-01",
+       "value": null
+      },
+      {
+       "date": "2026-06-01",
+       "value": null
+      },
+      {
+       "date": "2026-07-01",
+       "value": null
+      },
+      {
+       "date": "2026-08-01",
+       "value": null
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.5
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.24
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.15209999999999999
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T07:20:16",
+ "keywords": [
+  "packing cubes",
+  "compression packing cubes",
+  "australia day party poppers",
+  "party blowers noisemakers",
+  "insulated lunch bag",
+  "school lunch bag insulated"
+ ],
+ "results": [
+  {
+   "keyword": "packing cubes",
+   "source": "aba",
+   "searches": 16260,
+   "impressions": 486385,
+   "clicks": 6521,
+   "purchases": 308,
+   "purchaseRate": 0.018799999728798866,
+   "avgPrice": 24.36,
+   "searchRank": 196,
+   "searchRankGrowthRate": 0.1624,
+   "top3Asins": [
+    "B0C5XH9P6H",
+    "B0CC5RFRC1",
+    "B0CMTLJLTG"
+   ],
+   "top3ClickShare": [
+    0.1382,
+    0.0992,
+    0.0571
+   ],
+   "verdict": "PASS",
+   "note": "月搜索16260，均价A$24.36，Top3点击集中度29%，购买率1.88%，排名环比+0.2%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "packing cubes",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 180
+      },
+      {
+       "date": "2025-12-01",
+       "value": 204
+      },
+      {
+       "date": "2026-01-01",
+       "value": 192
+      },
+      {
+       "date": "2026-02-01",
+       "value": 232
+      },
+      {
+       "date": "2026-03-01",
+       "value": 221
+      },
+      {
+       "date": "2026-04-01",
+       "value": 196
+      },
+      {
+       "date": "2026-05-01",
+       "value": 139
+      },
+      {
+       "date": "2026-06-01",
+       "value": 110
+      },
+      {
+       "date": "2026-07-01",
+       "value": 166
+      },
+      {
+       "date": "2026-08-01",
+       "value": 104
+      },
+      {
+       "date": "2026-09-01",
+       "value": 150
+      },
+      {
+       "date": "2026-10-01",
+       "value": 234
+      },
+      {
+       "date": "2026-11-01",
+       "value": 196
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 16965
+      },
+      {
+       "date": "2025-12-01",
+       "value": 15362
+      },
+      {
+       "date": "2026-01-01",
+       "value": 16757
+      },
+      {
+       "date": "2026-02-01",
+       "value": 15354
+      },
+      {
+       "date": "2026-03-01",
+       "value": 15675
+      },
+      {
+       "date": "2026-04-01",
+       "value": 15278
+      },
+      {
+       "date": "2026-05-01",
+       "value": 18259
+      },
+      {
+       "date": "2026-06-01",
+       "value": 21247
+      },
+      {
+       "date": "2026-07-01",
+       "value": 16739
+      },
+      {
+       "date": "2026-08-01",
+       "value": 21756
+      },
+      {
+       "date": "2026-09-01",
+       "value": 17536
+      },
+      {
+       "date": "2026-10-01",
+       "value": 14328
+      },
+      {
+       "date": "2026-11-01",
+       "value": 16260
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.39790000000000003
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.3113
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3977
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.4028
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3132
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2566
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3305
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3347
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3046
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3069
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2683
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2341
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2945
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.1974
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1847
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2196
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.1853
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.1482
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.0997
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.1747
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.1592
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.1384
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1085
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1343
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1198
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1575
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "compression packing cubes",
+   "source": "aba",
+   "searches": 8740,
+   "impressions": 257186,
+   "clicks": 4141,
+   "purchases": 44,
+   "purchaseRate": 0.005100000184029341,
+   "avgPrice": 35.99,
+   "searchRank": 511,
+   "searchRankGrowthRate": 0.1426,
+   "top3Asins": [
+    "B0CC5RFRC1",
+    "B0CMTLJLTG",
+    "B07XKN4JVR"
+   ],
+   "top3ClickShare": [
+    0.1522,
+    0.117,
+    0.0834
+   ],
+   "verdict": "PASS",
+   "note": "月搜索8740，均价A$35.99，Top3点击集中度35%，购买率0.51%，排名环比+0.1%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "compression packing cubes",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 356
+      },
+      {
+       "date": "2025-12-01",
+       "value": 459
+      },
+      {
+       "date": "2026-01-01",
+       "value": 377
+      },
+      {
+       "date": "2026-02-01",
+       "value": 392
+      },
+      {
+       "date": "2026-03-01",
+       "value": 451
+      },
+      {
+       "date": "2026-04-01",
+       "value": 446
+      },
+      {
+       "date": "2026-05-01",
+       "value": 274
+      },
+      {
+       "date": "2026-06-01",
+       "value": 256
+      },
+      {
+       "date": "2026-07-01",
+       "value": 360
+      },
+      {
+       "date": "2026-08-01",
+       "value": 275
+      },
+      {
+       "date": "2026-09-01",
+       "value": 458
+      },
+      {
+       "date": "2026-10-01",
+       "value": 596
+      },
+      {
+       "date": "2026-11-01",
+       "value": 511
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 11162
+      },
+      {
+       "date": "2025-12-01",
+       "value": 9434
+      },
+      {
+       "date": "2026-01-01",
+       "value": 11175
+      },
+      {
+       "date": "2026-02-01",
+       "value": 11828
+      },
+      {
+       "date": "2026-03-01",
+       "value": 9550
+      },
+      {
+       "date": "2026-04-01",
+       "value": 9529
+      },
+      {
+       "date": "2026-05-01",
+       "value": 13633
+      },
+      {
+       "date": "2026-06-01",
+       "value": 14149
+      },
+      {
+       "date": "2026-07-01",
+       "value": 12157
+      },
+      {
+       "date": "2026-08-01",
+       "value": 13288
+      },
+      {
+       "date": "2026-09-01",
+       "value": 9498
+      },
+      {
+       "date": "2026-10-01",
+       "value": 8583
+      },
+      {
+       "date": "2026-11-01",
+       "value": 8740
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3909
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.37560000000000004
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.4109
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.37470000000000003
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.358
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3044
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3422
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3479
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.35409999999999997
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3279
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3886
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.303
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3526
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2534
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.1955
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.234
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.16990000000000002
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.1601
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.109
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.1948
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.1736
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.19280000000000003
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.1562
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.19019999999999998
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.1725
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1813
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "australia day party poppers",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "party blowers noisemakers",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "insulated lunch bag",
+   "source": "aba",
+   "searches": 8246,
+   "impressions": 220644,
+   "clicks": 3270,
+   "purchases": 27,
+   "purchaseRate": 0.003100000089034438,
+   "avgPrice": 22.67,
+   "searchRank": 645,
+   "searchRankGrowthRate": 0.2465,
+   "top3Asins": [
+    "B0G48G4C6S",
+    "B07XYD8TFC",
+    "B0FKLR2M6R"
+   ],
+   "top3ClickShare": [
+    0.1022,
+    0.0615,
+    0.0499
+   ],
+   "verdict": "PASS",
+   "note": "月搜索8246，均价A$22.67，Top3点击集中度21%，购买率0.31%，排名环比+0.2%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "insulated lunch bag",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 1339
+      },
+      {
+       "date": "2025-12-01",
+       "value": 1461
+      },
+      {
+       "date": "2026-01-01",
+       "value": 454
+      },
+      {
+       "date": "2026-02-01",
+       "value": 794
+      },
+      {
+       "date": "2026-03-01",
+       "value": 697
+      },
+      {
+       "date": "2026-04-01",
+       "value": 710
+      },
+      {
+       "date": "2026-05-01",
+       "value": 859
+      },
+      {
+       "date": "2026-06-01",
+       "value": 766
+      },
+      {
+       "date": "2026-07-01",
+       "value": 657
+      },
+      {
+       "date": "2026-08-01",
+       "value": 581
+      },
+      {
+       "date": "2026-09-01",
+       "value": 718
+      },
+      {
+       "date": "2026-10-01",
+       "value": 856
+      },
+      {
+       "date": "2026-11-01",
+       "value": 645
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 6160
+      },
+      {
+       "date": "2025-12-01",
+       "value": 5953
+      },
+      {
+       "date": "2026-01-01",
+       "value": 9440
+      },
+      {
+       "date": "2026-02-01",
+       "value": 7688
+      },
+      {
+       "date": "2026-03-01",
+       "value": 8179
+      },
+      {
+       "date": "2026-04-01",
+       "value": 8042
+      },
+      {
+       "date": "2026-05-01",
+       "value": 7580
+      },
+      {
+       "date": "2026-06-01",
+       "value": 7764
+      },
+      {
+       "date": "2026-07-01",
+       "value": 8207
+      },
+      {
+       "date": "2026-08-01",
+       "value": 8556
+      },
+      {
+       "date": "2026-09-01",
+       "value": 8000
+      },
+      {
+       "date": "2026-10-01",
+       "value": 7505
+      },
+      {
+       "date": "2026-11-01",
+       "value": 8246
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.2326
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2286
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2629
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.25939999999999996
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.2983
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2727
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.1986
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2881
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2284
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2483
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.30770000000000003
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2008
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2136
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.040999999999999995
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.10389999999999999
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.1373
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.14650000000000002
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.1334
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.0906
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.0467
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.029900000000000003
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.0571
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.0973
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.1386
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.07289999999999999
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1414
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "school lunch bag insulated",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}

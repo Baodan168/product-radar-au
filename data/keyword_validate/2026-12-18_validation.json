@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T07:25:41",
+ "keywords": [
+  "clear acrylic bookends",
+  "acrylic bookends for shelves"
+ ],
+ "results": [
+  {
+   "keyword": "clear acrylic bookends",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "book ends",
+     "searches": null,
+     "purchaseRate": 0.004
+    },
+    {
+     "kw": "bookends",
+     "searches": null,
+     "purchaseRate": 0.0153
+    },
+    {
+     "kw": "bookshelf decor",
+     "searches": null,
+     "purchaseRate": 0.0065
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "acrylic bookends for shelves",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}

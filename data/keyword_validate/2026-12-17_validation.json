@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T07:24:59",
+ "keywords": [
+  "broom holder wall mount",
+  "wall mounted broom holder rack"
+ ],
+ "results": [
+  {
+   "keyword": "broom holder wall mount",
+   "source": "aba",
+   "searches": 1130,
+   "impressions": 31741,
+   "clicks": 555,
+   "purchases": 7,
+   "purchaseRate": 0.006300000008195639,
+   "avgPrice": 16.99,
+   "searchRank": 14899,
+   "searchRankGrowthRate": -0.168,
+   "top3Asins": [
+    "B09VG87SKL",
+    "B087MG35SC",
+    "B0HB3JZZBD"
+   ],
+   "top3ClickShare": [
+    0.1586,
+    0.1344,
+    0.0833
+   ],
+   "verdict": "PASS",
+   "note": "月搜索1130，均价A$16.99，Top3点击集中度38%，购买率0.63%，排名环比-0.2%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "broom holder wall mount",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 46696
+      },
+      {
+       "date": "2025-12-01",
+       "value": 38037
+      },
+      {
+       "date": "2026-01-01",
+       "value": 11567
+      },
+      {
+       "date": "2026-02-01",
+       "value": 15475
+      },
+      {
+       "date": "2026-03-01",
+       "value": 15976
+      },
+      {
+       "date": "2026-04-01",
+       "value": 13379
+      },
+      {
+       "date": "2026-05-01",
+       "value": 18870
+      },
+      {
+       "date": "2026-06-01",
+       "value": 18532
+      },
+      {
+       "date": "2026-07-01",
+       "value": 12537
+      },
+      {
+       "date": "2026-08-01",
+       "value": 22413
+      },
+      {
+       "date": "2026-09-01",
+       "value": 16416
+      },
+      {
+       "date": "2026-10-01",
+       "value": 12756
+      },
+      {
+       "date": "2026-11-01",
+       "value": 14899
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 417
+      },
+      {
+       "date": "2025-12-01",
+       "value": 517
+      },
+      {
+       "date": "2026-01-01",
+       "value": 1382
+      },
+      {
+       "date": "2026-02-01",
+       "value": 1114
+      },
+      {
+       "date": "2026-03-01",
+       "value": 1118
+      },
+      {
+       "date": "2026-04-01",
+       "value": 1258
+      },
+      {
+       "date": "2026-05-01",
+       "value": 947
+      },
+      {
+       "date": "2026-06-01",
+       "value": 959
+      },
+      {
+       "date": "2026-07-01",
+       "value": 1260
+      },
+      {
+       "date": "2026-08-01",
+       "value": 833
+      },
+      {
+       "date": "2026-09-01",
+       "value": 1163
+      },
+      {
+       "date": "2026-10-01",
+       "value": 1389
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1130
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.5805
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.41369999999999996
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.5274
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.6666
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.4909
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.5
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.4043
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.4706
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.4169
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3404
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.4204
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.46140000000000003
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.37629999999999997
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.3333
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.45449999999999996
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3558
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.6429
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.33329999999999993
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.25
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.5001
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3333
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2057
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.25
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.32399999999999995
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3461
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.2706
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "wall mounted broom holder rack",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}

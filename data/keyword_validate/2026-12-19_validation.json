@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T07:17:39",
+ "keywords": [
+  "meat claws",
+  "cocktail shaker",
+  "pizza cutter",
+  "bbq meat claws"
+ ],
+ "results": [
+  {
+   "keyword": "meat claws",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "meat claws",
+     "searches": null,
+     "purchaseRate": null
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "cocktail shaker",
+   "source": "aba",
+   "searches": 5236,
+   "impressions": 135617,
+   "clicks": 2082,
+   "purchases": 209,
+   "purchaseRate": 0.04010000079870224,
+   "avgPrice": 29.99,
+   "searchRank": 1798,
+   "searchRankGrowthRate": 0.1622,
+   "top3Asins": [
+    "B0D2RSH3Q4",
+    "B0FJFHYZQW",
+    "B0894RFGYV"
+   ],
+   "top3ClickShare": [
+    0.0765,
+    0.0607,
+    0.0577
+   ],
+   "verdict": "PASS",
+   "note": "月搜索5236，均价A$29.99，Top3点击集中度19%，购买率4.01%，排名环比+0.2%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "cocktail shaker",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 1453
+      },
+      {
+       "date": "2025-12-01",
+       "value": 680
+      },
+      {
+       "date": "2026-01-01",
+       "value": 1870
+      },
+      {
+       "date": "2026-02-01",
+       "value": 2481
+      },
+      {
+       "date": "2026-03-01",
+       "value": 3131
+      },
+      {
+       "date": "2026-04-01",
+       "value": 2586
+      },
+      {
+       "date": "2026-05-01",
+       "value": 2887
+      },
+      {
+       "date": "2026-06-01",
+       "value": 3931
+      },
+      {
+       "date": "2026-07-01",
+       "value": 3843
+      },
+      {
+       "date": "2026-08-01",
+       "value": 3188
+      },
+      {
+       "date": "2026-09-01",
+       "value": 2610
+      },
+      {
+       "date": "2026-10-01",
+       "value": 2146
+      },
+      {
+       "date": "2026-11-01",
+       "value": 1798
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 5958
+      },
+      {
+       "date": "2025-12-01",
+       "value": 8140
+      },
+      {
+       "date": "2026-01-01",
+       "value": 5229
+      },
+      {
+       "date": "2026-02-01",
+       "value": 4468
+      },
+      {
+       "date": "2026-03-01",
+       "value": 3838
+      },
+      {
+       "date": "2026-04-01",
+       "value": 4356
+      },
+      {
+       "date": "2026-05-01",
+       "value": 4022
+      },
+      {
+       "date": "2026-06-01",
+       "value": 3217
+      },
+      {
+       "date": "2026-07-01",
+       "value": 3343
+      },
+      {
+       "date": "2026-08-01",
+       "value": 3679
+      },
+      {
+       "date": "2026-09-01",
+       "value": 4216
+      },
+      {
+       "date": "2026-10-01",
+       "value": 4807
+      },
+      {
+       "date": "2026-11-01",
+       "value": 5236
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.324
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.4469
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.4562
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.4581
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.4016
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3547
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.39180000000000004
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.3579
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3433
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3872
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3348
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.2785
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.1949
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.25
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2966
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.3768
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3309
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3147
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.2105
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.2838
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.2334
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2481
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.2959
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.2764
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.23259999999999997
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.13670000000000002
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "pizza cutter",
+   "source": "aba",
+   "searches": 4560,
+   "impressions": 118446,
+   "clicks": 1926,
+   "purchases": 42,
+   "purchaseRate": 0.00930000003427267,
+   "avgPrice": 16.3,
+   "searchRank": 2359,
+   "searchRankGrowthRate": 0.0163,
+   "top3Asins": [
+    "B0BKTRWZYW",
+    "B096KPJ6BB",
+    "B077BSC2FG"
+   ],
+   "top3ClickShare": [
+    0.2,
+    0.0695,
+    0.0634
+   ],
+   "verdict": "PASS",
+   "note": "月搜索4560，均价A$16.30，Top3点击集中度33%，购买率0.93%，排名环比+0.0%",
+   "aba_trend": {
+    "dateRange": {
+     "startDate": "2025-11-01",
+     "endDate": "2026-11-01"
+    },
+    "granularity": "MONTH",
+    "keyword": "pizza cutter",
+    "marketplace": "AU",
+    "metrics": [
+     "abaRank",
+     "abaSearchVolume",
+     "top3ClickShare",
+     "top3ConversionShare"
+    ],
+    "series": {
+     "abaRank": [
+      {
+       "date": "2025-11-01",
+       "value": 2552
+      },
+      {
+       "date": "2025-12-01",
+       "value": 2262
+      },
+      {
+       "date": "2026-01-01",
+       "value": 2332
+      },
+      {
+       "date": "2026-02-01",
+       "value": 2644
+      },
+      {
+       "date": "2026-03-01",
+       "value": 2967
+      },
+      {
+       "date": "2026-04-01",
+       "value": 2831
+      },
+      {
+       "date": "2026-05-01",
+       "value": 2787
+      },
+      {
+       "date": "2026-06-01",
+       "value": 3050
+      },
+      {
+       "date": "2026-07-01",
+       "value": 2819
+      },
+      {
+       "date": "2026-08-01",
+       "value": 2308
+      },
+      {
+       "date": "2026-09-01",
+       "value": 2286
+      },
+      {
+       "date": "2026-10-01",
+       "value": 2398
+      },
+      {
+       "date": "2026-11-01",
+       "value": 2359
+      }
+     ],
+     "abaSearchVolume": [
+      {
+       "date": "2025-11-01",
+       "value": 4352
+      },
+      {
+       "date": "2025-12-01",
+       "value": 4731
+      },
+      {
+       "date": "2026-01-01",
+       "value": 4636
+      },
+      {
+       "date": "2026-02-01",
+       "value": 4257
+      },
+      {
+       "date": "2026-03-01",
+       "value": 3998
+      },
+      {
+       "date": "2026-04-01",
+       "value": 4029
+      },
+      {
+       "date": "2026-05-01",
+       "value": 4076
+      },
+      {
+       "date": "2026-06-01",
+       "value": 3936
+      },
+      {
+       "date": "2026-07-01",
+       "value": 4092
+      },
+      {
+       "date": "2026-08-01",
+       "value": 4617
+      },
+      {
+       "date": "2026-09-01",
+       "value": 4620
+      },
+      {
+       "date": "2026-10-01",
+       "value": 4485
+      },
+      {
+       "date": "2026-11-01",
+       "value": 4560
+      }
+     ],
+     "top3ClickShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.287
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2788
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2934
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.36460000000000004
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.3344
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.3215
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.3406
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.30110000000000003
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.3276
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3469
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.3396
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.3381
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.33290000000000003
+      }
+     ],
+     "top3ConversionShare": [
+      {
+       "date": "2025-11-01",
+       "value": 0.25
+      },
+      {
+       "date": "2025-12-01",
+       "value": 0.2535
+      },
+      {
+       "date": "2026-01-01",
+       "value": 0.2526
+      },
+      {
+       "date": "2026-02-01",
+       "value": 0.3131
+      },
+      {
+       "date": "2026-03-01",
+       "value": 0.297
+      },
+      {
+       "date": "2026-04-01",
+       "value": 0.33899999999999997
+      },
+      {
+       "date": "2026-05-01",
+       "value": 0.28569999999999995
+      },
+      {
+       "date": "2026-06-01",
+       "value": 0.22110000000000002
+      },
+      {
+       "date": "2026-07-01",
+       "value": 0.2928
+      },
+      {
+       "date": "2026-08-01",
+       "value": 0.3248
+      },
+      {
+       "date": "2026-09-01",
+       "value": 0.33409999999999995
+      },
+      {
+       "date": "2026-10-01",
+       "value": 0.33699999999999997
+      },
+      {
+       "date": "2026-11-01",
+       "value": 0.3877
+      }
+     ]
+    }
+   }
+  },
+  {
+   "keyword": "bbq meat claws",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}

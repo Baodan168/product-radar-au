@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:21:57",
+ "keywords": [
+  "collapsible dog travel bowl",
+  "2027 A6 weekly diary planner",
+  "fishing rod handle grip sleeve"
+ ],
+ "results": [
+  {
+   "keyword": "collapsible dog travel bowl",
+   "source": "related",
+   "relatedTop": [
+    {
+     "kw": "dog bowl",
+     "searches": null,
+     "purchaseRate": 0.0115
+    },
+    {
+     "kw": "dog water bowl",
+     "searches": null,
+     "purchaseRate": 0.0046
+    },
+    {
+     "kw": "dog bowls",
+     "searches": null,
+     "purchaseRate": 0.0034
+    }
+   ],
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "2027 A6 weekly diary planner",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  },
+  {
+   "keyword": "fishing rod handle grip sleeve",
+   "source": null,
+   "verdict": "NO_DATA",
+   "note": "ABA 无收录，相关词扩展也无数据——需求太小或词太窄"
+  }
+ ]
+}
