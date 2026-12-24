@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "asin": "B0DHD17RMR",
+    "bsr_rank": 115805,
+    "bsr_category": "Sports, Fitness & Outdoors",
+    "bsr_sub_rank": 419,
+    "bsr_sub_category": "Swimming Caps",
+    "reviews": 4601,
+    "rating": 4.1,
+    "image_url": "https://m.media-amazon.com/images/I/31NCsaCD4zL._AC_US40_.jpg",
+    "title": "ZONE3 Large Silicone Swim Cap - Designed For Long Hair, Anti-tear, Comfortable, 48g",
+    "price": 2.0,
+    "scraped_at": "2026-12-25T07:38:00.158516"
+  },
+  {
+    "asin": "B0DHD128KR",
+    "bsr_rank": 115805,
+    "bsr_category": "Sports, Fitness & Outdoors",
+    "bsr_sub_rank": 419,
+    "bsr_sub_category": "Swimming Caps",
+    "reviews": 2322,
+    "rating": 4.1,
+    "image_url": "https://m.media-amazon.com/images/I/31xAI4U03LL._AC_US40_.jpg",
+    "title": "ZONE3 Large Silicone Swim Cap - Designed For Long Hair, Anti-tear, Comfortable, 48g",
+    "price": 2.0,
+    "scraped_at": "2026-12-25T07:38:00.158682"
+  },
+  {
+    "asin": "B0FKBZVKR7",
+    "bsr_rank": 1048,
+    "bsr_category": "Home",
+    "bsr_sub_rank": 6,
+    "bsr_sub_category": "Laundry Bags",
+    "reviews": 90,
+    "rating": 4.5,
+    "image_url": "https://m.media-amazon.com/images/I/41uaYeA6voL._AC_US40_.jpg",
+    "title": "6 PCS Laundry Bags for Delicates Wash Bags 50x40cmx3 + 40x30cmx3",
+    "price": 2.0,
+    "scraped_at": "2026-12-25T07:38:00.158765"
+  },
+  {
+    "asin": "B0G561LK4W",
+    "bsr_rank": 2044,
+    "bsr_category": "Home",
+    "bsr_sub_rank": 14,
+    "bsr_sub_category": "Laundry Bags",
+    "reviews": 90,
+    "rating": 4.9,
+    "image_url": "https://m.media-amazon.com/images/I/51XVq53S5AL._AC_US40_.jpg",
+    "title": "4 PCS Honeycomb Mesh Laundry Bags Washing Bag for Delicates",
+    "price": 2.0,
+    "scraped_at": "2026-12-25T07:38:04.955350"
+  }
+]
