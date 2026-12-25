@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T07:40:00+08:00",
+  "scan_date": "2026-12-26",
+  "scan_time": "07:11-07:40",
+  "summary": "周六自由方向，3条新品类全覆盖不同主品类（手机防水配件/派对布置/节日装饰）。方向依据：trend_digest 12-26榜单（户外夏季品类活跃）+ Vibeyard 12-24刚发布的澳区1月TikTok爆款清单（防水手机袋A$12.95在列）+ 澳大利亚日(1/26)/情人节(2/14)落在4-8周需求窗口。关键词量化验证（keyword_validate 2026-12-26）：PASS 2（waterproof phone pouch 月搜索4947/均价A$16.99；balloon garland 月搜索1179/购买率0.76%）、WEAK 1（phone pouch，并入主词）、NO_DATA 3；情人节心形挂饰未过ABA数据验证，靠≥3条外部真实信号保留并降权。新品/复扫说明：3条均为14天内未推荐的新品类（复核12/12-12/25全部历史记录：无防水手机袋、无气球花环、无心形挂饰），无重复。数据源：ABA量化验证、Amazon AU三榜（Best Seller/Movers & Shakers/Hot New Releases）、Vibeyard TikTok清单、Kmart/Target/Decathlon/JB HiFi/Big W交叉验证、Lets Party/Shindigs派对零售、1688义乌供应链。",
+  "insights": [
+    {
+      "keyword": "waterproof phone pouch",
+      "keyword_cn": "漂浮防水手机袋（触屏+可调斜挎绳，沙滩泳池用）",
+      "amazon_keyword": "floating waterproof phone pouch with lanyard touchscreen",
+      "search_1688": "挂绳手机防水袋 触屏 IPX8 漂浮 斜挎",
+      "demand_signals": [
+        "ABA月搜索4947、均价A$16.99、Top3点击集中度54%、购买率0.31%（来源：keyword_validate 2026-12-26，PASS）",
+        "Vibeyard澳区12-24发布《Viral TikTok Gifts: January Roundup》，防水手机袋A$12.95列为1月TikTok病毒清单第2位，正中目标价格带（来源：vibeyard.com.au）",
+        "本土多渠道同时在售=真实本土需求非平台内假信号：Kmart J.Burrows漂浮款A$7、Qudo A$8；Decathlon AU A$14.99（4188条评论）；Amazon AU Case-Mate A$29（683条）；JB HiFi/Mobie A$30（来源：kmart.com.au/decathlon.com.au/amazon.com.au/jbhifi.com.au）",
+        "亚马逊AU三榜（12-26）：Sports/Outdoors类目Owala水壶、露营灯等户外水具占据榜单头部，夏季水上场景流量正盛，防水配件连带受益（来源：amazon.com.au Best Sellers/Hot New Releases）",
+        "1688供应充足且极低价：挂绳触屏防水袋¥0.67-5.32全档位，义乌/温州源头工厂月产能数千件、支持一件代发，气囊漂浮加强款约¥3-5（来源：1688.com/wiki 1688批发专题）"
+      ],
+      "trend_score": 80,
+      "trend_score_basis": "ABA 4947月搜索+Vibeyard 12-24刚发布的病毒清单+4个本土渠道同时在售，信号链完整且时点最新；趋势方向向上（12-2月盛夏+1月学校假期+TikTok驱动）",
+      "trend_direction": "up",
+      "reason": "澳洲12-2月盛夏+1月学校假期是全年水上活动峰值，Vibeyard的1月TikTok清单刚把防水手机袋推上病毒位，需求窗口刚启动、现在入仓正好卡在1月流量爬坡期。Amazon AU均价A$16.99、Case-Mate卖A$29，A$13.99带漂浮+斜挎绳+触屏的差异化款有明确价格空档；Kmart A$7-8白牌无漂浮无挂绳，靠功能差异化可绕开。",
+      "action": "定价A$13.99（IPX8漂浮气囊款+可调斜挎绳+触屏窗+适配8.5寸大屏）；1688采购关键词「挂绳手机防水袋 触屏 IPX8 漂浮」，选气囊漂浮+斜挎绳加强款，单价约¥3-5（A$0.6-1.0）；首批20-30件空运，12/28前下单（空运10-15天，1月中旬到仓接学校假期峰值）；listing强调漂浮不沉+斜挎解放双手+水下触屏拍照",
+      "competition": "ABA Top3点击集中度54%（中等偏高，Case-Mate等品牌占品牌位，评论683-4188条），但功能差异化空间大；Kmart白牌A$7-8分流低价段；A$13.99带漂浮+斜挎的价位段评论普遍<200条，卡位空间明确",
+      "signal_scores": {
+        "trend": 80,
+        "gap": 72,
+        "profit": 82,
+        "final": 79,
+        "recommendation": "buy",
+        "profit_window": "A$13.99：佣金15% A$2.10 + FBA小标准件A$4.2 + 采购约A$0.73（¥3.5）= 硬成本A$7.03，毛利A$6.96，净利率约50%，远超20%红线"
+      }
+    },
+    {
+      "keyword": "balloon garland",
+      "keyword_cn": "澳大利亚日绿金气球花环拱门套装（派对布置）",
+      "amazon_keyword": "australia day green gold balloon garland kit",
+      "search_1688": "气球花环拱门套装 绿金色 跨境 拉旗",
+      "demand_signals": [
+        "ABA balloon garland 月搜索1179、均价A$18.98、Top3点击集中度28%（分散）、购买率0.76%（来源：keyword_validate 2026-12-26，PASS）",
+        "澳大利亚日2027-01-26（周二）落在暑期中段，Evan Evans澳区零售日历明确1月26日Australia Day+暑期清仓+返校为1月三大零售节点，派对布置是实体零售主推（来源：evanevans.com.au）",
+        "本土派对店已备货=真实本土需求：Lets Party在售167件绿金气球花环套装A$33.99、澳洲国旗装饰系列；Shindigs在售澳洲日彩旗/手摇旗/桌饰全系列（来源：letsparty.com.au/shindigs.com.au）",
+        "1688义乌派对供应链成熟：绿金复古气球链拉旗拱门套装跨境款¥9.8-18.5，义乌国际商贸城现货、72小时发货（来源：1688.com/chinagoods.com 玲玲气球/依涵气球）",
+        "亚马逊AU三榜12-26 Garden/Kitchen类BBQ、户外场景产品密集上榜，1月澳洲日BBQ+派对场景与榜单方向一致（来源：trend_digest.json 2026-12-26 new_entries）"
+      ],
+      "trend_score": 72,
+      "trend_score_basis": "ABA PASS（月搜索1179+购买率0.76%+集中度28%分散）+ 澳区零售日历节点确认 + 本土派对店双店备货；事件驱动型，1/26前需求集中",
+      "trend_direction": "up",
+      "reason": "澳大利亚日是澳区1月固定派对节点，1/26正值学校假期，家庭BBQ+海滩派对布置需求集中爆发；本土派对零售店已提前备货绿金配色，Amazon AU该细分无强品牌（集中度28%）、均价A$18.98高于我们定价，低价绿金套装切入有卡位空间。",
+      "action": "定价A$14.99（绿金配色：气球链+绿金拉旗+点胶+丝带的轻量套装）；1688采购关键词「气球花环拱门套装 绿金 跨境款」，选条幅+气球链轻款（单套约¥8-12），**避开280g重套装**，包装控制在≤200g、30×21×6cm；首批20件空运，死线12/29（1/19窗口起始日倒推3周），12/28前下单更稳，1月中旬到仓接1/20-1/26峰值",
+      "competition": "ABA Top3点击集中度28%（分散，可进）；Amazon AU均价A$18.98，无强势品牌位，A$14.99以下套装段评论少；主要风险是套装重量与体积超标，必须选轻量拉旗款并实测包装尺寸",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 70,
+        "profit": 68,
+        "final": 70,
+        "recommendation": "buy",
+        "profit_window": "A$14.99：佣金15% A$2.25 + FBA A$4.2 + 采购约A$2.08（¥10）= 硬成本A$8.53，毛利A$6.46，净利率约43%"
+      }
+    },
+    {
+      "keyword": "valentine heart garland",
+      "keyword_cn": "情人节心形拉花挂饰（毛毡/纸质，家居装饰）",
+      "amazon_keyword": "valentine heart garland felt hanging decorations",
+      "search_1688": "情人节心形拉花 挂饰 毛毡 heart garland",
+      "demand_signals": [
+        "Merchize 2027 Q1趋势报告（12月发布）：情人节2027-02-14（周日），消费者1月中旬起搜礼物，12月是卖家备货设计黄金窗口，卡片类41%受欢迎（来源：merchize.com）",
+        "Evan Evans澳区零售日历：2月14日情人节是2月两大零售节点之一，主题陈列+家居装饰品类适用（来源：evanevans.com.au）",
+        "Sweetie Roses 2027趋势分析：澳区情人节参与度偏克制但送礼仍重要，花礼+家居装饰方向稳定（来源：sweetie-roses.com）",
+        "亚马逊AU三榜与trend_digest未见该细分上榜、ABA无收录——信号仅来自外部多源，已按规则降权（来源：trend_digest.json/keyword_validate 2026-12-26 NO_DATA）"
+      ],
+      "trend_score": 58,
+      "trend_score_basis": "未过ABA量化验证（NO_DATA），降权处理；趋势判断仅基于3条外部事件+零售日历信号，事件驱动型（2/14），风险中等",
+      "trend_direction": "up",
+      "reason": "情人节是2月中旬固定送礼节点，澳区参与度克制意味着竞争不拥挤、轻小装饰件适合小批试水；12月-1月正是卖家备货窗口，1月下单空运正好接2/1起量期。ABA无数据说明需求小众，故定位小批测款而非主力补货。",
+      "action": "定价A$9.99-10.99（心形拉花挂饰2-3件装，毛毡/纸质轻件，包装≤200g/30×21×6cm）；1688采购关键词「情人节心形拉花 挂饰 毛毡 heart garland」，单价约¥3-6（A$0.6-1.3）；首批10-15件小批测款，死线1/11（2/1起量窗口倒推3周），售罄率>60%再补，否则止损",
+      "competition": "Amazon AU该细分评论普遍少、无强势品牌位（ABA无数据=需求窄）；风险：澳区情人节参与度克制、单条信号强度弱于前两条，此条按观察级投入",
+      "signal_scores": {
+        "trend": 58,
+        "gap": 60,
+        "profit": 72,
+        "final": 62,
+        "recommendation": "buy（小批测款）",
+        "profit_window": "A$10.99：佣金15% A$1.65 + FBA A$4.2 + 采购约A$1.0（¥5）= 硬成本A$6.85，毛利A$4.14，净利率约38%；注意ABA NO_DATA未验证，实际转化可能低于纸面，按小批止损线执行"
+      }
+    }
+  ],
+  "trend_forecast": "① 1月中下旬-1月26日（澳大利亚日+学校假期峰值）：1/26澳大利亚日（周二）落在暑期中段，本土派对店（Lets Party、Shindigs）已备货绿金气球花环、旗帜装饰，Amazon AU气球花环类搜索稳定；驱动品类：澳洲日派对布置（气球花环拱门、拉旗）、国旗装饰、派对餐具。最晚空运下单死线12/29（1/19窗口起始日倒推3周），12/28前下单更稳，1月中旬到仓即可接1/20-1/26峰值，1/26后立即转清仓不补货。② 1月中下旬-2月初（返校+盛夏延续）：1月底-2月初澳洲学校开学，文具与午餐周边有开学脉冲；同时盛夏海滩、泳池、露营场景延续，防水手机袋等水上配件需求持续走高。最晚空运下单死线1/5（1/26开学节点倒推3周），只做刚需轻件，过线不追。③ 2月6日前后（农历新年）：澳洲多元文化社区春节装饰需求，红金配色挂饰、灯笼类轻件有单周脉冲。最晚空运下单死线1/16（2/6倒推3周），仅小批尝试，无强信号不扩量。④ 2月上旬-2月14日（情人节）：澳区情人节参与度克制但送礼与家居装饰需求稳定，心形挂饰、贺卡类A$9.99-14.99轻件适合小批测款。最晚空运下单死线1/24（2/14倒推3周），1/11前下单可覆盖2/1起量的全窗口。⑤ 2月中下旬（窗口收尾）：盛夏末段，户外防水、露营小件仍有尾量，开学后家庭露营装备补货；此段为窗口末端，只补已验证动销款，新品不在此窗口上架。整体节奏提醒：以上时效统一按空运10-15天口径，所有死线均为最晚下单日而非最晚入仓日，请按+15天倒推排产；前三条主推方向（防水手机袋、澳洲日派对布置、情人节装饰）建议12/28前完成采购决策，吃满1月全窗口。"
+}
