@@ -1,0 +1,317 @@
+{
+  "category_scores": {
+    "kitchen": 100,
+    "bathroom": 56,
+    "car": 65,
+    "storage": 47,
+    "pets": 88,
+    "crafts": 100,
+    "travel": 88,
+    "phone": 74,
+    "beauty": 56,
+    "eco": 70,
+    "cleaning": 65,
+    "bedding": 56,
+    "seasonal": 79,
+    "office": 92,
+    "lighting": 70,
+    "kitchen_gadgets": 9,
+    "sports": 9,
+    "home decor": 74,
+    "garden": 79,
+    "baby": 14
+  },
+  "category_evidence": {
+    "kitchen": [
+      "mug",
+      "cup",
+      "spice",
+      "gadget",
+      "kitchen"
+    ],
+    "bathroom": [
+      "towel",
+      "toilet",
+      "shower",
+      "soap",
+      "bath",
+      "bathroom"
+    ],
+    "car": [
+      "motor",
+      "car"
+    ],
+    "storage": [
+      "container",
+      "basket",
+      "storage",
+      "box"
+    ],
+    "pets": [
+      "cat",
+      "grooming",
+      "toy",
+      "bed",
+      "pet"
+    ],
+    "crafts": [
+      "art",
+      "paint",
+      "craft",
+      "brush"
+    ],
+    "travel": [
+      "toiletry",
+      "luggage",
+      "packing",
+      "travel"
+    ],
+    "phone": [
+      "stand",
+      "charger",
+      "earbuds",
+      "phone",
+      "cable",
+      "holder"
+    ],
+    "beauty": [
+      "hair",
+      "skincare",
+      "makeup",
+      "brush"
+    ],
+    "eco": [
+      "reusable",
+      "eco"
+    ],
+    "cleaning": [
+      "cleaning",
+      "brush",
+      "cleaner",
+      "mop",
+      "vacuum"
+    ],
+    "bedding": [
+      "sheet",
+      "pillow",
+      "throw",
+      "duvet",
+      "cushion",
+      "blanket"
+    ],
+    "seasonal": [
+      "gift",
+      "christmas",
+      "birthday"
+    ],
+    "office": [
+      "pen",
+      "desk",
+      "notebook",
+      "mouse",
+      "office",
+      "laptop"
+    ],
+    "lighting": [
+      "strip",
+      "lamp",
+      "led",
+      "light",
+      "solar light"
+    ],
+    "kitchen_gadgets": [
+      "kitchen gadget"
+    ],
+    "sports": [
+      "gym",
+      "sport"
+    ],
+    "home decor": [
+      "candle",
+      "wall art",
+      "decor",
+      "clock"
+    ],
+    "garden": [
+      "solar",
+      "grill",
+      "plant",
+      "outdoor",
+      "garden",
+      "flower"
+    ],
+    "baby": [
+      "baby",
+      "kids"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 5,
+      "bathroom": 5,
+      "car": 2,
+      "storage": 3,
+      "pets": 5,
+      "crafts": 3,
+      "travel": 4,
+      "phone": 4,
+      "beauty": 5,
+      "eco": 2,
+      "cleaning": 4,
+      "bedding": 2,
+      "seasonal": 1,
+      "office": 1,
+      "lighting": 1,
+      "kitchen_gadgets": 1
+    },
+    "ozbargain": {
+      "car": 2,
+      "office": 4,
+      "seasonal": 2,
+      "kitchen": 2,
+      "bathroom": 1,
+      "lighting": 3,
+      "sports": 1,
+      "crafts": 2,
+      "phone": 4,
+      "home decor": 2,
+      "storage": 1,
+      "pets": 2,
+      "travel": 1
+    },
+    "temu": {
+      "crafts": 4,
+      "home decor": 3,
+      "eco": 3,
+      "kitchen": 4,
+      "cleaning": 1,
+      "lighting": 3,
+      "pets": 2,
+      "travel": 2
+    },
+    "etsy": {
+      "crafts": 5,
+      "garden": 1,
+      "office": 3,
+      "lighting": 1,
+      "bedding": 4,
+      "home decor": 4,
+      "eco": 2,
+      "seasonal": 4,
+      "kitchen": 1,
+      "bathroom": 2,
+      "car": 1,
+      "storage": 1,
+      "travel": 1,
+      "phone": 2
+    },
+    "youtube": {
+      "kitchen": 3,
+      "garden": 1,
+      "cleaning": 2,
+      "car": 2,
+      "office": 1,
+      "beauty": 3,
+      "pets": 2,
+      "travel": 1,
+      "seasonal": 1
+    },
+    "google_trends": {
+      "cleaning": 1,
+      "office": 3,
+      "pets": 2,
+      "crafts": 2,
+      "bedding": 1,
+      "travel": 3,
+      "baby": 3,
+      "eco": 2,
+      "seasonal": 1,
+      "kitchen": 1,
+      "garden": 5,
+      "lighting": 2
+    },
+    "reddit": {
+      "kitchen": 5,
+      "bathroom": 1,
+      "car": 2,
+      "office": 4,
+      "pets": 2,
+      "crafts": 2,
+      "travel": 1,
+      "kitchen_gadgets": 1,
+      "seasonal": 2,
+      "cleaning": 3,
+      "lighting": 1,
+      "bedding": 2,
+      "phone": 3,
+      "home decor": 1
+    },
+    "market_intel": {
+      "kitchen": 1,
+      "garden": 4,
+      "car": 2,
+      "office": 1,
+      "sports": 1,
+      "crafts": 3,
+      "beauty": 1,
+      "eco": 3,
+      "storage": 2,
+      "lighting": 1,
+      "pets": 1
+    }
+  },
+  "cross_validated": {
+    "kitchen": 8,
+    "bathroom": 4,
+    "car": 6,
+    "storage": 4,
+    "pets": 7,
+    "crafts": 7,
+    "travel": 7,
+    "phone": 4,
+    "beauty": 3,
+    "eco": 5,
+    "cleaning": 5,
+    "bedding": 4,
+    "seasonal": 6,
+    "office": 7,
+    "lighting": 7,
+    "home decor": 4,
+    "garden": 4
+  },
+  "demand_keywords": [
+    "an airtight",
+    "an under",
+    "and the",
+    "becoming the new",
+    "berry and",
+    "best new movies and",
+    "best selling products on",
+    "dinosaur nacho holder",
+    "everyday",
+    "four trends that will reshape",
+    "from home essentials to fashion",
+    "gardening for",
+    "get back into a routine",
+    "hand gadgets sold on",
+    "leading trends for",
+    "made me buy it",
+    "magnetic eyelashes",
+    "magnetic phone charger",
+    "non stick oven mat liners",
+    "one offs",
+    "posture corrector",
+    "quality of life purchases",
+    "recommend some cool stuff from",
+    "state of",
+    "step into spring with staff",
+    "the best",
+    "the crawling crab",
+    "the viral travel pillow",
+    "these are the",
+    "tiktok made me buy it"
+  ],
+  "season": "summer",
+  "total_queries": 24,
+  "total_results_chars": 65966
+}
