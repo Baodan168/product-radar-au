@@ -1,0 +1,346 @@
+{
+  "category_scores": {
+    "kitchen": 100,
+    "bathroom": 46,
+    "car": 69,
+    "office": 77,
+    "pets": 92,
+    "crafts": 100,
+    "travel": 69,
+    "phone": 92,
+    "beauty": 61,
+    "eco": 69,
+    "cleaning": 50,
+    "storage": 38,
+    "seasonal": 73,
+    "lighting": 77,
+    "kitchen_gadgets": 27,
+    "garden": 88,
+    "sports": 42,
+    "home decor": 57,
+    "bedding": 38,
+    "baby": 38
+  },
+  "category_evidence": {
+    "kitchen": [
+      "spice",
+      "organiser",
+      "kitchen",
+      "mug",
+      "gadget",
+      "cooking"
+    ],
+    "bathroom": [
+      "shower",
+      "bathroom",
+      "bath",
+      "soap",
+      "toilet"
+    ],
+    "car": [
+      "motor",
+      "organiser",
+      "automotive",
+      "car"
+    ],
+    "office": [
+      "organiser",
+      "notebook",
+      "laptop",
+      "pen",
+      "desk"
+    ],
+    "pets": [
+      "pet",
+      "cat",
+      "collar",
+      "bed",
+      "grooming",
+      "dog",
+      "toy"
+    ],
+    "crafts": [
+      "stickers",
+      "tape",
+      "brush",
+      "art",
+      "craft"
+    ],
+    "travel": [
+      "toiletry",
+      "luggage",
+      "packing",
+      "travel"
+    ],
+    "phone": [
+      "phone",
+      "stand",
+      "earbuds",
+      "case",
+      "charger",
+      "holder",
+      "cable"
+    ],
+    "beauty": [
+      "organiser",
+      "hair",
+      "skincare",
+      "makeup",
+      "brush"
+    ],
+    "eco": [
+      "eco",
+      "reusable"
+    ],
+    "cleaning": [
+      "brush",
+      "cleaning",
+      "vacuum",
+      "mop"
+    ],
+    "storage": [
+      "box",
+      "organiser",
+      "basket",
+      "storage",
+      "container"
+    ],
+    "seasonal": [
+      "christmas",
+      "gift"
+    ],
+    "lighting": [
+      "light",
+      "solar light",
+      "led",
+      "strip"
+    ],
+    "kitchen_gadgets": [
+      "kitchen gadget"
+    ],
+    "garden": [
+      "bird",
+      "patio",
+      "plant",
+      "flower",
+      "grill",
+      "garden",
+      "solar",
+      "outdoor"
+    ],
+    "sports": [
+      "fitness",
+      "gym",
+      "water bottle",
+      "yoga",
+      "sport"
+    ],
+    "home decor": [
+      "clock",
+      "decor",
+      "candle"
+    ],
+    "bedding": [
+      "pillow",
+      "duvet",
+      "blanket"
+    ],
+    "baby": [
+      "baby",
+      "kids",
+      "child"
+    ]
+  },
+  "source_signals": {
+    "tiktok": {
+      "kitchen": 5,
+      "bathroom": 4,
+      "car": 2,
+      "office": 2,
+      "pets": 3,
+      "crafts": 4,
+      "travel": 4,
+      "phone": 5,
+      "beauty": 3,
+      "eco": 2,
+      "cleaning": 3,
+      "storage": 1,
+      "seasonal": 2,
+      "lighting": 1,
+      "kitchen_gadgets": 1
+    },
+    "ozbargain": {
+      "garden": 2,
+      "car": 4,
+      "office": 2,
+      "lighting": 2,
+      "eco": 1,
+      "seasonal": 2,
+      "kitchen": 3,
+      "bathroom": 1,
+      "sports": 2,
+      "crafts": 5,
+      "phone": 5,
+      "home decor": 1,
+      "cleaning": 1,
+      "storage": 1,
+      "pets": 2,
+      "travel": 1,
+      "beauty": 1,
+      "kitchen_gadgets": 1
+    },
+    "temu": {
+      "kitchen": 3,
+      "car": 2,
+      "office": 2,
+      "storage": 3,
+      "lighting": 3,
+      "pets": 4,
+      "crafts": 2,
+      "phone": 3,
+      "beauty": 2,
+      "home decor": 2,
+      "eco": 3,
+      "bedding": 1,
+      "seasonal": 1
+    },
+    "etsy": {
+      "kitchen": 2,
+      "bathroom": 1,
+      "office": 1,
+      "pets": 2,
+      "crafts": 5,
+      "travel": 2,
+      "home decor": 3,
+      "eco": 2,
+      "seasonal": 2,
+      "garden": 1,
+      "bedding": 1
+    },
+    "youtube": {
+      "kitchen": 4,
+      "car": 2,
+      "office": 1,
+      "beauty": 4,
+      "seasonal": 1,
+      "bathroom": 1,
+      "cleaning": 1,
+      "crafts": 2,
+      "home decor": 2,
+      "eco": 2,
+      "garden": 1,
+      "lighting": 2,
+      "pets": 2,
+      "sports": 2,
+      "phone": 2,
+      "baby": 2
+    },
+    "google_trends": {
+      "cleaning": 1,
+      "car": 1,
+      "office": 1,
+      "lighting": 3,
+      "pets": 3,
+      "sports": 1,
+      "crafts": 2,
+      "bedding": 1,
+      "travel": 3,
+      "beauty": 1,
+      "baby": 3,
+      "eco": 2,
+      "seasonal": 1,
+      "kitchen": 2,
+      "garden": 7,
+      "phone": 1
+    },
+    "reddit": {
+      "kitchen": 4,
+      "bathroom": 1,
+      "car": 2,
+      "office": 5,
+      "travel": 1,
+      "phone": 4,
+      "seasonal": 2,
+      "cleaning": 3,
+      "lighting": 2,
+      "pets": 1,
+      "bedding": 2,
+      "home decor": 1,
+      "crafts": 1,
+      "beauty": 1
+    },
+    "market_intel": {
+      "kitchen": 3,
+      "car": 1,
+      "office": 2,
+      "lighting": 3,
+      "pets": 3,
+      "sports": 1,
+      "crafts": 2,
+      "bedding": 1,
+      "baby": 1,
+      "kitchen_gadgets": 1,
+      "seasonal": 1,
+      "garden": 4,
+      "storage": 1,
+      "eco": 2
+    }
+  },
+  "cross_validated": {
+    "kitchen": 8,
+    "bathroom": 5,
+    "car": 7,
+    "office": 8,
+    "pets": 8,
+    "crafts": 8,
+    "travel": 5,
+    "phone": 6,
+    "beauty": 6,
+    "eco": 7,
+    "cleaning": 5,
+    "storage": 4,
+    "seasonal": 8,
+    "lighting": 7,
+    "kitchen_gadgets": 3,
+    "garden": 5,
+    "sports": 4,
+    "home decor": 5,
+    "bedding": 5,
+    "baby": 3
+  },
+  "demand_keywords": [
+    "amazon releases its",
+    "amazon unveils its",
+    "and the",
+    "australia ecommerce statistics",
+    "becoming the new",
+    "berry and",
+    "best selling products on",
+    "clothing summer sold on",
+    "customer numbers continue to soar",
+    "cute items sold on",
+    "does anyone do any household",
+    "from home essentials to fashion",
+    "gardening for",
+    "gardening for the",
+    "gift for",
+    "gifts for",
+    "huge bargains on travel essentials",
+    "is your brand ready",
+    "made me buy it",
+    "magnetic eyelashes",
+    "magnetic phone charger",
+    "mini accessories sold on",
+    "moving in",
+    "non stick oven mat liners",
+    "online marketplaces including",
+    "other popular buys are",
+    "peri bottles",
+    "posture corrector",
+    "quality of life purchases",
+    "shop ultra"
+  ],
+  "season": "summer",
+  "total_queries": 24,
+  "total_results_chars": 61825
+}
