@@ -380,6 +380,8 @@ def generate_platform_html(radar_all=None, discovery_all=None, output_path=None)
     # 榜单快照趋势板块数据（2026-12-08）：独立外置 JS，走护栏
     snapshot_all = load_snapshot_trends()
     write_data_js(BASE / 'output' / 'data' / 'snapshot-all.js', 'SNAP_ALL', snapshot_all)
+    from cplus.gen import build
+    build(BASE, snapshot_all)
     # 2026-12-03 瘦身：搜索索引(最大单块,UK 1.2MB)外置懒加载,不再进 PLATFORM_DATA 内联块
     write_data_js(BASE / 'output' / 'data' / 'search-index.js', '__SEARCH_DATA__', search_index)
     (BASE / 'output' / 'data' / 'festival-tab.html').write_text(festival_html, encoding='utf-8'); ok, note = write_data_js(BASE / 'output' / 'data' / 'festivals.js', 'FESTIVALS', festivals_payload)  # 12-03瘦身:节日HTML外置首开注入
