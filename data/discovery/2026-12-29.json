@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T07:10:00+08:00",
+  "scan_date": "2026-12-29",
+  "scan_time": "07:10",
+  "summary": "今日3条候选，覆盖3个主品类（宠物清洁/文具办公/家居DIY），全部通过ABA量化验证（PASS 3/3）。轮换方向：周二宠物用品+文具办公，第三方向取trend_digest今日DIY新上榜粘钩。泳池测试条方向ABA为WEAK（973/月偏窄）按规则淘汰；猫抓板信号真实（Kmart Anko 769评4.8★）但常规瓦楞抓板包装超30×21×6cm红线放弃。无复扫重复项（14天去重已核对，宠物旅行碗/A6手账/姓名贴纸等均已避让）。",
+  "insights": [
+    {
+      "keyword": "self cleaning pet hair remover brush",
+      "keyword_cn": "宠物一键自洁除毛刷",
+      "amazon_keyword": "pet hair remover brush self cleaning for cats dogs",
+      "search_1688": "宠物自洁梳 除毛刷 一键去浮毛",
+      "demand_signals": [
+        "ABA AU验证PASS：'pet hair remover'月搜索2862，购买率1.74%，类目均价A$15.95高于我方价格带=定价优势（keyword_validate 2026-12-29）",
+        "TikTok AU：news.com.au 'TikTok Made Me Buy It'年度盘点收录pet hair remover（A$8.99档，评论'actually magic'），多账号反复出现",
+        "Amazon AU狗毛刷Best Seller类目容量实证：SleekEZ 36,271评/Nidawi 2-in-1 2,069评居头部，类目有真实体量",
+        "季节驱动：AU夏季1-2月为猫狗换毛高峰，除毛工具需求上扬（南半球口径，非北半球冬季逻辑）"
+      ],
+      "trend_score": 72,
+      "trend_score_basis": "ABA月搜2862中等体量+购买率1.74%健康+社媒AU实证+换毛季窗口，扣分项：低价段已有若干<50评新品卡位",
+      "trend_direction": "up",
+      "reason": "AU进入1-2月换毛高峰，'pet hair remover'ABA搜索稳定且类目均价A$15.95，A$12.99自洁款有价差空间；社媒热度已由news.com.au盘点背书，属可持续趋势非单账号爆款",
+      "action": "定价A$12.99；1688搜'宠物自洁梳'，采购¥2.5-4/把（百万级现货货源密集），首单200-300件空运试单，重量约80-120g合规",
+      "competition": "头部SleekEZ 36,271评(A$55.25高端)、BioSilk 3,999评、Nidawi 2,069评(A$16.99)；$7.99-12.74低价段存在<50评新品但无绝对霸主，品牌集中度中等；差异化点=一键自洁+按摩珠齿+双色",
+      "signal_scores": {
+        "trend": 72,
+        "gap": 65,
+        "profit": 90,
+        "final": 75,
+        "recommendation": "BUY-AIR",
+        "profit_window": "4-8周（1-2月换毛季+社媒热度延续）"
+      }
+    },
+    {
+      "keyword": "double sided tape runner",
+      "keyword_cn": "手账双面点状胶带跑轮（6支装）",
+      "amazon_keyword": "double sided tape runner for scrapbooking journaling",
+      "search_1688": "点状胶带 双面胶带跑轮 手账修正带",
+      "demand_signals": [
+        "ABA AU验证PASS且全场最强：'double sided tape'月搜索9920，购买率3.42%（四方向最高），均价A$12.99与我方价格带完全重合（keyword_validate 2026-12-29）",
+        "Kmart本土交叉验证：在售'Soft Girl Era'Scrapbook Kit A$7+双面胶带4.8★28评，scrapbooking为Kmart现行主推品类",
+        "Amazon AU Hot New Releases文具榜：6支装双面胶带跑轮A$9.99新品上榜，评数个位数=窗口期",
+        "季节驱动：1月底Back to School文具采购季+1月暑期手账/journaling活动期，OfficeWorks'Under $10 desk accessories'内容页同月主推文具"
+      ],
+      "trend_score": 76,
+      "trend_score_basis": "ABA近万月搜+3.42%购买率极强+Kmart双渠道验证+新品窗口期，扣分项：Kmart单支A$4价格锚压低溢价空间",
+      "trend_direction": "up",
+      "reason": "scrapbooking是AU本土正在上升的文具子趋势（Kmart本月新上主题套装），BTS文具季叠加，胶带跑轮细分在Amazon端仍是评数个位数的新品蓝海窗口，先发者可吃BTS流量",
+      "action": "定价A$9.99（6支装组合差异化对抗Kmart单支A$4锚点）；1688搜'点状胶带'，¥1.8-2.9/支，6支成本约¥8-12，首单300-500支空运，单支约12g全套<100g合规",
+      "competition": "Amazon胶带跑轮细分竞争极低（新品<10评）；广义'double sided tape'头部3M Scotch 13,117评占桌面款，胶带跑轮形态集中度低；Kmart A$4单支为最大价格威胁，靠6支装+BTS场景词规避正面冲突",
+      "signal_scores": {
+        "trend": 76,
+        "gap": 80,
+        "profit": 60,
+        "final": 74,
+        "recommendation": "BUY-AIR",
+        "profit_window": "3-5周（BTS文具季1月底-2月初，窗口偏短需快）"
+      }
+    },
+    {
+      "keyword": "self adhesive wall hooks",
+      "keyword_cn": "免打孔强力无痕粘钩（10只装）",
+      "amazon_keyword": "heavy duty self adhesive wall hooks no drilling",
+      "search_1688": "免打孔粘钩 强力 无痕挂钩",
+      "demand_signals": [
+        "ABA AU验证PASS：'wall hooks'月搜索5092（今日三方向最大），Top3点击集中度仅18%=头部未垄断、新品可切入（keyword_validate 2026-12-29）",
+        "trend_digest 2026-12-29 DIY榜新上榜：Gabeeriso 20 Pack Adhesive Wall Hooks进入Hot New Releases，当日实采页为最新信号",
+        "本土结构需求：AU租房比例约30%，no-drill免打孔是租房硬刚需，全年稳定+1月底开学搬家/返校布置小高峰",
+        "主流搜索词'move in essentials/back to school dorm'带动的粘钩采购在1月为AU峰值（BTS窗口）"
+      ],
+      "trend_score": 74,
+      "trend_score_basis": "ABA月搜5092+集中度18%结构优+当日榜单新上榜实证+租房刚需全年托底，扣分项：品类无强社媒热度、属稳态需求",
+      "trend_direction": "flat-up",
+      "reason": "粘钩是'低搜索波动+高结构需求'品类：5092月搜且Top3仅18%意味着长尾商品都能分到量；DIY榜今日新上榜证明该形态正被平台流量扶持，BTS搬家季1月底再抬一手",
+      "action": "定价A$12.99（10只装，20只装约300g超重红线故取10只）；1688搜'免打孔粘钩'¥1.2/个（300起批）+单钩承重数据需实测≥5kg，首单300-500套空运，10只约150g合规",
+      "competition": "3M Command占A$20+高价段品牌位，低价段分散无霸主（集中度低）；今日新上榜Gabeeriso 20只装评数少，正面竞品=同款白牌20只装，我方以10只装+承重实测数据+透明背胶无痕差异化",
+      "signal_scores": {
+        "trend": 74,
+        "gap": 78,
+        "profit": 70,
+        "final": 75,
+        "recommendation": "BUY-AIR",
+        "profit_window": "4-8周（BTS搬家季+全年租房刚需，非脉冲型）"
+      }
+    }
+  ],
+  "trend_forecast": "① Back to School窗口（第4-5周，约1/19-2/1，AU中小学1月底开学）：文具采购为1月最大脉冲，胶带跑轮/铅笔袋配件/饭盒铭牌类持续走热；空运死线约01/05-01/08，过线则BTS主流量吃不到，只剩补单尾量。注意：姓名标签贴纸12-28已推，同主品类不再复推，找差异化配件（如挂钩式水壶牌、饭盒隔层卡扣）。② 情人节（第7周，2/9-2/15，Valentine's Day 2/14）：装饰+贺卡+桌面摆件需求2月初起跳；空运死线约01/19-01/22。心形硅胶模具/心形拉花/木贺卡12月中下旬已推，本轮应避开'心形'重复主品类，转向情人节桌面氛围件（亚克力立牌、爱心串灯为电子件不可做，可选纸质立体贺卡套装或毛毡信封挂饰以外的新形态）。③ 澳洲日Australia Day 1/26（第5周）：绿金配色派对布置最后一波，空运死线约01/05；澳日气球花环12-26已推，若补货只做同ASIN复购不建议新开链接。④ 夏季延续至2月底：泳池/沙滩配件需求高位横盘，第4-6周仍有量；空运死线约01/12-01/19；泳池水质测试条今日ABA验证WEAK（973/月偏窄）按规则淘汰，说明该细分体量不足以支撑独立投放，泳池方向若做应往轻小高频件（发绳泳夹/防水收纳包类）找信号。⑤ 宠物换毛季1-2月：除毛刷/粘毛器搜索随掉毛高峰走强，空运死线约01/12，本周已直接产出除毛刷insight，属当下即可执行的窗口。⑥ 2月中旬起入秋过渡（第8周后）：户外戏水品类衰减，关注秋款轻便徒步/野餐配件的早期信号，暂不写为窗口。总体：未来4-8周内BTS文具季（死线最近，约01/05）与情人节（死线约01/19）为两个必须卡点的脉冲，粘钩与除毛刷为非脉冲稳态窗口，采购排期应先卡文具季。"
+}
