@@ -1,175 +1,163 @@
 {
- "date": "2026-12-29",
- "prev_date": "2026-12-28",
+ "date": "2026-12-30",
+ "prev_date": "2026-12-29",
  "new_entries": {
   "Kitchen": [
    {
-    "asin": "B0H4G516V3",
-    "title": "B.Box Kid's Bento Lunchbox and Snack Tubs Bundle 3-Piece Set for School and Sports, Midnight/Ocean"
+    "asin": "B0D6Y57FQ4",
+    "title": "INKBIRD Wireless Digital BBQ Thermometer INT14BW WiFi Bluetooth Food Probes | ±1℃ Precision IP67 Waterproof, Pre-alarm & Time"
    },
    {
-    "asin": "B0DJTX56F6",
-    "title": "Sodastream Fizz & Go Stainless Steel, 0.9L Double Insulated Carbonated Drinks Bottle, Keeps Hot or Cold For 12hrs, Compatible"
+    "asin": "B07KP2NS28",
+    "title": "Breville BES010CLR the Eco Liquid Descaler 1L | Remove limescale from espresso machines, kettles and coffee makers with this"
+   },
+   {
+    "asin": "B00BMTWS9E",
+    "title": "Victorinox 6-Piece Wavy Edge Steak and Tomato Knife, Round Tip, Black, 6.7833.6"
+   },
+   {
+    "asin": "B07KP87D4T",
+    "title": "Breville Eco Coffee Residue Cleaner, 8 Pack, Clear, BES012CLR"
+   },
+   {
+    "asin": "B07856RRDW",
+    "title": "OXO Good Grips POP 2.0 Big Square Storage Container, 4.2 Litre"
+   },
+   {
+    "asin": "B0D54PM77N",
+    "title": "TrendPlain 470ml 2 in 1 Olive Oil Dispenser, Light - Blocking Glass Olive Oil Spray Bottle for Cooking with Stickers - Essent"
    }
   ],
   "Garden": [
    {
-    "asin": "B0G6Y19YMS",
-    "title": "175-Count 7-Way Hot Tub & Pool Test Strips - Accurate Test Bromine, Total Alkalinity, pH, Free Chlorine, Total Hardness, Cyan"
-   },
-   {
-    "asin": "B0CHRX8TDL",
-    "title": "Menbyci Collapsible Folding Wagon, Portable Large Wagon Garden Cart with Wheels, Load Capacity 200kg Beach Wagon, 10CM Wide B"
-   },
-   {
-    "asin": "B0FYCLLWPH",
+    "asin": "B0FLJXCM33",
     "title": "RESTMO Garden Hose Nozzle, Heavy Duty Garden Hose Spray Gun | Metal Water Sprayer with 7 Patterns and Flow Control, Ideal to"
    },
    {
-    "asin": "B09CKZGBC7",
-    "title": "Govee Thermometer Hygrometer WiFi Smart Room Temp Humidity Monitor 1 Pack | App Notification Alert, Remote Monitor, 2 Years D"
+    "asin": "B07WGB915T",
+    "title": "Hills Iconic Garden Hose 12mm x 15m"
    },
    {
-    "asin": "B07WMK65VC",
-    "title": "Amazon Basics Picnic Blanket with Waterproof Backing, 200 x 200 cm"
+    "asin": "B0BRRWPYTG",
+    "title": "Insoma Outdoor Garden Hose Faucet Timers, Programmable Water Sprinkler Timer with Rain Delay/Manual/Automatic Drip Irrigation"
    },
    {
-    "asin": "B0CYKXH8M3",
-    "title": "Zettum Grill Cover for Weber Q Series - 7111 BBQ Cover for Weber Q2000 and Q200 Series Gas Grill Heavy Duty & Waterproof, for"
+    "asin": "B0CDXSB4YD",
+    "title": "Bestway PVC Tarpaulin Diameter 370, Black, Round"
+   },
+   {
+    "asin": "B0D9Q51PZV",
+    "title": "Zettum Grill Cover for Weber Q2000/3000 Series, Grill Cover for 7112 Grill Heavy Duty & Waterproof, PU Cover for Weber Q3200,"
+   },
+   {
+    "asin": "B0HCH7NN5W",
+    "title": "Menbyci Foldable Wagon Trolley, 100kg Load Collapsible Wagon Cart with All-Terrain Wheels, Mini Lightweight Wagon Stroller, P"
    }
   ],
   "DIY": [
    {
-    "asin": "B0GSX5DKPV",
-    "title": "Gabeeriso 20 Pack Adhesive Wall Hooks Heavy Duty Self Adhesive Drill Free | Self-Adhesive Towel Hooks Hold Coats and Hats Wit"
+    "asin": "B09YR9Y2Z8",
+    "title": "Chair Leg Floor Protectors 24PCS Furniture Sliders for Hardwood Floors | Silicone Chair Leg Protectors for Protecting Floors"
    },
    {
-    "asin": "B074843GXQ",
-    "title": "Belkin 8 Outlet Surge Protector Powerboard 2 USB 2m Lead White and Grey | Protect Home and Office Electronics Using Eight Out"
+    "asin": "B07484QM9T",
+    "title": "Belkin 6-Outlet Surge Protection Strip with 2M Power Cord, White/Grey, (BSV603au2M)"
    },
    {
-    "asin": "B0GSTNXN7Y",
-    "title": "LENCENT Universal Travel Adapter, Type B/E/F/D/G/I/L/M/N International Plug | Worldwide Power Adapter Set for US, UK, EU, Ita"
+    "asin": "B0751S46TS",
+    "title": "3M Command Adhesive Replacement Strips for Medium Hooks, White, 36 Pieces | Refill bonds securely and releases cleanly from s"
    },
    {
-    "asin": "B08DFQSD49",
-    "title": "Gorilla Heavy Duty Double Sided Mounting Tape 25mm x 1.5m Hold 6.8kg Black | Industrial strength, weatherproof, instant hold"
+    "asin": "B09MKDZHW3",
+    "title": "LEVSUPTY 6 Pack Wireless Interconnected Photoelectric Smoke Alarms, AS 3786:2014 Certified, 10-Year Sealed Battery, Pre-Linke"
    },
    {
-    "asin": "B0BHJ5TD4F",
-    "title": "Gorilla Aluminium Single Sided 4 Step Household Compact Ladder"
+    "asin": "B0DJ72CRXR",
+    "title": "2 Pack Japan Travel Adapter, Type A Plug Adapter AU to US, JP, Thailand, China, Canada, Mexico, Philippines, Travel Power Plu"
    },
    {
-    "asin": "B0F37FD8CH",
-    "title": "One Beat Power Board Surge Protected, 1.5M Extension Cord, Power Outlet | 6 AC Outlets & 4 USB Ports (2×USB-C), AU Standard T"
-   },
-   {
-    "asin": "B0BQHMRF3L",
-    "title": "FANACAN Precision Screwdriver Set for iPhone, MacBook, PS5, Switch | Magnetic Torx, Phillips & Y-type bits; for phones, lapto"
+    "asin": "B0751VFF2P",
+    "title": "3M Command Adhesive Replacement Strips for Large Hooks, White, 20 Pieces | Refill bonds securely and releases cleanly from sm"
    }
   ],
   "Sports": [
    {
-    "asin": "B0C3W7GM67",
-    "title": "Speedo Unisex Kid's Biofuse 2.0 Goggles"
-   },
-   {
-    "asin": "B0BZZSC2J2",
-    "title": "RAYMYLO 3.8L Insulated Water Bottle, Triple Wall Vacuum Stainless Steel | Cold 48 Hrs, Hot Drinks 24 Hrs,Leak Proof & Non-BPA"
-   },
-   {
-    "asin": "B0HM6NLX8M",
+    "asin": "B0HM6T7RJQ",
     "title": "Everfit 3 in 1 Walking Pad Treadmill 12% Incline Under Desk 38/40cm Belt | Walking Pad Portable Treadmill with 6 Preset Progr"
    },
    {
-    "asin": "B0G63SMWP8",
-    "title": "FEIERDUN NICEPEOPLE Strength Training Weight Bench for Home Gym, Full Body Workout Bench with 8 Backrests for Chest Shoulders"
+    "asin": "B06XH2VQGC",
+    "title": "HOTHANDS Hand Warmers Pair Value Pack Air Activated Warmers Up to 10 Hours of Heat, 5 Count"
    },
    {
-    "asin": "B09LXJB8DP",
-    "title": "Thermacell EX90 Rechargeable Mosquito Repeller, DEET-Free, 40H Protection | Covers 28 m². Water-resistant rechargeable repell"
-   },
-   {
-    "asin": "B0HJ5148TJ",
-    "title": "Aegend Swim Goggles 2 Pack,Adult Swim Goggles,Polarized Swimming Goggles | Pool Goggles Adult for Men Women Youth, 2 Pack Adu"
-   },
-   {
-    "asin": "B0DK4XYFQS",
-    "title": "PORIYA Vibration Machine Exercise Platform,150kg Capacity,1-999 Speed Levels,Remote Control Full Body Fitness Vibrating Plate"
-   },
-   {
-    "asin": "B01C9SKZV4",
-    "title": "PROIRON Cast Iron Kettlebell Weight for Home Gym Fitness & Weight Training (4KG-24KG)"
-   },
-   {
-    "asin": "B09G6M8JLK",
-    "title": "Blukar Head Torch Rechargeable, Super Bright Lightweight Headlamp-8 Modes | Headlight with Red Warning Lights,Sensor Control,"
+    "asin": "B07F1ZB48H",
+    "title": "Amazon Basics Vinyl Kettlebell, 15lbs / 6.8kg"
    }
   ],
   "Office": [
    {
-    "asin": "B0H22S6524",
-    "title": "500Pcs Freezer Labels, Waterproof Write-On Removable Stickers | 1x1.77inch Colored Labels; Removable Writable Adhesive for Ja"
+    "asin": "B0CLGZZXL8",
+    "title": "KAPASKI Gel Pens, 5 Pcs 0.5mm Japanese Black Ink Pens Fine Point Smooth Writing Pens with Silicone Grip, High-End Series Meta"
    },
    {
-    "asin": "B0H5K2RRN5",
-    "title": "Postage Bags for Clothes 20 Pack 12x15.8 Inch Pink | Parcel for Posting - Self Seal Postal Packaging - Tear Resistant Mailing"
+    "asin": "B0DT18YNVD",
+    "title": "2027 Yearly Wall Calendar Wet & Dry Erase Laminated Planner Large 86x61cm | Jan. 2027 to Dec. 2027 Yearly Wall Planner, Rever"
    },
    {
-    "asin": "B079TKZ788",
-    "title": "STABILO swing cool Pastel Highlighter - Wallet of 6 Assorted Colours"
+    "asin": "B00144862U",
+    "title": "Sharpie Ultra Fine Marker, Black (Pack of 2) | Marks on Most Surfaces, Quick-Drying Ink, Water and Fade-Resistant, Ultra Fine"
    },
    {
-    "asin": "B0DT1C6NXQ",
-    "title": "2027 Wall Calendar Wet & Dry Erase Laminated Planner Large XL 122x81cm | Jan. 2027 to Dec. 2027 Yearly Wall Planner, Reversib"
+    "asin": "B0D78VNFNJ",
+    "title": "Lonely Oak Bullet Dotted Journal Notebook A5 Daily Journal for Men & Women | 120GSM Acid-Free Paper Grid Travel Journaling wi"
    },
    {
-    "asin": "B0G64N3TVG",
-    "title": "Postage Bags for Clothes 20 Pack Black 12x16 Inch | Parcel for Posting - Self Seal Postal Packaging - Tear Resistant Mailing"
+    "asin": "B0769V6GVN",
+    "title": "EOOUT 16pcs Mesh Zipper Pouch Document Bag Zip File Folders, Letter Size/A4 Size, for Office Supplies, Travel Storage Bags, 8"
    },
    {
-    "asin": "B00T3ROM9G",
-    "title": "Amazon Basics Low-Odor Chisel Tip Dry Erase White Board Marker, Assorted Colors - Pack of 12"
-   },
-   {
-    "asin": "B003W0P2SA",
-    "title": "3M Scotch 142 Heavy Duty Clear Packaging Tape with Dispenser, 48mm x 20.3m | Extra-strong seal for shipping, moving and box s"
-   },
-   {
-    "asin": "B0DNMM4BKW",
-    "title": "Honeycomb Packing Paper Roll, Protective Wrap for Shipping 30CM x 10M Brown | For packing material, recyclable design, cushio"
+    "asin": "B0CK17HGM9",
+    "title": "Label Maker Tape Refills 4-Pack Ptouch TZe 231, TAAUS Tz Tape Replacement for Brother P Touch PTD400 PTD400AD PTH110 PTD600 P"
    }
   ],
   "Health": [
    {
-    "asin": "B082PNBG43",
-    "title": "Morning Fresh Raspberry & Apple Dishwashing Liquid, 900 milliliters"
+    "asin": "B00NTCH52W",
+    "title": "Amazon Basics AA High-Performance Alkaline Batteries, 20 Count (Pack of 1), 10-Year Shelf Life, Easy to Open Value Pack"
    },
    {
-    "asin": "B0771R4VY6",
-    "title": "Listerine Pocketpaks Oral Care Strips Cool Mint Value Pack 72 | Helps kill germs for a clean mouth feeling, dissolving instan"
+    "asin": "B09DTD2DMK",
+    "title": "Sard Super Power Stain Remover Trigger 420ml | Rapid Targeted Action, with the Power of Enzymes, Effective on All Tough Stain"
+   },
+   {
+    "asin": "B088LM483X",
+    "title": "Duracell Specialty Lithium Coin CR2032, 4 Pack Batteries"
+   },
+   {
+    "asin": "B00C1W3GN8",
+    "title": "Colgate Plax Antibacterial Mouthwash, Freshmint, Alcohol Free, 1L | Kills 99.9% germs, 24/7 bad breath control, helps with dr"
+   },
+   {
+    "asin": "B085P4GVBY",
+    "title": "Fluffy Concentrate Fabric Conditioner, Warm Vanilla & Creamy Coconut, 1.9L | Divine Blends, long-lasting fragrance, luxurious"
+   },
+   {
+    "asin": "B07C5NZKWN",
+    "title": "Hydralyte Orange Flavoured Effervescent Electrolyte 40 Tablets - Great for Running, Sports & Daily Hydration - Convenient & S"
    }
   ],
   "Pets": [
    {
-    "asin": "B0BTH7WRQR",
-    "title": "Dine Adult Wet Cat Food Slices with Chicken and Turkey 85g Tray, 28 Pack | Adult Cats, Complete & Balanced, Real Meat, Succul"
+    "asin": "B0BTH85BHY",
+    "title": "Dine Adult Wet Cat Food Saucy Morsels with Salmon & Tuna 85g Tray, 28 Pack | Adult Cats, Complete & Balanced, Real Meat, Real"
    },
    {
-    "asin": "B0BWXD6M1R",
-    "title": "Whiskas Adult Wet Cat Food Chicken Favourites in Jelly 85g Pouch, 60 Pack | Adult Cats, Complete & Balanced, All Daily Nutrit"
+    "asin": "B0CY8SBV99",
+    "title": "Petz Park Probiotics for Dogs, Dog Probiotic Powder, Gut Health, 45 Scoops | Paw Licking + Gut Support, Firmer Stools, Pre +"
    },
    {
-    "asin": "B07GRRZLGP",
-    "title": "Feline First Premium Clumping Cat Litter 14kg - Premium Clumping Cat Litter for Easy Cleaning, Odour Control, and Long-Lastin"
-   },
-   {
-    "asin": "B000255PFI",
-    "title": "Seachem 435 Prime Concentrated Conditioner 100 ml, 100 ml"
-   },
-   {
-    "asin": "B00J2DRUYA",
-    "title": "FANCY FEAST Delights with Cheddar Adult Wet Cat Food Grilled Collection 24x85g"
+    "asin": "B0DB8FBR1H",
+    "title": "Fussy Cat Grain Free Adult Dry Cat Food, Salmon Whitefish Olive Oil, 2.5kg | Australian-Made Complete Nutrition with Real Sal"
    }
   ]
  },
@@ -178,428 +166,404 @@
    "asin": "B0H5CDX7XP",
    "title": "LENCENT Universal Travel Adapter, Type B/E/F/D/G/L/M International Plug | Worldwide Power Adapter Set for EU, US, UK, India,",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B07CNLS5Z1",
    "title": "CyberPower 8 Outlet Power board with 2 USB charge port, Surge and Overload Protection, EMI and RFI Filtration, 2m Cable, On/O",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B085VRFR81",
    "title": "LENCENT 2 Pack Europe to Australia Plug Adapter | Germany Korea to AU Outlet Plug Adaptor, European to New Zealand Travel Hou",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B08NTKT5DY",
    "title": "HPM Standard 6 Outlet Powerboard Black",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0786Y5K5W",
    "title": "HPM Standard 4 Outlet Powerboard White",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0F95PFMZJ",
    "title": "Blink Outdoor Camera 2K+ (newest model) — Wireless smart security camera, 2K video resolution, DIY install, enhanced audio, u",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0DWFRCSGQ",
    "title": "One Beat Power Board Surge Protected,1.5M Extension Cord,Travel Essentials | 4 AC Outlets & 4 USB Ports (2×USB-C), AU Standar",
    "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B084Z5QZR2",
-   "title": "meross Smart Garage Door Opener Remote Apple HomeKit Compatible, Auto Close | App & Voice Control, Real-time Notification, Do",
-   "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0DPMWHJRB",
    "title": "meross Mini Smart Plug with Energy Monitor 10A 4 Pack, App & Voice Control | Real-time Notification, Timer Schedules, Auto On",
    "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0H6PZ9ZNL",
-   "title": "LENCENT Japan Travel Adaptor, AU to Japan US China Power Adapter with USB C | Type A Plug International Travel Essential for",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0CDCL38KZ",
-   "title": "Tapo C200P2 1080p Pan/Tilt Wi-Fi Security Cameras, Night Vision, 2-Pack | 1080p Full HD, 2 Cameras with 360° Pan/Tilt, Motion",
-   "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0C1KSDNW1",
    "title": "Loctite Super Glue Liquid, Clear Adhesive, Control Bottle, 3g | Shock and Dishwasher-Proof Formula, Multi-Application Use, Pr",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "asin": "B0H6PZ9ZNL",
+   "title": "LENCENT Japan Travel Adaptor, AU to Japan US China Power Adapter with USB C | Type A Plug International Travel Essential for",
+   "cat": "DIY",
+   "streak": 3
   },
   {
    "asin": "B077D9PK9G",
    "title": "Korjo Travel Adaptors from Australia to Europe, Japan, USA, UK, India and South Africa",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
-   "asin": "B07VPFKLK9",
-   "title": "SAA Approved UK/US/Canada to AU/NZ Travel Adaptor Plug with Insulated Pins, UK/US Plug Convert to 3-Pin Australian/New Zealan",
+   "asin": "B084Z5QZR2",
+   "title": "meross Smart Garage Door Opener Remote Apple HomeKit Compatible, Auto Close | App & Voice Control, Real-time Notification, Do",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
-   "asin": "B0DKMVH6GL",
-   "title": "Shark HydroVac Pro XL Cordless 3-in-1 Vacuum & Hydro Mop, Charcoal Grey | Self-cleaning cordless vacuum & hydro mop, multi-su",
+   "asin": "B0CDCL38KZ",
+   "title": "Tapo C200P2 1080p Pan/Tilt Wi-Fi Security Cameras, Night Vision, 2-Pack | 1080p Full HD, 2 Cameras with 360° Pan/Tilt, Motion",
    "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0DHXG8B91",
-   "title": "One Beat Power Board with USB C,Travel Powerboard with 1.2M Extension Cord | Power Strip with 2 Outlets 4 USB Ports(2USB C 2U",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B07Y5CNKV7",
-   "title": "HPM Household Duty Extension Lead White 3m",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B09YR8NQC3",
-   "title": "Chair Leg Floor Protectors 24PCS Furniture Sliders for Hardwood Floors | Silicone Chair Leg Protectors for Protecting Floors",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B07HNRGSF6",
-   "title": "3M Command Narrow Picture Hanging Strips, Damage-Free Adhesive, 12 Pairs | Holds frames and wall art up to 5.44kg, weatherpro",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B08SJ7MLRR",
-   "title": "Tapo P100 Smart, App Control, Smart Home, Voice Control, Away Mode | Compact Smart Plug, Schedule & Timer, Away Mode, Remote",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0751RPD3V",
-   "title": "3M Command Medium Utility Wall Hooks, No Nails, 9 Hooks and 12 Strips | Hang keys, hats, utensils and small bags up to 1.36kg",
-   "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B07NY432P1",
    "title": "Medicom Nitrile",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "asin": "B07Y5CNKV7",
+   "title": "HPM Household Duty Extension Lead White 3m",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B07VPFKLK9",
+   "title": "SAA Approved UK/US/Canada to AU/NZ Travel Adaptor Plug with Insulated Pins, UK/US Plug Convert to 3-Pin Australian/New Zealan",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B08SJ7MLRR",
+   "title": "Tapo P100 Smart, App Control, Smart Home, Voice Control, Away Mode | Compact Smart Plug, Schedule & Timer, Away Mode, Remote",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0DHXG8B91",
+   "title": "One Beat Power Board with USB C,Travel Powerboard with 1.2M Extension Cord | Power Strip with 2 Outlets 4 USB Ports(2USB C 2U",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0DKMVH6GL",
+   "title": "Shark HydroVac Pro XL Cordless 3-in-1 Vacuum & Hydro Mop, Charcoal Grey | Self-cleaning cordless vacuum & hydro mop, multi-su",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B07HNRGSF6",
+   "title": "3M Command Narrow Picture Hanging Strips, Damage-Free Adhesive, 12 Pairs | Holds frames and wall art up to 5.44kg, weatherpro",
+   "cat": "DIY",
+   "streak": 3
   },
   {
    "asin": "B08CC254TW",
    "title": "Roccar Handheld Bidet Sprayer for Toilet, Spray Attachment with Hose for Feminine Wash, Baby Cloth Diaper Washer, Stainless S",
    "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B077RS8Y2T",
-   "title": "Raid Max Cockroach Baits, 12 Pack | Pest Control",
-   "cat": "Garden",
-   "streak": 2
-  },
-  {
-   "asin": "B08KFXYN84",
-   "title": "Gardeon Outdoor Storage Box 270L Lockable Container Cabinet Bench Black | Large Lockable Tool Deck Boxes Bench Garden Shed St",
-   "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B07WCR5Y4B",
    "title": "TempPro TempAir Digital Hygrometer Indoor Thermometer Humidity Meter | Room Thermometer with Temperature and Humidity Monitor",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "asin": "B077RS8Y2T",
+   "title": "Raid Max Cockroach Baits, 12 Pack | Pest Control",
+   "cat": "Garden",
+   "streak": 3
   },
   {
    "asin": "B07JMXL6K5",
    "title": "EEEKit 6-Pack Hygrometer Thermometer Digital LCD Monitor Indoor Outdoor Humidity Meter Gauge for Humidifiers Dehumidifiers Gr",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B00MYIS7YW",
    "title": "Terro Liquid Ant Killer Baits(6 Bait Stations Net Contents 2.2fl.oz/0.36fl.oz)",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
-   "asin": "B01H1R0K68",
-   "title": "TempPro TP50 Digital Hygrometer Indoor Thermometer with Max/Min Records | Room Thermometer and Humidity Monitor with Large LC",
+   "asin": "B0BN392ZH3",
+   "title": "BinKill Wheelie Bin Protector 10.5g – Kills Flies & Maggots Instantly",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B07LB46GY4",
    "title": "Genuine Fisher & Paykel Water Filter Cartridge #847200 | Replacement Part, IAPMO Certified Filters to Remove Contaminants, Ch",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "asin": "B0768NSCB5",
+   "title": "Mortein Kill & Protect Cockroach Baits, 12 Baits",
+   "cat": "Garden",
+   "streak": 3
+  },
+  {
+   "asin": "B01H1R0K68",
+   "title": "TempPro TP50 Digital Hygrometer Indoor Thermometer with Max/Min Records | Room Thermometer and Humidity Monitor with Large LC",
+   "cat": "Garden",
+   "streak": 3
+  },
+  {
+   "asin": "B0BPXF4YJ1",
+   "title": "HATUSOKU Digital Thermometer and Hygrometer with Comfort Face Display, Hygrometer, Stand, Magnet, Hanging, Simple, Infectious",
+   "cat": "Garden",
+   "streak": 3
   }
  ],
  "new_entries_nr": {
   "Kitchen": [
    {
-    "asin": "B0HQG5R6JC",
-    "title": "Air/less Coffee Bean Vacuum Canister 1.8L Black, Airtight with CO2 Valve | Airless Storage Jar, Holds 550g, Press-Down Air Ex"
+    "asin": "B0HQG5XMX1",
+    "title": "Air/less Stainless Steel Coffee Canister 1.8L, Airtight Vacuum, CO2 Valve | Airless Storage Jar, Holds 550g, Press-Down Air E"
    },
    {
-    "asin": "B0HD6NQ85D",
-    "title": "Medcogia Over The Sink Multipurpose Roll-Up Dish Drying Rack | Stainless Steel Dish Rack Foldable Drainer Rack Kitchen Draini"
+    "asin": "B0HS32QY3G",
+    "title": "Ceramic Berry Washing Bowl with Auto-Spin Drainage 16cm (Green) | Self-Draining, Fruit Washing, Spinning Mechanism, Ceramic M"
    },
    {
-    "asin": "B0HRZCYQWL",
-    "title": "50-Pieces 8mmx3mm Mini Magnets for Crafts, Magentic Board, Whiteboard, Fridge,Crafts,Office & School"
+    "asin": "B0HKR1TBRH",
+    "title": "Donna Hay by GreenPan Loaf Pan, 24CM x 7.5CM | PFAS-Free Non-Stick, Heavy-Duty Aluminised Steel, Reinforced for Strength, Eas"
    },
    {
-    "asin": "B0HP91N4PB",
-    "title": "1Pcs Heavy Duty Kitchen Scissors Sharp Stainless Steel Shears (Black) | Sharp Stainless Steel Blades For Fish Meats Bones Pou"
+    "asin": "B0HMBL95SC",
+    "title": "10kg Rice Dispenser, Airtight Rice Storage Container with Measuring Cup | Moisture Proof & Pest Repellent Grain Dispenser, 22"
    },
    {
-    "asin": "B0HLFW5HZK",
-    "title": "Spardar 2027 8 PCS Upgraded Teak Wooden Kitchen Utensils Set, Wooden Cooking Utensils, Smooth Splinter-Free Wood Grain, Safe"
+    "asin": "B0HMW59GKG",
+    "title": "Kitchen Shears for Food, Stainless Steel Heavy Duty Kitchen Scissors, Multifunctional Sharp Cooking Scissors for Chicken, Tur"
    },
    {
-    "asin": "B0HNP76XBL",
-    "title": "Yavira Insulated Lunch Bag, Reusable Cooler Box -8L | Insulation Lunch Bag for Men & Women, Waterproof Easy to Clean Cooler B"
+    "asin": "B0HPFY13ZS",
+    "title": "Small Magnets(8x2mm,5X3mm),Round for Refrigerator, Cylinder, Fridge, Office, Whiteboard, for Crafts (Silver,10x2.6mm-40pcs.)"
    },
    {
-    "asin": "B0HS3HXH1Y",
-    "title": "Ceramic Berry Washing Bowl with Auto-Spin Drainage 16cm (White) | Self-Draining, Fruit Washing, Spinning Mechanism, Ceramic M"
+    "asin": "B0HMGTNLR7",
+    "title": "4 Pack Stainless Steel Snack Containers with Silicone Lids, Leakproof Bento Snack Boxes, Reusable 3 Compartment Metal Lunch C"
    },
    {
-    "asin": "B0HMWDTPC8",
-    "title": "4 Pack Retractable Towel Clips, Self-Adhesive No-Drill Design | 60cm Steel Cord, Automatic Rewind, Silver Metal Clips for Kit"
+    "asin": "B0HV7GCDRN",
+    "title": "Small Magnets(8x2mm,5X3mm),Round for Refrigerator, Cylinder, Fridge, Office, Whiteboard, for Crafts (Silver,6x3mm-100pcs.)"
    },
    {
-    "asin": "B0HN4F9XDQ",
-    "title": "15kg Airtight Rice Storage Container, Cereal Dispenser with Measuring Cup | 33lbs Large Capacity, Clear Kitchen Storage Box w"
+    "asin": "B0HPFV7TXJ",
+    "title": "3-in-1 Silent Coffee Knock Box Set, 4.9\" Espresso Bin with Mat & Brush | Silent Barista Espresso Knock Box with Tamping Mat &"
    }
   ],
   "Garden": [
    {
-    "asin": "B0HLFTYBGY",
-    "title": "200 * 200Cm Picnic Mat,Three-Layer Thickened Waterproof Blanket,Portable Beach Mat,Sandproof,Machine Washable,with Leather Ha"
+    "asin": "B0GXV57KYP",
+    "title": "30M/100 FT Dual-Line Misting Cooling System with 24 Brass Nozzles | Outdoor Water Mister Kit, Misting Hose for Patio, Backyar"
    },
    {
-    "asin": "B0GL1GL19X",
-    "title": "Tsffsy 2-Pack Type II Pool Filter Cartridges for 58094 Filter Pumps | Designed for Robotic Pool Cleaners to Help Capture Debr"
+    "asin": "B0HLP5T1LV",
+    "title": "Garden Sprinkler 2 Pack, 360° Rotating Lawn Sprinkler, Adjustable Spray | High-Grade ABS Plastic, Durable Outdoor Build, Idea"
    },
    {
-    "asin": "B0C7TDHJ3Z",
-    "title": "Instahut Outdoor Umbrella 2.7m Beige Pole Stand with Base Pod, Sun Beach | 2.7x2.38m Garden Patio Gazebo Shade, Water Repelle"
+    "asin": "B0HS1TZYYL",
+    "title": "Black Garden Shade Cloth 2 x 4 m, HDPE Mesh Outdoor Shade Net with Grommets | 70% UV Sun Block, Breathable Knitted mesh, Rein"
    },
    {
-    "asin": "B0HNNCHWW1",
-    "title": "Round Pool Cover for Steel Pro MAX Fast Set Inflatable Above Ground Frame Swimming Outdoor Winter PVC Leaf Debris Guard Drain"
+    "asin": "B0HRFBC1XS",
+    "title": "6 Pack 750ml Extra Large Plant Self Watering Globes to 3 Weeks Watering Shuomeng Extra Large Self Watering Globes, Slow Relea"
    },
    {
-    "asin": "B0HQG8FSXR",
-    "title": "Hanging Egg Chair Cushions Replacement with Pillow, 110x110cm Waterproof Thick Egg Chair Cushion, Washable Hammock Swing Chai"
+    "asin": "B0HMGSZX1N",
+    "title": "Tap Timer 2 Outlet, Programmable Water Timer for Garden Hose Watering | 2 Zone Auto Sprinkler & Drip Irrigation Controller fo"
    },
    {
-    "asin": "B0HM6MB8JH",
-    "title": "FireHawk BioHerbicide Super Concentrate Weed Killer 1 Litre"
+    "asin": "B0HMBH9TWH",
+    "title": "iDopick 6 Inch Garden Stakes Galvanized Landscape Staples, 50pcs Green U-Type Turf Staples for Artificial Grass Rust Proof So"
    },
    {
-    "asin": "B0GXY77TPJ",
-    "title": "Sauvagine 18.6\" Outdoor Utility Sword, Yellow Handle, Nylon Sheath | Non-Slip Yellow Rubber Handle. Nylon Sheath Included. He"
+    "asin": "B0HMCJXSLN",
+    "title": "Snake Repellent Balls 15 Pack for Yards, Gardens and Lawns | Indoor & Outdoor Use, Pet Safe, Keep Snakes Away, Garden & Lawn,"
    },
    {
-    "asin": "B0HNNCDTYS",
-    "title": "Patioslife Aegis Premium 3x3m/3x4m Cantilever Umbrella with LED Strip Lights, 360°Rotation Double Top Outdoor Umbrella for Ga"
+    "asin": "B0HR54TXTR",
+    "title": "PALONE 2-in-1 Bug Zapper with LED Light, Rechargeable UV Mosquito Killer | Sturdy ABS Construction,4500V UV Light for Insect"
+   },
+   {
+    "asin": "B0H39JF5SM",
+    "title": "ECOVACS Goat O600 RTK Care Kit Robot Lawn Mower Up to 600m²，45% Slope，Wireless，Cutting Height 3-8cm，TrueMapping 2.0 RTK Navig"
+   },
+   {
+    "asin": "B0HMR99S4C",
+    "title": "Oscillating Sprinklers for Yard, 19 Nozzles, Covers up to 861 sq ft, Lawn & Garden Sprinkler, Built-in Cleaning Pin for Nozzl"
+   },
+   {
+    "asin": "B0HMR7YJQN",
+    "title": "Foldable Spider Catcher, 83 cm Long Handle Insect Grabber with Aluminium Alloy Pole, Press Handle Design, for Spiders and Coc"
    }
   ],
   "DIY": [
    {
-    "asin": "B0HKP96N1Q",
-    "title": "Fiberglass Fly Screen Door Mesh Magnetic Closure 100 * 210cm White | Self Closing Mosquito Net with Magnet, Heavy Duty Bug Fl"
+    "asin": "B0HKPMRCZT",
+    "title": "Fiberglass Fly Screen Door Mesh Magnetic Closure 90 * 210cm Black | Self Closing Mosquito Net with Magnet, Heavy Duty Bug Fly"
    },
    {
-    "asin": "B0HPT3BXQL",
-    "title": "Portable AC Window Seal Kit 400cm, Triangular Casement Window Sealing Cloth | No Drill, with Drawstring, Waterproof Exhaust H"
+    "asin": "B0FMYKCW1Y",
+    "title": "365nm UV Light, Mini Handheld UV Torch, Rechargeable Black Light Torch | 10W Portable Professional Black Flashlight for Pet D"
    },
    {
-    "asin": "B0HGD6FFFZ",
-    "title": "Quintin Fireproof File Organizer with Lock, 13 Colorful Pocket Document Box | Hard-Shell Accordion File Folder, Multi-Layer P"
+    "asin": "B0HNJ5YKCJ",
+    "title": "HOLLORA 1 Pack 102mm Cabinet Foot Pull for Trash Drawer Matte Black | Solid zinc Alloy,no-Drill Adhesive on Both Faces,Screws"
    },
    {
-    "asin": "B0HH9694TX",
-    "title": "Dozianai Double Power Adapter, Wall Outlet Extender with 4 USB Ports | 6 in 1 Power Board with USB Ports, No Extension Cord P"
+    "asin": "B0HNDCVQ8B",
+    "title": "Nail Dust Collector Vacuum Fan with 30 Filter Pads White | Professional Strong Suction Extractor with Ergonomic Leather Wrist"
    },
    {
-    "asin": "B0H4WT1XFB",
-    "title": "Heavy Duty Suction Cup Hooks for Glass Window, Tile, Mirror, Removable Shower Hooks for Inside Shower, Metal Towel Hooks for"
+    "asin": "B0GXGHDC6M",
+    "title": "Reusable Stainless Steel Suction Cup Hooks 4 Pack, No Drilling Vacuum Suction Hangers for Smooth Wall Glass Mirror Tile, Perf"
    },
    {
-    "asin": "B0H119G6MF",
-    "title": "ZYTA Smoke Alarms for Home, LZ-1902, 2 Pack | 10-Year Life Smoke Detector, 5-Year Replaceable Battery, 85dB Alarm, LED Indica"
+    "asin": "B0H6Z7YYP5",
+    "title": "Tccbac 4K Hidden Camera Thermometer Hygrometer – Discreet Wireless Spy Camera with WiFi Remote View, Night Vision & Motion De"
    },
    {
-    "asin": "B0HDC5K2TC",
-    "title": "365nm UV Light Rechargeable,Blacklight Torch with Filter Lens & LCD Display | 30W,USB-C Charging, Portable Professional UV To"
-   },
-   {
-    "asin": "B0HLZBH267",
-    "title": "3Doodler Start+ Rainbow Eco-Filament Refill Pack, 150 Strands for Start+ 3D Printing Pen"
+    "asin": "B0HRYQ8FV8",
+    "title": "Costway Garden Tool Organizer w/Galvanized Metal Frame (Warm Gray) | Outdoor Storage Shed w/Sloping Top & Shutter Vent, Door"
    }
   ],
   "Sports": [
    {
-    "asin": "B0HM6NLX8M",
+    "asin": "B0HM6T7RJQ",
     "title": "Everfit 3 in 1 Walking Pad Treadmill 12% Incline Under Desk 38/40cm Belt | Walking Pad Portable Treadmill with 6 Preset Progr"
    },
    {
-    "asin": "B0HJ32DQTT",
-    "title": "Aegend 2 Pack Snorkeling Set for Adult Youth with Dry Snorkel Set"
+    "asin": "B0HP1X1XZL",
+    "title": "Aegend Swim Caps for Long Hair, Durable Silicone Swimming Caps for Women | Easy to Put On and Off, Waterproof Swim Hats Bathi"
    },
    {
-    "asin": "B0HMWTVLZT",
-    "title": "4 PCS Black Extension Cord Organizer Straps with Triangular Clips and Quick-Release Buckles for Bundling and Hanging Coiled C"
+    "asin": "B0BKFW393X",
+    "title": "EMSINA Dry Snorkel Set with Fins, 180° Panoramic Mask for Adults & Youth | Snorkeling Gear, Panoramic View Diving Mask, Trek"
    },
    {
-    "asin": "B0HP1SXNWJ",
-    "title": "Aegend Swim Cap, Fabric Swimming Cap with Silicone Waterproof Layer, L & M | Breathable Cloth Swimming Cap, Keep Hair Dry wit"
-   },
-   {
-    "asin": "B0HRHZZGMM",
+    "asin": "B0HRHWSBYY",
     "title": "Everfit Vibration Plate Exercise Machine 99 Speeds with Bands"
    },
    {
-    "asin": "B0GWNX95XP",
-    "title": "adidas Sportswear Unisex Linear Duffel Bag M, Black, One Size"
+    "asin": "B0HQNHT9H8",
+    "title": "adidas Performance Triunfo Club Ball, Blue, 4"
    },
    {
-    "asin": "B0HMG9N5ZT",
-    "title": "New Smart Ring for Women Men, 7 Days Battery Life, No Subscription Fee, Android & iOS Compatible, Waterproof Sleep Monitoring"
+    "asin": "B0HHBL2V5C",
+    "title": "Fitbit Edge by Google - Matte Black case/Obsidian Active Band | Fitness Tracker, Health Coach, Sleep Tracking, glanceable Dis"
    },
    {
-    "asin": "B0HNSJR57N",
-    "title": "Walking Pad Treadmill with 10% Incline, Portable Under Desk Treadmill | Quiet Brushless Motor, 1-6 KMH Adjustable Speed, 136k"
-   },
-   {
-    "asin": "B0HQVSNXDJ",
-    "title": "Tommy Bahama Backpack Beach Chair – Lightweight Folding 5-Position Reclining Camping Chair with Insulated Cooler Pouch, Pillo"
+    "asin": "B0HT2FPKDW",
+    "title": "Grip Strength Trainer – Adjustable H-Style Grip | Built in repetition counter and adjustable support progressive hand, wrist"
    }
   ],
   "Health": [
    {
-    "asin": "B0HJZH5W1T",
-    "title": "30 Pack 1 ml Syringe with 31G 1/4 Inch(6mm) Needle,Lab Disposable Syringe | Plastic Multiple Uses Dispensing & Measuring Tool"
+    "asin": "B0HS4HZ23N",
+    "title": "Loop Switch 2 Adjustable Ear Plugs - 3 Modes for Ultimate Control | 20-26dB SNR noise reduction. Flexible fit. For focus, tra"
    },
    {
-    "asin": "B0HN1VK8T2",
-    "title": "Magnesium Bisglycinate Chelated Gummies 400mg Supplement | Chelated Formula, Gummy Format, 400mg Dose"
+    "asin": "B0HJZ6CD12",
+    "title": "30 Pack 0.5ml Syringe with 31G 1/4 Inch(6mm) Needle,Lab Disposable Syringe | Plastic Multiple Uses Dispensing & Measuring Too"
    },
    {
-    "asin": "B0HNV7T6S4",
-    "title": "Total Relief Magnesium Cream – Eases Post-Activity Leg & Foot Tiredness, Deep Reaching Formula – Total ReliefCream with Magne"
+    "asin": "B0HNJPFX83",
+    "title": "30 Pack 0.5 ml Syringe with 32G 1/4 Inch(6mm) Needles,Individually Wrapped | Lab Disposable Syringe Dispensing & Measuring Su"
    },
    {
-    "asin": "B0HXF4B175",
-    "title": "G Spot Vibrator Dildo, 3 in 1 APP Tongue Thrusting Vibrators Sex Toys | 3-in-1 Adult Sex Toys, APP Controlled, Tongue Licking"
+    "asin": "B0HW6F2GKR",
+    "title": "Happy Liver Ritual Labs, 60 Capsules，1pcs"
    },
    {
-    "asin": "B0HPMT4NDM",
-    "title": "FINISH DISHWASHER TABLETS POWERBALL ULTIMATE PLUS MATERIAL CARE 70 PACK"
+    "asin": "B0HMVRMM7M",
+    "title": "Pumpkin Seed Oil with Saw Palmetto Softgels, 300 Count, Cold-Pressed Virgin Pumpkin Seed Oil & 4:1 Saw Palmetto Extract, Non-"
    },
    {
-    "asin": "B0HN21TKRS",
-    "title": "Relaxcharm Ear Plugs 24 dB Noise Reduction,High Fidelity for Everyday Noise | 5-Layer Acoustic Filters, Patented Moon-Curve F"
-   },
-   {
-    "asin": "B0HSLF4YP1",
-    "title": "Magnesium Bisglycinate Gummies, 180 Count | 400mg Per Serving, Vegan Raspberry Gummies | Gluten-Free - Non-GMO | Resealable P"
-   },
-   {
-    "asin": "B0HSK97NCW",
-    "title": "OMRON PLUS HEM-7194T1-FL Upper Arm Blood Pressure Monitor, Bluetooth, AFIB | Bluetooth with possible AFib detection"
+    "asin": "B0H6X91LVG",
+    "title": "Yhemday Nose Strips, Anti Snore & Better Breathing- Anti Snoring NasaltapeforBreathing for Sleeping Stop Snoring Aids for Men"
    }
   ],
   "Office": [
    {
-    "asin": "B0HMG4Z79F",
-    "title": "Sailingvan 2027 Diary Week to View A5, January to December 2027 | Leather Hardcover Weekly & Monthly 2027 Planner, Elastic Cl"
+    "asin": "B0HC3BMNDJ",
+    "title": "Kinsdan 3-Light Boho Floor Lamp with Shelves, Woven Shades and Foot Switch | 3 Woven Shades, 2 Display Shelves and a Foot Swi"
    },
    {
-    "asin": "B0HMG3X3B5",
-    "title": "Sailingvan 2027 Diary Day Per Page A4, January 2027 - December 2027 | Page a Day Daily Planner, 2027 Calendar & Productivity"
+    "asin": "B0HV7PBCXQ",
+    "title": "WAMBORY Dimmable Floor Lamp, Arc Floor Lamps with 12W LED Bulb Included, Tall Lamp with 3 Color Temperatures, Modern Standing"
    },
    {
-    "asin": "B0HN1CPF4P",
-    "title": "Undated Weekly Planner A5, Spiral Habit Tracker & To Do List Diary, Black | 52-Week Goals Notebook Journal with Lay-Flat Twin"
+    "asin": "B0HMWJX7VT",
+    "title": "Dzhzal Diary 2027 Page a Day A5, January 2027 - December 2027 | Hardcover Productivity Daily Planner, 2027 Calender & Product"
    },
    {
-    "asin": "B0HP99PWSM",
-    "title": "Postage Stamp Puncher – Lever Action Rectangular Paper Punch | Heavy-Duty Lever Action Stamp Punch – Ideal for Scrapbooking,"
+    "asin": "B0HN1L4YQ7",
+    "title": "Undated Weekly Planner A5, Spiral Habit Tracker & To Do List Diary, Blue | 52-Week Goals Notebook Journal with Lay-Flat Twin-"
    },
    {
-    "asin": "B0HXL7W569",
-    "title": "Travel Journal with Pockets, Spiral Kraft Paper Scrapbook for Women-3PCS | Vintage Style Kangaroo Notebook with an Elastic Ba"
+    "asin": "B0FD9H38QN",
+    "title": "L LIKED Direct Thermal Labels, 100×50 mm, 750 Labels/Roll, BPA & BPS Free | 4\"x 2\", Black Backing, Strong Adhesive, Perforate"
    },
    {
-    "asin": "B0HP9WQ6SK",
-    "title": "2027 Yearly Wall Planner, Large Wall Calendar 29.21\" x 20.7\" with Colourful Stickers, Foldable Calendar for Reminding, Tracki"
+    "asin": "B0HQZ22WQC",
+    "title": "Poly Mailer Bags 20 Pack White 10x13 Inch Self Seal Shipping Postage Bags | Tear Resistant Postal satchels with Strong Adhesi"
    },
    {
-    "asin": "B0HPSZBRNH",
-    "title": "3D Pen PCL Print Filament Refills, 1.75mm, 20 Colors | 197 Ft, 9.8 Ft Ea"
+    "asin": "B0HQBHW6RM",
+    "title": "2027 Plantable Seed Calendar with Wooden Stand, 12 Month Desk Planner with Wildflower Seeds, Monthly Garden Desktop Calendar"
    },
    {
-    "asin": "B0HMWFV4X3",
-    "title": "2027 Wall Calendar A4, Month-to-View Planner, 2027 Jan.-Dec. 12 Month | January–December 2027 monthly wall calendar, Gold Twi"
+    "asin": "B0HTQRNPVT",
+    "title": "2027 Wall Calendar Funny Word Calendar Top Spiral Binding Hanging Loop | Monthly Grids Cheeky humour for planning, Family cal"
    },
    {
-    "asin": "B0HBMS29C4",
-    "title": "Haskdos 2027 A5 Planner, Leather Daily Schedule Organiser, Saturday & Sunday On One Page, Independent Monthly Planner, Jan-De"
+    "asin": "B0HMWX7PTM",
+    "title": "2027 Wall Planner A0, Yearly Extra Long Size, January-December 2027 | 2027 Calender To-Do Checklist, Wall Calendar Planner La"
    }
   ],
   "Pets": [
    {
-    "asin": "B0HNBZB5Y4",
-    "title": "Petz Park Peanut Butter Dog Treats, Fairy Bread with Honey and Carob, 120g | Birthday + Gotcha Day Lick Mat Filler, Puppy Rew"
+    "asin": "B0HDRMW8W3",
+    "title": "Powools Dog Nappies for Male Dogs, Absorbent Wraps with Indicator, 30 Count | Disposable Dog Diapers, Adjustable Hook-and-Loo"
    },
    {
-    "asin": "B0H6G9WDQS",
-    "title": "Life360 Pet GPS Tracker for Dogs - Real-time Tracking, Escape Alerts, Lost Pet Finder Network, Up to 14-Day Battery, Weekly A"
+    "asin": "B0HDST6B89",
+    "title": "INVENHO Washable Dog Bed Large Sized Dog, Dog Crate Bed | Dog Crate Pad Faux Fur Surface, Pet Beds Dog Mat for Dogs Up to 29K"
    },
    {
-    "asin": "B0HVHLQ6XT",
-    "title": "Pet Organica Oil of Oregano Drops for Dogs, Natural Herbal Digestive Support for Gut Digestive & Daily Wellness, Duck Flavore"
-   },
-   {
-    "asin": "B0HQZB2VF8",
-    "title": "8-Piece Natural Wood Bird Perch Set - Multi-Branch Hanging Perches, Stand Platforms, and Swing Toys for Parrots, Budgies, Coc"
-   },
-   {
-    "asin": "B0HN4MSF1N",
-    "title": "Dine Fillets Wet Cat Food Chicken & Tuna 60g Tray, 36 Pack | Chicken, Responsibly Sourced Tuna, ASC & MSC Certified, No Artif"
-   },
-   {
-    "asin": "B0HNWXYMDN",
-    "title": "Metal Cat Litter Scoop with Holder: Cat Litter Scooper for Captures Clumps | with Coarse and Fine Mesh, Includes Broom and Du"
-   },
-   {
-    "asin": "B0HTB5K2QC",
-    "title": "Advwin Outdoor Cat Enclosure, 3-Tier Large Catio Mesh Cat Cage for 2-5 Cats | Multi-Level Cat Playpen with Perches, Multiple"
+    "asin": "B0HWDPJT6Q",
+    "title": "Anti Barking Collars, Non-Shock Dog Barking Device Collar with 3 Modes IPX7 | Waterproof Dog Collar Ultrasonic&Beep&Vibration"
    }
   ]
  },
@@ -608,181 +572,181 @@
    "asin": "B0H6PZ9ZNL",
    "title": "LENCENT Japan Travel Adaptor, AU to Japan US China Power Adapter with USB C | Type A Plug International Travel Essential for",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0DJ72CRXR",
    "title": "2 Pack Japan Travel Adapter, Type A Plug Adapter AU to US, JP, Thailand, China, Canada, Mexico, Philippines, Travel Power Plu",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0HR91FDBH",
    "title": "LENCENT Universal Travel Power Adapter, International AC Plug Adaptor | 2 USB C 2 USB A Ports Wall Charger Worldwide Travel E",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0BX9TNCY2",
    "title": "LENCENT Double Power Adapter, Wall Plug Extender with 4 USB Ports | 6-in-1 Grounded Outlet Power Board for Household Travel C",
    "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0HPSRPPSX",
-   "title": "5 Blade Herb Scissors, Stainless Steel Kitchen Shears with Herb Stripper | Herb Scissors with 5 Blades, Stainless Steel, Herb",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0GJRVFMKY",
-   "title": "66 in 1 Magnetic Screwdriver Set, DIY Ratchet Screwdriver Set | Multi Bit Magnetic Drive Set with Detachable Ratchet Handle,",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0F39L56WM",
-   "title": "COCONIX Tile & Ceramic Repair Kit for Chips, Cracks, Stone, Marble & Quartz | Tile repair for ceramic, porcelain, stone, marb",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0HSV6PXSH",
-   "title": "FreshLink Universal Travel Adapter 35W PD Fast Charger | with 3 USB & 2 Tyep-C , USA/EU/AU/UK AC Sockets for Over 150+ Countr",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0FK4K5CY9",
-   "title": "BOIFUN 2K 3MP Doorbell with Camera, No Subscription Required, 166° Wide View, Battery Video Doorbell with Chime, AI Human Det",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0HTBDYNNP",
-   "title": "Herb Scissors with 5 Blades and Cover, 2027 New Professional Kitchen Shears with Safety Cover, Practical Kitchen Shears Chopp",
-   "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0HTSTHMWR",
    "title": "Universal Travel Adapter, 2 USB-C ＆ 1 USB-A, Cover 200+ Countries GaN65W AU | GaN65W, International Plug Adapter, All in One",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "asin": "B0HTBDYNNP",
+   "title": "Herb Scissors with 5 Blades and Cover, 2027 New Professional Kitchen Shears with Safety Cover, Practical Kitchen Shears Chopp",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0HSV6PXSH",
+   "title": "FreshLink Universal Travel Adapter 35W PD Fast Charger | with 3 USB & 2 Tyep-C , USA/EU/AU/UK AC Sockets for Over 150+ Countr",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0F39L56WM",
+   "title": "COCONIX Tile & Ceramic Repair Kit for Chips, Cracks, Stone, Marble & Quartz | Tile repair for ceramic, porcelain, stone, marb",
+   "cat": "DIY",
+   "streak": 3
   },
   {
    "asin": "B0HTK6BPJY",
    "title": "Security Camera 4K Ultra HD, Mini WiFi Indoor Camera with 160° Wide Angle & Night Vision, AI Motion Detection, App Control &",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
-   "asin": "B0H4WJX2LR",
-   "title": "Rechargeable Torch 2 Pack, Torches Led Super Bright 1,000,000LM Flashlight | Long Range & Long Lasting, LCD Display, Zoomable",
+   "asin": "B0HPSRPPSX",
+   "title": "5 Blade Herb Scissors, Stainless Steel Kitchen Shears with Herb Stripper | Herb Scissors with 5 Blades, Stainless Steel, Herb",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
-   "asin": "B0HQCK685X",
-   "title": "Duanjarien 20 Pcs Light Blocking Covers for Ray-Ban Meta Glasses | 20 Pcs Ultra Thin Light Blocking Stickers for Smart Glasse",
+   "asin": "B0GJRVFMKY",
+   "title": "66 in 1 Magnetic Screwdriver Set, DIY Ratchet Screwdriver Set | Multi Bit Magnetic Drive Set with Detachable Ratchet Handle,",
    "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0HPS6GL5Y",
-   "title": "84PCS Hand Rivet Nut Tool Kit, Heavy‑Duty Carbon Steel Rivnut Tool with M3‑M12 Mandrels, Ergonomic Non‑Slip Handle, for Autom",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0HRKF1B7P",
-   "title": "LENCENT 140W Universal Travel Adapter, International Plug Adaptor | GaN Fast Charger with 3 PD3.1 Type C+1 QC USB A, All in O",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0H5CPG1Y7",
-   "title": "10in1 Power Board Surge Protector, 6 AC Outlets 6 USB Charging Ports | 5 USB-A and 1 USB-C Ports, 2500W, 1.8m Extension Cord,",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0HS8MPRMZ",
-   "title": "Bathtub Water Bladder with Siphon Pump,100 Gallon Capacity Water Storage | BPA Free Fresh Water Container, Collapsible Bathtu",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0HNJ3WP9K",
-   "title": "HOLLORA 1 Pack 102mm Cabinet Foot Pull for Trash Drawer Brushed Nickel | Solid zinc Alloy,no-Drill Adhesive on Both Faces,Scr",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0GXYWD7TN",
-   "title": "wakouter 8 in 1 Universal Power Strip, 3000w Surge Protector Power Strip, with 4 Wide Ac Outlets, 2 USB, 2 Type-C, Individual",
-   "cat": "DIY",
-   "streak": 2
-  },
-  {
-   "asin": "B0HP5SN3PL",
-   "title": "Tccbac 4K Hidden Camera Thermometer Hygrometer – Discreet Wireless Spy Camera with WiFi Remote View, Night Vision & Motion De",
-   "cat": "DIY",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0HR1LPS2S",
    "title": "Emergency Fire Blanket for Home Kitchen - KANHIRO Fiberglass Fire Suppression Blanket Great for School, Fireplace, Grill, Car",
    "cat": "DIY",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "asin": "B0FK4K5CY9",
+   "title": "BOIFUN 2K 3MP Doorbell with Camera, No Subscription Required, 166° Wide View, Battery Video Doorbell with Chime, AI Human Det",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0HPS6GL5Y",
+   "title": "84PCS Hand Rivet Nut Tool Kit, Heavy‑Duty Carbon Steel Rivnut Tool with M3‑M12 Mandrels, Ergonomic Non‑Slip Handle, for Autom",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0HS8MPRMZ",
+   "title": "Bathtub Water Bladder with Siphon Pump,100 Gallon Capacity Water Storage | BPA Free Fresh Water Container, Collapsible Bathtu",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0H4WJX2LR",
+   "title": "Rechargeable Torch 2 Pack, Torches Led Super Bright 1,000,000LM Flashlight | Long Range & Long Lasting, LCD Display, Zoomable",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0H5CPG1Y7",
+   "title": "10in1 Power Board Surge Protector, 6 AC Outlets 6 USB Charging Ports | 5 USB-A and 1 USB-C Ports, 2500W, 1.8m Extension Cord,",
+   "cat": "DIY",
+   "streak": 3
+  },
+  {
+   "asin": "B0HQCK685X",
+   "title": "Duanjarien 20 Pcs Light Blocking Covers for Ray-Ban Meta Glasses | 20 Pcs Ultra Thin Light Blocking Stickers for Smart Glasse",
+   "cat": "DIY",
+   "streak": 3
   },
   {
    "asin": "B0H69RKPFW",
    "title": "Kitsure Collapsible Wagon Cart with Wheels, 91 x 71 x 43 cm, Black | Camping and Garden Trolley, Smooth-Rolling Wheels, Exten",
    "cat": "Garden",
-   "streak": 2
-  },
-  {
-   "asin": "B0F7L5W1DH",
-   "title": "Stylora 1m x 1m Brown Window Canopy Awning, Window Door Awning for Rain, Heavy Duty Window Awnings Sun Shade, Durable Door Aw",
-   "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0HSC8P5BH",
    "title": "PALONE Electric Fly Swatter, 4000V 2 in 1 Rechargeable Bug Zapper Racket | 1200mAh Rechargeable Battery, Dual Swatter and Mos",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
-   "asin": "B0HR9H4191",
-   "title": "Violety 2 Pack Rolling Grill Baskets for BBQ, Large & Small 304 Stainless Steel Baskets with Removable Wooden Handles, Hooks,",
+   "asin": "B0F7L5W1DH",
+   "title": "Stylora 1m x 1m Brown Window Canopy Awning, Window Door Awning for Rain, Heavy Duty Window Awnings Sun Shade, Durable Door Aw",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0HMXDKT7N",
    "title": "20 Pack Fungus Gnat Killer for Indoor Plants,Yellow Sticky Traps,for Indoor & Outdoor, odorless Insect Sticky, Non-Toxic, whi",
    "cat": "Garden",
-   "streak": 2
-  },
-  {
-   "asin": "B0HRDRWV65",
-   "title": "2 Pack Ultrasonic Solar Animal Repellent, Ultrasonic Cat Repeller | Motion-Activated Outdoor Deterrent for Cats, Birds, Foxes",
-   "cat": "Garden",
-   "streak": 2
+   "streak": 3
   },
   {
    "asin": "B0HN4FCNKG",
    "title": "Long Spout Watering Can for Indoor Plants, 1.5L Watering Can Indoor (Grey) | Small Watering Can for Succulents, Flowers, Hous",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "asin": "B0HR9H4191",
+   "title": "Violety 2 Pack Rolling Grill Baskets for BBQ, Large & Small 304 Stainless Steel Baskets with Removable Wooden Handles, Hooks,",
+   "cat": "Garden",
+   "streak": 3
+  },
+  {
+   "asin": "B0HMDBBKYB",
+   "title": "Sticky Traps, 10 Pack Pest Sticky Pad Traps Boards | Suitable for Various Pest Trap Non-Toxic Insect Adhesive Traps for Indoo",
+   "cat": "Garden",
+   "streak": 3
+  },
+  {
+   "asin": "B0HRDRWV65",
+   "title": "2 Pack Ultrasonic Solar Animal Repellent, Ultrasonic Cat Repeller | Motion-Activated Outdoor Deterrent for Cats, Birds, Foxes",
+   "cat": "Garden",
+   "streak": 3
   },
   {
    "asin": "B0HMGXS8DM",
    "title": "Electric Bug Zapper Fly Zapper Mosquito Killer Lamp with Dusk-Dawn Sensor | FanFuGuo® Mosquito Zapper Fly Catcher Insect Cont",
    "cat": "Garden",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "asin": "B0HS4TYQWG",
+   "title": "Ant Bait Dinotefuran 0.5, Liquid Gel Tubes 10 g Indoor, 10 Pcs | Colony-Action ant Bait, Ant Killer Gel, Indoor Trap, Househo",
+   "cat": "Garden",
+   "streak": 3
+  },
+  {
+   "asin": "B0HLX73HR5",
+   "title": "Self Watering Globes, 4 Pack Glass Watering Bulbs for Indoor Plants | Refillable 180 mL Reservoirs Help Water Potted Plants B",
+   "cat": "Garden",
+   "streak": 3
+  },
+  {
+   "asin": "B0FKMLC45K",
+   "title": "2 Pack Heavy-Duty Cast Iron Burger & Bacon Press, Round & Rectangle Meat Smasher with Wood Handle, Flat Press for Crispy Smas",
+   "cat": "Garden",
+   "streak": 3
   }
  ]
 }
