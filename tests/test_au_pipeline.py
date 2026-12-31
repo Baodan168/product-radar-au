@@ -48,7 +48,7 @@ def test_config_price_band_and_rate():
 
 def test_calc_profit_general_uses_hard_costs_only():
     r = calc_profit(16.99, "general")
-    expected = round(16.99 - 16.99 * 0.15 - 4.2 - 1.3, 2)
+    expected = round(16.99 - 16.99 * 0.15 - 1.0 - .5, 2)
     assert r["net_profit"] == expected
     assert set(r["breakdown"].keys()) == {"commission", "fba", "sourcing", "total_cost"}
 

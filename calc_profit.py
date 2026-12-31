@@ -2,7 +2,7 @@
 """统一利润计算(AU版) — 选品雷达和选品发现共用
 用法: python3 calc_profit.py <price_aud> [category]
 输出: JSON格式的利润明细
-成本结构来自 config.json cost_structure（GST 10% / 佣金13-15% / FBA A$4.2起）
+Test-only archive; requires explicit inputs.
 """
 import json, sys
 from pathlib import Path
@@ -28,7 +28,7 @@ def calc_profit(price_aud, category="general", sourcing_aud=None):
     # 2026-08-26 Lee调整：不计广告、退货、GST（运营端消化，雷达只看硬成本）
     commission = price_aud * comm_rate
     fba = c["fba_small_standard"]
-    sourcing = sourcing_aud if sourcing_aud is not None else c.get("sourcing_cost", 1.30)
+    sourcing = sourcing_aud if sourcing_aud is not None else c["sourcing_cost"]
 
     total_cost = commission + fba + sourcing
     net_profit = price_aud - total_cost
