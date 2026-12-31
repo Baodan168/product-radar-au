@@ -38,47 +38,26 @@ jobs:
       # index.html / platform.html / output/data/*.js 由 CI 从 data/ 里的扫描数据
       # 现场生成，main 只存代码和数据，本机 cron 只推 data/。
       # 生成链路全程标准库（与 UK 同源的生成器），无需装依赖。
-      - name: Generate artifacts in CI
+      - name: Validate public selection links and staged data
         run: |
-          python3 generate_platform.py
-          python3 generate_portal.py
-
+          python3 - <<'PY'
+          import pathlib, re
+          p=pathlib.Path('public-v4')
+          expected={'index.html','platform.html','cplus.html','festival-tab.html'}
+          assert {f.name for f in p.iterdir()}==expected
+          for f in p.iterdir():
+              assert not f.is_symlink() and f.is_file()
+              assert 'https://baodan168.github.io/amazon-ops-hub/?v=4#/au/' in f.read_text()
+              assert len(f.read_bytes())<1024 and '<script' not in f.read_text().lower()
+          for d in ('channels','discovery'):
+              for f in (pathlib.Path('data')/d).glob('*.json'):
+                  if re.search(r'profit_margin|net_profit|cost_breakdown|gross_profit|预估利润|采购价|毛利率',f.read_text(),re.I):raise ValueError(f.name)
+          PY
       - uses: actions/configure-pages@v5
-
-      # 补货页由仓库外的项目生成，会带毛利率/销量等敏感字段。
-      # 在拷进 deploy/ 之前拦一道：有人直接提交了未脱敏的文件，
-      # 这里会红，而不是静默上线。修法是本地跑
-      # `python3 desensitize_analysis.py` 后重新提交。
-      - name: Check restock pages are desensitized
-        run: python3 desensitize_analysis.py --check
-
       - name: Prepare deployment
         run: |
-          # Create deploy directory
-          mkdir -p deploy/data/channels
-
-          # Copy output files（index/platform/data/assets 为上一步 CI 现场生成，
-          # analysis/ 为补货管道入库的静态页）
-          cp -r output/* deploy/
-
-          # Copy shared design system
-          if [ -d shared ]; then
-            cp -r shared deploy/shared
-          fi
-
-          # Copy portal assets (JS/CSS extracted out of the generators).
-          # Source of truth is assets/ at repo root; output/assets/ is only a
-          # local build mirror produced by generate_portal.sync_assets().
-          if [ -d assets ]; then
-            mkdir -p deploy/assets
-            cp -r assets/* deploy/assets/
-          fi
-
-          # Copy data files for date picker
-          # data/channels/ 在 .gitignore 里（扫描数据只走 API 增量推送，不入 git），
-          # 但仓库树里存在（API 推送绕过 gitignore）。有则拷，无则跳过。
-          cp data/channels/*.json deploy/data/channels/ 2>/dev/null || echo "  ℹ️ data/channels/ 不在树中，跳过"
-
+          mkdir deploy
+          cp public-v4/index.html public-v4/platform.html public-v4/cplus.html public-v4/festival-tab.html deploy/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: deploy
