@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Amazon AU data fetcher v2 - New Releases + BSR with channel tagging"""
+from pathlib import Path as _UserPath
 import json, subprocess, re, sys, random, os, threading, time, urllib.parse
 from pathlib import Path
 
@@ -115,7 +116,7 @@ def _is_valid_response(html):
         return False
     return True
 
-CLOAKBROWSER_CHROME = '/home/lee/.cloakbrowser/chromium-146.0.7680.177.5/chrome'
+CLOAKBROWSER_CHROME = str(_UserPath.home() / '.cloakbrowser/chromium-146.0.7680.177.5/chrome')
 
 # ── 12-hour cache ────────────────────────────────────────────────
 CACHE_FILE = BASE / "data" / "amazon_cache.json"
